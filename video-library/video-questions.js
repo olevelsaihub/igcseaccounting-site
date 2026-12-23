@@ -12,7 +12,7 @@
   if (window.olvVideoQuiz) return;
   const here = document.currentScript?.src || '/igcseaccounting/video-library/video-questions.js';
   const base = new URL('./', here).href;
-  const mastery = new URL('../assets/mastery/mastery.js', base).href;
+  const mastery = new URL('../assets/mastery/mastery.js?v=20261223a', base).href;
     const STORE = 'olv-accounting-teachme-v1';
   let engine;
   const script = src => new Promise((resolve, reject) => {
