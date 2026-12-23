@@ -1,11 +1,24 @@
-Idea۔ تصور کریں کہ آپ ہر receipt ایک shoebox میں رکھتے ہیں۔ یہ جاننے کے لیے کہ آپ کیسا کر رہے ہیں، آپ کو پورا box چھانٹنا پڑے گا۔ ہر روز لکھی گئی صاف notebook اس سوال کا جواب فوراً دے دیتی ہے۔ Full set of accounting records کا مطلب ہے کہ ہر transaction double entry سے، books of prime entry اور ledgers میں record ہو۔ Incomplete records میں اس میں سے صرف کچھ رکھا جاتا ہے۔ Full records کے بہت سے فائدے ہیں۔ Statements کسی بھی وقت تیار ہو سکتے ہیں۔ مالک بہتر decisions لیتا ہے۔ Customers اور suppliers کو control کیا جا سکتا ہے۔ Trial balance بن سکتا ہے، اور banks figures پر اعتماد کرتے ہیں۔
-
-Method۔ پہلے اتنی reasons دیں جتنی مانگی گئی ہوں، عموماً دو۔ ہر reason ایک phrase میں واضح State کریں۔ پھر ہر reason کو because یا so that سے develop کریں تاکہ اس کا effect نظر آئے۔ Point پر ایک mark ملتا ہے۔ Development پر دوسرا۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ Thelma، ایک sole trader، صرف incomplete records رکھتی تھی۔ Discuss کریں کہ business کو full accounting records کیوں رکھنے چاہییں، دو reasons۔ چار marks۔ پہلی reason: full records کے ساتھ Thelma جب چاہے، حتیٰ کہ ہر مہینے، financial statements بنا سکتی ہے۔ چونکہ figures پہلے ہی books میں ہیں، اس لیے کچھ جوڑ توڑ کر نہیں بنانا پڑتا۔ دوسری reason: full records مالک کو بہتر decisions لینے میں مدد دیتے ہیں، کیونکہ وہ اندازوں کے بجائے مکمل، تازہ figures پر کام کر رہی ہوتی ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی reasons کی فہرست بنانا ہے مگر کسی کو develop نہ کرنا۔ فہرست پر صرف identification marks ملتے ہیں۔ ایک اور غلطی ایک ہی reason کو مختلف الفاظ میں دو بار لکھنا ہے۔
-
-Your Turn۔ اب آپ کریں۔ Priya کو دو developed reasons دیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ پہلی reason: وہ اپنی receivables کو control کر سکتی ہے۔ اسے ٹھیک پتا ہوگا کہ ہر café پر کتنا واجب ہے، اس لیے وہ دیر کی payments کا پیچھا کر سکتی ہے اور cash آتی رہتی ہے۔ دوسری reason: bank اسے قرض دینے پر زیادہ تیار ہوگا، کیونکہ مکمل records اسے اس کے business کو پرکھنے کے لیے قابل اعتماد figures دیتے ہیں۔ یاد رکھیں: ہر reason State کریں، because یا so that سے develop کریں، اور reasons مختلف رکھیں۔ اب practice questions کریں۔
+two دکاندار ایک ہی بازار میں بیٹھتے ہیں۔ ایک ہر sale اور payment صاف books میں لکھتا ہے۔
+دوسرا چھوٹی slips drawer میں رکھتا ہے۔ آج کون جانتا ہے shop کتنا کما رہی ہے؟ ... صاف books والا، of course!
+Exam میں آپ لکھیں: a full set of accounting records۔ یعنی ہر deal صحیح سے، two بار، books میں۔ Accountants اسے double entry کہتے ہیں: ہر deal ایک account کے left پر، دوسرے کے right پر۔
+Exam پوچھتا ہے: یہ اچھا کیوں ہے؟ ہم reason دیتے ہیں، پھر اس سے کیا ہوتا ہے۔ جیسے امی کو بتانا کہ نیا school bag کیوں چاہیے: پرانا پھٹا ہے، تو books گرتی ہیں۔
+یہ اپنے notes میں لکھیں۔ First: سالانہ reports زیادہ بار بن سکتی ہیں۔ کیونکہ numbers پہلے سے موجود ہیں۔ اسے drawers میں پرانی slips ڈھونڈ کر جمع نہیں کرنا پڑتا۔
+Second: owner بہتر decides کرتا ہے، کیونکہ numbers correct اور نئے ہیں۔ مثلاً، اور stock خریدے، یا loss والی چیز بیچنا بند کرے۔
+Third: آپ ان customers کو watch کرتے ہیں جن پر پیسے ہیں، تو کم debts ڈوبتے ہیں۔ انہیں irrecoverable debts کہتے ہیں۔
+Step one۔ پڑھیں کتنے reasons مانگے ہیں۔ عام طور پر two۔
+Step two۔ چند words میں reason کا name لکھیں۔ Step three۔ بتائیں اس سے کیا ہوتا ہے، because یا which لگا کر۔ دوسرا mark اسی آدھے میں ہے۔
+Step four۔ اگر evaluate کہے، تو آخر میں judgement دیں، Overall سے شروع۔ پہلے extra time اور cost کا سوچ سکتے ہیں۔
+Exam trap! چھوٹے words کی list کو بہت کم ملتا ہے۔ ہر reason develop کریں۔ صرف Accurate پورا reason نہیں۔ بتائیں accurate information سے owner کیا کر پاتا ہے۔
+اور same reason two بار الگ words میں نہ لکھیں۔ Two reasons یعنی two different ideas۔
+ایک real exam question، June twenty twenty-four، Paper two۔ Thelma نے پوری books نہیں رکھیں۔ Discuss two reasons why a business should maintain them. Four marks. Discuss یعنی ہر reason دیں اور بتائیں وہ کیا کرتا ہے۔
+Reason one: reports زیادہ بار بنانا۔ کیوں بنا سکتی ہے؟ Information تیار پڑی ہے۔
+Reason two: بہتر choices۔ کیوں؟ کیونکہ figures زیادہ صحیح اور fresh ہیں۔
+Pattern دیکھا؟ Reason، پھر as، پھر effect۔ two بار، تو four marks۔ آپ اپنے reasons بھی لکھ سکتے ہیں، بس sense بنے اور developed ہوں۔
+یہ رہی mark scheme۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! January twenty twenty-three، Paper one۔ اس بار evaluate ہے۔ Evaluate two benefits to Sam of maintaining a full set of accounting records. Evaluate یعنی تولیں، پھر اپنی رائے دیں۔
+اپنا جواب بولیں۔ Ready ہوں تو Continue to Answer دبائیں۔
+جواب۔ Sam ان customers پر watch اور control رکھ سکتا ہے جن پر پیسے ہیں، جس سے bad debts کا chance کم ہوتا ہے۔
+اسے fresh information بھی ملتی ہے، یعنی business پر بہتر control۔
+پھر judgement۔ Overall, this will benefit Sam's business. شاباش! اس آخری sentence کا اپنا mark ہے، اسے کبھی نہ چھوڑیں۔
+یاد رکھیں۔ Reason، پھر effect۔ اور evaluate میں، judgement ضرور دیں۔

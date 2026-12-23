@@ -1,11 +1,23 @@
-Idea. You use electricity all through December, but the bill is paid in January. Which month did that cost belong to? December, the month you used it. This is the accruals, or matching, concept. Income and expenses are recorded in the year they belong to, not when the cash moves. So an expense still owing at the year end is added to the year's expense. An expense paid in advance is taken off. A second concept is business entity. The business is separate from its owner. If the owner takes goods or cash for personal use, that is drawings, not a business expense.
-
-Method. Here is the method. Name the concept. Say what it means in one sentence. Apply it to the item in the question. Then say what would go wrong without the adjustment. For an evaluate question, end with a conclusion. For example, a business pays thirteen thousand dollars of rent this year, but one thousand is for next year. This year's expense is only twelve thousand. Without the adjustment, profit would be one thousand dollars too low.
-
-Worked example. Here is a real question from January 2020. We must evaluate why a business needs to account for other receivables and other payables. Five marks. First, know the terms. Other receivables are expenses paid in advance and income still owing to us. Other payables are expenses owing and income received in advance. Name the concept: accruals, or matching. It means the income statement shows only the income earned and the expenses used up in this year, whatever the date of payment. Now the effects. Each year's profit can be compared fairly with other years. And the financial statements give a true and fair view of the business. Conclusion: the adjustments are necessary, because without them, profit for the year and the current assets and current liabilities would be wrong. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is naming prudence for accruals and prepayments. The concept is accruals, or matching. Another is calling the owner's goods a business expense. They are drawings, because the business and the owner are separate.
-
-Your turn. Now you try. Kwame runs a café. Read the two items, then name the concept for each and explain the treatment. Pause here and work it out.
-
-Answer. The electricity is accruals. It was used this year, so add four hundred dollars to this year's electricity expense, and show it as an other payable. Otherwise profit would be too high. The food is business entity. Kwame and the café are separate, so the one hundred and fifty dollars is drawings, not an expense. It reduces purchases. Remember: name the concept, apply it to the item, and say what would go wrong without the adjustment. Now try the practice questions.
+Your family used electricity in December. The bill comes in January. Which month used it? December! So the cost belongs to December, even though you pay later.
+In the exam, you write: Accruals, or matching. A concept is a rule accountants follow. This rule puts each cost in the year that used it. It does the same with money earned. So each year's profit is fair.
+Now a shopkeeper takes biscuits from his own shop for his children. That is for his home, not for the shop. If nobody writes it down, the biscuits look lost, and the profit looks smaller than it really is.
+In the exam, you write: business entity concept. The shop and its owner are treated as two different people. What he takes is called Drawings.
+Copy these into your notes. For money owing or paid early, the concept is accruals. Revenue means money the business earns from selling.
+For the owner's own use, it is business entity. Entity just means a separate thing on its own.
+And why bother? For a more accurate view of profit, and of the financial position.
+Step one. Name the concept. It usually earns its own mark.
+Step two. Say what the concept means, in one sentence. Simple words are fine, as long as the idea is right.
+Step three. Use the item in the question, like money owing or goods taken.
+Step four. Say what it fixes: profit, assets or liabilities. If asked to evaluate, end with a conclusion.
+Exam trap! For money owing or paid early, do not say prudence. Say accruals.
+And a name alone is not enough. Explain it too, using the question. Write what would be wrong without it, such as profit being too high or too low.
+A real exam question, from June twenty twenty-four, Paper two R. Explain, referring to a concept, why we adjust for other receivables and other payables. Four marks.
+Other receivables is money still coming to us, or paid early. Other payables is money we still owe. Name the concept, explain it, then give the effects. Four marks means about four points.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two R. Tim is a sole trader, so he owns the business alone. Why did he adjust for goods he took?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One mark for the business entity concept.
+Next, the business is treated as separate from the owner. So his biscuits are not a shop cost. They are drawings.
+And the adjustment avoids understating profits. Understating means showing them too small. Well done!
+Remember. Owing or paid early means accruals. The owner's own use means business entity.

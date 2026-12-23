@@ -1,11 +1,27 @@
-Idea. When you buy three notebooks at two dollars each, the bill says six dollars. A business invoice works the same way, one line at a time. An invoice shows the seller, the customer, the date and an invoice number. Then come the line totals, a subtotal, the trade discount, and the total the customer owes.
-
-Method. Step one: each line total is quantity times unit price. Step two: add the lines for the subtotal. Step three: trade discount is a percentage of the subtotal. Step four: take it off for the total. Cash discount is only a term, such as five per cent for payment within thirty days. Do not deduct it, because the customer has not paid early yet. A credit note is laid out the same way. It uses the same trade discount as the sale, so the customer is credited the net amount.
-
-Worked example. Here is a real question from June 2025. We must complete an invoice where shown. Five marks. Novura Trading sells two kinds of cable to All Media. We must fill in the gaps, one to five: two line totals, the subtotal, the trade discount, and the total. Note the terms at the bottom. Line one: a hundred and fifty of three core cable at five dollars is seven hundred and fifty dollars. Line two: four hundred at two dollars twenty is eight hundred and eighty. Add the lines. Seven hundred and fifty plus eight hundred and eighty is one thousand six hundred and thirty: the subtotal. Trade discount is twenty per cent of the subtotal: three hundred and twenty-six. Take it off: the total is one thousand three hundred and four dollars. The five per cent for thirty days is a cash discount term, so it is not deducted. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is taking off the cash discount as well. The total stays one thousand three hundred and four. Another is working out trade discount on one line only. Use the subtotal.
-
-Your turn. Now you try. Hill Stationers sells pens and paper to Kemi Limited. Find each line total, the subtotal, the trade discount, and the total. Pause here and work it out.
-
-Answer. Forty times six dollars fifty is two hundred and sixty. Twenty-five times four is one hundred. The subtotal is three hundred and sixty. Ten per cent is thirty-six, so the total is three hundred and twenty-four dollars. The two per cent stays as a term. Remember: line totals, subtotal, less trade discount, then the total. Cash discount stays a term. Now try the practice questions.
+At a canteen you buy three samosas and two juices. The man writes a little bill. How many, times the price, then add it all up. Three samosas at twenty rupees each makes sixty rupees.
+When a business sells on credit, meaning pay later, it sends a bill. In the exam, you write: Invoice. The exam gives you this paper with empty boxes, and you fill them in.
+And if goods come back, the seller sends a paper that looks the same. In the exam, you write: Credit note. It tells the buyer: we have taken this off what you owe.
+Copy these into your notes. Each line: the number of things, times the price of one. Quantity means how many. Unit cost means the price of one.
+Add the lines. That is the Subtotal. Sub means under, so it is a total that is not finished yet.
+Then a money off for trade buyers, the Trade discount. Twenty percent means twenty out of every hundred. Trade buyers are other businesses, or people who buy a lot.
+Sometimes there is a promise of more money off for paying early. It is only written as Terms.
+Step one. For each line, multiply quantity by unit cost. Use a calculator, and check each line twice.
+Step two. Add the lines to get the subtotal.
+Step three. Find the trade discount on the subtotal. Step four. Take it away to get the total. For twenty-five percent, divide by four. For ten percent, divide by ten.
+Step five. If there is a gap for a name or a date, fill that in too.
+Exam trap! Do not take off the cash discount on the invoice. Nobody has paid early yet.
+And take the trade discount from the subtotal, not from just one line. All the lines get the same percentage, so take it once, at the end.
+A real exam question, from November twenty twenty-one, Paper one. D H Trading sells to Myhill Company. Complete the document. Five marks. D H Trading is the seller. Myhill Company is the customer who will pay.
+One hundred and fifty cases at six dollars eighty: one thousand and twenty.
+Forty-eight rolls at two dollars fifty: one hundred and twenty.
+Add them: subtotal, one thousand one hundred and forty. That is the full price, before any money off.
+Twenty-five percent is one quarter. A quarter of that is two hundred and eighty-five.
+Take it away. Total, eight hundred and fifty-five. That is what Myhill Company really owes.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-one, Paper one. Leon sells phones and cables. Can you find all five figures? Work line by line, then subtotal, discount and total. Write each on your paper.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Phones: five hundred and thirteen. Cables: seventy-nine dollars twenty.
+Subtotal, five hundred and ninety-two dollars twenty. Keep the two numbers after the point, because they are cents.
+A quarter of it is one hundred and forty-eight dollars and five cents. Total, four hundred and forty-four dollars fifteen. Well done!
+Remember. Lines, subtotal, trade discount, total. And leave the cash discount alone.

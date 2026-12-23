@@ -1,11 +1,23 @@
-Idea۔ آپ پورا دسمبر بجلی استعمال کرتے ہیں، مگر bill جنوری میں ادا ہوتا ہے۔ وہ cost کس مہینے کی ہے؟ دسمبر کی، جس مہینے آپ نے استعمال کی۔ یہ accruals، یا matching concept ہے۔ Income اور expenses اس سال record ہوتے ہیں جس سے وہ تعلق رکھتے ہیں، جب cash حرکت کرے تب نہیں۔ اس لیے سال کے آخر میں جو expense ابھی واجب الادا ہے، وہ سال کے expense میں جمع ہوتا ہے۔ جو expense پہلے سے ادا ہو چکا ہے، وہ نکل جاتا ہے۔ دوسرا concept business entity ہے۔ Business اپنے owner سے الگ ہے۔ اگر owner ذاتی استعمال کے لیے سامان یا cash لے، تو وہ drawings ہے، business expense نہیں۔
-
-Method۔ طریقہ یہ ہے۔ Concept کا نام لیں۔ ایک جملے میں بتائیں کہ اس کا مطلب کیا ہے۔ اسے question کی item پر apply کریں۔ پھر بتائیں کہ adjustment کے بغیر کیا غلط ہوتا۔ Evaluate question میں conclusion پر ختم کریں۔ مثال کے طور پر، ایک business اس سال تیرہ ہزار dollars rent دیتا ہے، مگر ایک ہزار اگلے سال کا ہے۔ اس سال کا expense صرف بارہ ہزار ہے۔ Adjustment کے بغیر profit ایک ہزار dollars کم دکھایا جاتا۔
-
-Worked Example۔ یہ جنوری دو ہزار بیس کا real question ہے۔ ہمیں Evaluate کرنا ہے کہ business کو other receivables اور other payables کا حساب کیوں رکھنا چاہیے۔ پانچ marks۔ پہلے terms جانیں۔ Other receivables وہ expenses ہیں جو پہلے ادا ہو چکے، اور وہ income جو ہمیں ابھی ملنی ہے۔ Other payables وہ expenses ہیں جو ابھی واجب الادا ہیں، اور وہ income جو پہلے مل چکی۔ Concept کا نام لیں: accruals، یا matching۔ اس کا مطلب ہے کہ income statement میں صرف وہ income اور وہ expenses دکھائے جاتے ہیں جو اس سال کمائے یا استعمال ہوئے، چاہے payment کی date کچھ بھی ہو۔ اب اثرات۔ ہر سال کے profit کا دوسرے سالوں سے منصفانہ موازنہ ہو سکتا ہے۔ اور financial statements business کی true and fair view دیتے ہیں۔ Conclusion: adjustments ضروری ہیں، کیونکہ ان کے بغیر سال کا profit، اور current assets اور current liabilities غلط ہوتے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی accruals اور prepayments کے لیے prudence کا نام لینا ہے۔ Concept accruals، یا matching ہے۔ ایک اور غلطی: owner کے سامان کو business expense کہنا۔ وہ drawings ہیں، کیونکہ business اور owner الگ ہیں۔
-
-Your Turn۔ اب آپ کریں۔ Kwame ایک café چلاتا ہے۔ دونوں items پڑھیں، پھر ہر ایک کا concept بتائیں اور treatment explain کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ بجلی accruals ہے۔ یہ اسی سال استعمال ہوئی، اس لیے اس سال کے electricity expense میں چار سو dollars جمع کریں، اور اسے other payable کے طور پر دکھائیں۔ ورنہ profit زیادہ دکھایا جاتا۔ کھانا business entity ہے۔ Kwame اور café الگ ہیں، اس لیے ایک سو پچاس dollars drawings ہیں، expense نہیں۔ یہ purchases کم کرتے ہیں۔ یاد رکھیں: concept کا نام لیں، اسے item پر apply کریں، اور بتائیں کہ adjustment کے بغیر کیا غلط ہوتا۔ اب practice questions کریں۔
+آپ کے گھر نے December میں electricity use کی۔ bill January میں آتا ہے۔ تو کس month نے use کی؟ December نے! اس لیے cost December کی ہے، چاہے pay بعد میں کریں۔
+Exam میں آپ لکھیں: Accruals, or matching۔ Concept یعنی accountants کا ایک rule۔ یہ rule ہر cost کو اسی سال میں ڈالتا ہے جس نے اسے use کیا۔ Income کے ساتھ بھی یہی۔ تو ہر سال کا profit صحیح آتا ہے۔
+اب ایک shopkeeper اپنی ہی دکان سے اپنے بچوں کے لیے biscuits لیتا ہے۔ یہ اس کے گھر کے لیے ہیں، دکان کے لیے نہیں۔ اگر کوئی لکھے ہی نہیں، تو biscuits گم لگیں گے، اور profit کم نظر آئے گا۔
+Exam میں آپ لکھیں: business entity concept۔ دکان اور اس کا owner دو الگ لوگ سمجھے جاتے ہیں۔ جو وہ لیتا ہے، اسے Drawings کہتے ہیں۔
+یہ اپنے notes میں لکھ لیں۔ جو money دینی باقی ہو یا پہلے دے دی ہو، اس کا concept ہے accruals۔ Revenue یعنی وہ money جو business بیچ کر کماتا ہے۔
+Owner کے اپنے use کے لیے، business entity۔ Entity کا مطلب بس ایک الگ چیز۔
+اور یہ سب کیوں؟ تاکہ more accurate view ملے، profit کی اور financial position کی۔
+Step one۔ Concept کا نام لکھیں۔ عام طور پر اس کا اپنا mark ہوتا ہے۔
+Step two۔ One sentence میں بتائیں کہ concept کا مطلب کیا ہے۔ آسان words بھی چلتے ہیں، بس idea صحیح ہو۔
+Step three۔ سوال والی چیز use کریں، جیسے money جو دینی باقی ہے، یا goods جو لیے گئے۔
+Step four۔ بتائیں یہ کیا ٹھیک کرتا ہے: profit، assets یا liabilities۔ اگر evaluate کرنے کو کہیں، تو آخر میں conclusion دیں۔
+Exam trap! جو money باقی ہو یا پہلے دی ہو، اس کے لیے prudence مت لکھیں۔ accruals لکھیں۔
+اور صرف name کافی نہیں ہے۔ سوال کو use کر کے explain بھی کریں۔ لکھیں کہ اس کے بغیر کیا غلط ہوتا، جیسے profit بہت زیادہ یا بہت کم۔
+ایک real exam question، June twenty twenty-four، Paper two R سے۔ Explain, referring to a concept, why we adjust for other receivables and other payables. Four marks.
+Other receivables: money جو ہمیں آنی ہے، یا پہلے دے دی۔ Other payables: money جو ہمیں دینی ہے۔ Concept کا نام دیں، explain کریں، پھر effects بتائیں۔ Four marks یعنی تقریباً four points۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper two R۔ Tim ایک sole trader ہے، یعنی business کا اکیلا owner۔ Why did he adjust for goods he took?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ One mark ہے business entity concept کا۔
+پھر، business کو owner سے الگ سمجھا جاتا ہے۔ تو اس کے biscuits دکان کی cost نہیں ہیں۔ وہ drawings ہیں۔
+اور یہ adjustment profits کو understate ہونے سے بچاتی ہے۔ Understate یعنی اصل سے کم دکھانا۔ شاباش!
+یاد رکھیں۔ Owing یا paid early، مطلب accruals۔ Owner کا اپنا use، مطلب business entity۔

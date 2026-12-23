@@ -1,11 +1,26 @@
-Idea. Imagine a cash tin in the office with two hundred and fifty dollars in it. Staff take small amounts for stamps, taxis and cleaning, and leave a slip each time. At the end of the month, you sort the slips into groups to see where the money went. That is an analysed petty cash book. Each payment goes in the total column, and again in its analysis column. So the analysis columns always add across to the total.
-
-Method. The book has a receipts side on the left, like a debit side, and a payments side on the right. Start with the opening balance in the receipts column, with the date and the words balance brought down. Enter each payment with its date and details, once in the total column and once in its analysis column. Then add every column and check the analysis totals add across to the total. Last, the top-up. Under the imprest system, the business gives back exactly the amount spent, as a receipt from the bank. Then the balance carried down is the full float, both sides total the same, and the balance comes down next month.
-
-Worked example. Here is a real question from June 2025. Tariq paid two hundred and fifty dollars into petty cash on 1 January. We must prepare the petty cash book for January, balance it and bring the balance down. Nine marks. Here are the six payments for January. On the thirty-first, Tariq tops up petty cash from the bank to restore the opening balance. The opening two hundred and fifty goes in receipts. Then the six payments go on the payments side, each in the total column. Together they come to one hundred and ten dollars. Now the analysis. Postage stamps, stationery and printer ink go to postage and stationery: forty-eight. The taxi and train fares go to travel: thirty-two. The cleaner goes to cleaning: thirty. Forty-eight, thirty-two and thirty add up to one hundred and ten. On the thirty-first, one hundred and ten comes in from the bank, in receipts. The balance carried down is two hundred and fifty. Both sides total three hundred and sixty, and two hundred and fifty comes down on 1 February. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is putting the top-up from the bank on the payments side. Money coming into petty cash is a receipt. Another is carrying down the cash left before the top-up, one hundred and forty, instead of the restored float of two hundred and fifty.
-
-Your turn. Now you try. Read the petty cash details for Sami's shop, then prepare the petty cash book for March. Pause here and work it out.
-
-Answer. Total spent is eighty-five dollars. Postage is nine plus sixteen, twenty-five. Travel is fourteen plus twenty-one, thirty-five. Cleaning is twenty-five. They add across to eighty-five. Eighty-five comes in from the bank. The balance carried down is the float, one hundred and fifty. Both sides total two hundred and thirty-five, and one hundred and fifty comes down on 1 April. Remember: opening balance in receipts, each payment twice, cross-check the totals, top up by the amount spent, then balance and bring down the float. Now try the practice questions.
+Imagine a tin of small money at a school office. Money goes in from the top, and tiny payments go out, like stamps and taxi fares.
+In the exam, you write a petty cash book. Money received goes in the Receipts column on the left. Each payment goes in the Total column.
+Then each payment is written again, in its own column, like Travel or Postage. That is called analysis, which means sorting by type.
+And Ledger is the column for money paid to a supplier's account, not for an everyday expense.
+Copy these into your notes. Balance b/d means money brought down from before. Cash book, Bank, is the money coming in to top up.
+And Balance c/d means money carried down to the next month.
+The float is the fixed amount the box starts with, and the top up brings it back to that float.
+Step one. Write the opening money in Receipts, with Balance b/d.
+Step two. For each slip, write date, details, the figure in Total, and again in its column.
+Step three. Add up every column. The sorted columns must add up to the Total.
+Step four. Write the top up in Receipts, then Balance c/d, two equal totals, and Balance b/d.
+Exam trap! The top up money is coming in. It never goes on the payments side.
+And every line needs its date and details, not only a number. Marks are given for them together.
+A real exam question, January twenty twenty-three, Paper one. Sven has a float of one hundred and fifty dollars. Prepare the petty cash book for August.
+Start with one hundred and fifty in Receipts. Then the first two slips: travel fourteen, stamps twenty-six eighty.
+Fabrizi is a supplier, so thirty goes to Ledger. Parcel post forty-five is Postage. Taxi nine sixty is Travel.
+Now add up. Total one hundred and twenty-five forty. Travel twenty-three sixty, Postage seventy-one eighty, Ledger thirty.
+The bank gives back what was spent: one hundred and twenty-five forty. Carry one hundred and fifty down.
+Both sides total two hundred and seventy-five forty. Then bring one hundred and fifty down on the first of September.
+Here are the lines from the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. Can you balance this book, bring the balance down, and restore the imprest?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Two hundred came in, and one hundred and thirty-six eighty went out. So Balance c/d is sixty-three twenty.
+Both totals are two hundred. On the first of February, bring down sixty-three twenty. Then the cash book gives one hundred and thirty-six eighty.
+Remember. Payments go in Total and in one column. The top up equals the money spent.

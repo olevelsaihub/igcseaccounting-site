@@ -1,11 +1,25 @@
-Idea. A shop with two hundred credit customers cannot add up two hundred accounts every month. Instead, it posts the month's totals from its books into one account: the trade receivables ledger control account. It looks like any ledger account: debit on the left, credit on the right. What raises the amount customers owe is a debit. What lowers it is a credit.
-
-Method. First, enter both opening balances on the first day, debit and credit separately. Then cross out items that do not belong, such as cash sales and the other ledger's discounts. If some customers have overpaid at the end, carry that amount down on the debit side. Then find the main balance, write equal totals, and bring both balances down.
-
-Worked example. Here is a real question from June 2024. Prepare Jonas's trade receivables ledger control account for March, balance it, and bring the balances down. Ten marks. Here is Jonas's data from the paper. Notice two traps: cash sales, and discounts received. Neither belongs in a receivables control account. Enter the opening balances separately: forty-two thousand five hundred on the debit side, and eight hundred and fifty on the credit side. Sales, refunds to customers and dishonoured cheques raise what customers owe, so they are debits: fifty-one thousand two hundred and sixty, two hundred and fifty, and four hundred and thirty-one. Receipts, discount allowed and sales returns lower the debt, so they are credits: thirty-six thousand five hundred, six hundred and fifty, and two thousand three hundred and forty-five. One customer overpaid by one thousand two hundred. That is a credit balance, so carry it down on the debit side. The debit side totals ninety-five thousand six hundred and forty-one. The credits so far are forty thousand three hundred and forty-five. The difference, fifty-five thousand two hundred and ninety-six, is the main balance carried down. On the first of April, bring the main balance, fifty-five thousand two hundred and ninety-six, down on the debit side. Customers owe Jonas this amount. The one thousand two hundred carried down on the debit side comes down on the credit side. Jonas owes that customer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is including cash sales or discounts received. They do not affect what credit customers owe. Another is netting the opening balances into one figure. Each balance stays on its own side.
-
-Your turn. Now you try a trade payables control account. Leave out what does not belong, then balance it. Pause here and work it out.
-
-Answer. Leave out cash purchases and discount allowed. Credits: eight thousand four hundred plus twelve thousand six hundred, twenty-one thousand. Debits: twelve thousand and fifty. The balance carried down is eight thousand nine hundred and fifty, brought down on the credit side. Remember: opening balances, cross out the traps, post each item, then balance and bring down. Now try the practice questions.
+A wholesaler sells to many shops who pay later. He wants one page showing what all of them owe.
+In the exam, you write: the control account. It uses the totals for the whole period, not each sale. Control means it checks all the single customer pages. Receivables means money coming to us.
+It is a big letter T. Left is debit: what makes them owe more. Right is credit: what makes them owe less.
+Balance b/d means brought down, what was owed at the start. Balance c/d means carried down, what is still owed at the end.
+Copy these into your notes. Debit: the opening balance and the sales day book, the list of credit sales.
+Credit: money received, returns, bad debts, and set off. Returns inwards are goods sent back to us. A bad debt is money we will never get, called irrecoverable.
+Set-off means one shop both buys from us and sells to us, so we cancel one debt against the other. Journal is the book where such entries are first written.
+Step one. Put the opening balance on the debit side, for customers.
+Step two. Take each figure and ask: owe more, or owe less? A returned cheque means the bank refused to pay, so they owe more again.
+Step three. Leave out cash sales. Write the date, details and amount for everything else.
+Step four. Balance c/d, two equal totals, then Balance b/d.
+Exam trap! Cash sales are paid at once. Nobody owes anything, so they stay out.
+And set-off goes on the credit side here. It lowers what the customer owes. Check this line twice, because it is easy to flip.
+A real exam question, from June twenty nineteen, Paper one. Josephine gave these figures. Prepare the control account and bring the balance down. Seven marks.
+Opening balance, debit. Credit sales, debit. Cash sales, left out. Every line gets its date, what it is, and the amount.
+On the credit side: returns, bad debts, cash received and set off. Each one makes the customers owe less.
+Carry down sixty-eight thousand four hundred and twenty-eight. Total both sides, and bring it down.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one R. Can you prepare Hanif's account? Watch the returned cheque.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. On the debit side: the balance, the sales, and the returned cheque.
+On the credit side: bank, discount, set off, bad debts and returns. Each of these lowers what the customers owe.
+Carry down sixteen thousand three hundred and twenty. Totals match, then bring it down. Well done!
+Remember. Owe more, debit. Owe less, credit. Cash sales stay out.

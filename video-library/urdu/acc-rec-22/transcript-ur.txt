@@ -1,11 +1,22 @@
-Idea۔ جب آپ bicycle خریدتے ہیں تو اس کی قیمت دیتے ہیں، اور شاید اسے گھر لانے کی delivery charge۔ بعد میں آپ puncture کی مرمت اور insurance کے پیسے دیتے ہیں۔ پہلے خرچ آپ کو bike دلاتے ہیں۔ بعد کے خرچ اسے چلتا رکھتے ہیں۔ Businesses بھی costs کو ایسے ہی الگ کرتی ہیں۔ Capital expenditure، non-current asset خریدتی ہے، اسے استعمال کے لیے تیار کرتی ہے، یا اسے بہتر بناتی ہے۔ Revenue expenditure، business چلاتی ہے اور assets کو کام کے قابل رکھتی ہے۔
-
-Method۔ ہر item کے لیے پوچھیں: کیا یہ non-current asset خریدتی، تیار کرتی یا بہتر بناتی ہے؟ اگر ہاں، تو capital ہے۔ اگر یہ استعمال، چلانے یا مرمت کا خرچ ہے، تو revenue ہے۔ صرف ایک column پر tick کریں۔ جوڑوں پر نظر رکھیں۔ نئی van پر پہلا sign capital ہے، مگر بعد میں اسے دوبارہ paint کرنا revenue ہے۔ Premises خریدنے کی legal fees capital ہیں، مگر loan interest revenue ہے۔ Extension capital ہے، repair revenue ہے۔ اگر totals مانگے جائیں تو capital items کی list بنا کر جمع کریں، پھر revenue کے ساتھ یہی کریں۔ Working دکھائیں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ Motor vehicle خریدتے وقت ہر item کے لیے tick کریں کہ capital ہے یا revenue expenditure۔ پانچ marks، ہر row کا ایک۔ Vehicle کی قیمت ایک non-current asset خریدتی ہے، اس لیے یہ capital ہے۔ Delivery cost vehicle کو business تک، استعمال کے لیے تیار پہنچاتی ہے، اس لیے یہ بھی capital ہے۔ Extended warranty آنے والے سالوں کی repair cover کی قیمت ہے، جب vehicle استعمال ہو رہی ہو۔ یہ running cost ہے، اس لیے revenue۔ Fuel vehicle چلانے میں ختم ہوتا ہے، اور insurance ایک باقاعدہ running cost ہے۔ دونوں revenue ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ delivery یا installation کو revenue سمجھ لیں۔ یہ costs نئے asset کو استعمال کے لیے تیار کرتی ہیں، اس لیے یہ capital ہیں۔ ایک اور غلطی: insurance یا fuel کو capital سمجھنا کیونکہ وہ van کے اسی دن ادا ہوئے۔ تاریخ سے فرق نہیں پڑتا۔ یہ running costs ہیں۔
-
-Your Turn۔ اب آپ کریں۔ Lee café کھول رہا ہے۔ طے کریں کہ ہر cost capital ہے یا revenue، پھر ہر group کا total نکالیں۔ رک کر طے کریں۔
-
-Answer۔ Machine، اس کی installation اور نئی shelving capital ہیں۔ Repair، loan interest اور coffee beans revenue ہیں۔ Capital: تین ہزار plus دو سو plus چار سو، تین ہزار چھ سو dollars۔ Revenue: اسی plus ایک سو پچاس plus پانچ سو، سات سو تیس dollars۔ یاد رکھیں: جو non-current asset خریدے، تیار کرے یا بہتر بنائے وہ capital ہے۔ جو چلائے یا مرمت کرے وہ revenue ہے۔ ایک column پر tick کریں، پھر ہر group کا total نکالیں۔ اب practice questions کریں۔
+آپ کی family ایک motorbike خریدتی ہے۔ پہلے آپ bike کے پیسے دیتے ہیں۔ پھر ہر week، petrol کے۔ یہ دونوں payments بہت فرق ہیں! Bike آپ کے پاس رہتی ہے۔ Petrol جلدی ختم۔
+کوئی بڑی چیز خریدنے پر لگا پیسہ، جو سالوں رکھیں۔ Exam میں آپ لکھیں: Capital expenditure۔ Expenditure بس spending۔ خود bike کو سوچیں۔
+اسے چلتا رکھنے پر بار بار لگا پیسہ۔ Exam میں آپ لکھیں: Revenue expenditure۔ یہ petrol کی طرح جلدی use ہو جاتا ہے۔
+Business میں، سالوں رکھی جانے والی بڑی چیزیں non-current assets کہلاتی ہیں۔ Vans، machines اور buildings۔ انہیں خریدنا، ready کرنا، یا بہتر بنانا capital ہے۔ یہ وہ چیزیں ہیں جو سال ہا سال shop کا کام چلاتی ہیں۔
+یہ lists لکھ لیں۔ Capital: vehicle کی cost، delivery، installation، یعنی fit کرنا، اور building کی legal fees۔
+Revenue: fuel، insurance، repairs، repainting اور maintenance۔ Maintenance مطلب دیکھ بھال، تاکہ چلتی رہے۔ Insurance وہ پیسہ ہے کہ accident ہو تو کوئی help کرے۔
+Step one۔ ہر item پر پوچھیں: کیا یہ رکھنے والی بڑی چیز خریدتا، ready کرتا، یا improve کرتا ہے؟ Improve مطلب پہلے سے بہتر بنانا۔
+Step two۔ اگر نہیں، تو کیا یہ اسے چلانے یا ٹھیک کرنے کے لیے ہے؟ تو revenue۔
+Step three۔ ہر row میں بس one tick لگائیں۔
+Step four۔ اگر question totals مانگے، تو ہر list الگ add کریں، اور working دکھائیں۔
+Exam trap! Same day پر pay کرنے کا مطلب capital نہیں۔ نئی van کی Insurance پھر بھی revenue ہے۔ اگلے سال دوبارہ دیتے ہیں۔
+Interest وہ extra ہے جو ادھار لینے پر دیتے ہیں۔ Loan پر Bank interest revenue ہے، چاہے loan سے building خریدی ہو۔
+ایک real exam question، June twenty twenty-four، Paper one سے۔ Is each item capital or revenue expenditure, when buying a motor vehicle? Five marks.
+Vehicle خود، capital۔ Delivery اسے ہم تک ready لاتی ہے، تو وہ بھی capital۔ ہر row پر یہی چھوٹا سوال پوچھیں۔
+Extended warranty بعد کی repair کے cover کا پیسہ ہے۔ یہ اسے چلانا ہے۔ Revenue۔ Fuel اور insurance، revenue۔ Warranty مطلب خراب ہو تو repair کا وعدہ۔
+اور یہ رہی mark scheme۔ ہر row کا one mark۔ تو کوئی row خالی مت چھوڑیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one R۔ Capital or revenue, for each of these five?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ نئی machinery، capital۔ Repairs، revenue۔ Factory extension کی Legal fees، capital، کیونکہ یہ building کو بڑا کرنے کا حصہ ہیں۔
+نئی vehicle پر first sign اسے ready کرتا ہے، تو capital۔ بعد میں again paint کرنا revenue ہے۔ Machinery repairs بس اسے پہلے جیسا کرتی ہیں۔ کچھ نیا add نہیں ہوا۔
+یاد رکھیں۔ Buy، get ready، improve: capital۔ Run اور repair: revenue۔ شاباش!

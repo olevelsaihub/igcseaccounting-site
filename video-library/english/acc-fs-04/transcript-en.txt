@@ -1,11 +1,20 @@
-Idea. You think you made fifty dollars washing cars this weekend. Then you remember you still owe five dollars for soap, and ten dollars was paid for next week's wash. Your real earnings are thirty-five dollars. A business does the same. Its first profit figure is the draft profit. After year-end adjustments or corrections, it becomes the revised profit.
-
-Method. Write the draft profit at the top. For each item, ask: does it add an expense, or take one away? Does it add income, or take it away? That gives you the sign. Only adjust the part that belongs to this year. If a three-month bill of nine hundred dollars has two months in this year, only six hundred counts. Put each item on its own line, with brackets for a deduction. Then add up, and label the final figure revised profit for the year.
-
-Worked example. Here is a real question from June 2025. Calculate Ruhi's revised profit for the year ended thirty-first March 2025. Five marks. The draft profit is thirty-seven thousand eight hundred. Four items were left out. Note the trade receivables of twelve thousand three hundred. We need them for the provision. Rental income received in advance belongs to next year. It is not this year's income, so take it off: minus six hundred and fifty. Goods taken for own use come out of purchases. Cost of sales falls, so profit rises: plus two hundred and eighty. Depreciation was understated by four hundred. That is an extra expense, so minus four hundred. The new provision is two per cent of twelve thousand three hundred: two hundred and forty-six. Another expense, so minus. Thirty-seven thousand eight hundred, minus six hundred and fifty, plus two hundred and eighty, minus four hundred, minus two hundred and forty-six. The revised profit is thirty-six thousand, seven hundred and eighty-four dollars. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is taking goods for own use off profit. Recording them lowers cost of sales, so profit goes up. Another is using the whole receivables balance as the provision. Use the percentage only.
-
-Your turn. Now you try. Start from Tariq's draft profit and adjust for each item. Pause here and work it out.
-
-Answer. Electricity owing is a missed expense: minus three hundred and fifty. Own-use goods: plus five hundred. Cutting the provision by two hundred adds two hundred. Commission in advance: minus four hundred. The revised profit is twenty-four thousand four hundred and fifty dollars. Remember: start from the draft profit, give each item its sign and this year's amount, then label the revised profit. Now try the practice questions.
+You count your pocket money and say, I saved five hundred rupees. Then you remember... you still owe your friend for a samosa. Your real saving is smaller! So was your first number wrong? A little, yes. You had to fix it.
+A trader does the same. First she works out a rough profit, the money she thinks she earned. In the exam, you write: the Draft profit for the year. Draft means a first try, like rough work.
+Then she fixes the things she forgot, one by one. Some make profit smaller, some make it bigger. The fixed figure is the Revised profit for the year. Revised just means fixed.
+Copy these signs. An expense that was missed, minus. Income that belongs to next year, minus. Money paid to us early is not earned yet.
+Goods the owner took home for herself, plus. We had counted them as a cost of selling, and they were not.
+Step one. Write the draft profit at the top. Step two. For each item, choose plus or minus.
+Step three. Count only this year's share. Step four. Add up, and label it Revised profit for the year. A year of records has its own start and end.
+Exam trap! Taking away the goods the owner took. It feels like a loss. But the shop's costs go down, so profit goes up. The owner took them, so they were never used in selling.
+Second trap. Using the whole bill, when only part of it belongs to this year. Count the months. An invoice is simply a bill that someone sends you.
+A real question, June twenty twenty-five, Paper two. Ruhi has a draft profit of thirty-seven thousand eight hundred. Calculate the revised profit. Five marks. Four things were not yet counted.
+Rent paid to us early is for next year. Minus six hundred and fifty. Own goods, plus two hundred and eighty. We call it rental income in advance.
+Depreciation, value lost with age, was too small. So there is more expense: minus four hundred.
+A provision is money kept aside for people who may not pay. Two percent of twelve thousand three hundred is two hundred and forty-six. Minus.
+Add it all up. Thirty-six thousand, seven hundred and eighty-four.
+Here is the mark scheme. One mark for each fix with the right sign, and one for the final figure.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one. The bill covers three months, but the year ends after two of them. Which letter?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer C. Twelve hundred over three months is four hundred a month. Only two months, March and April, are in this year. So eight hundred. First find one month.
+Remember. Expense missed, take it off. And only this year's share. Well done!

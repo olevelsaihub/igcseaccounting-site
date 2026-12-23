@@ -1,46 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.979
-Idea. A business is owed money by many credit customers. From experience, it knows a small part of it will probably never be collected. So it keeps a provision for irrecoverable debts: an estimate of that loss.
+00:00:01.200 --> 00:00:10.836
+Many customers owe a shop money. The shopkeeper guesses that a small part of it will never come back. Today we find out how big that guess should be.
 
-00:00:14.550 --> 00:00:25.118
-Say customers owe ten thousand dollars, and the business uses a rate of five per cent. The provision is five per cent of ten thousand: five hundred dollars.
+00:00:11.436 --> 00:00:24.472
+In the exam, you write: provision for irrecoverable debts. A careful guess of the money we may lose. It is not a box of money. It is only a number in the books.
 
-00:00:25.700 --> 00:00:38.657
-Each year the provision is worked out again. Only the change goes to the income statement. If it grows from five hundred to six hundred and fifty dollars, the increase of one hundred and fifty is an expense.
+00:00:25.422 --> 00:00:34.028
+The money all customers owe is called trade receivables. The guess is a percent of it. Percent means out of every hundred.
 
-00:00:39.800 --> 00:00:52.792
-Method. Here is the method. First, take any debt to be written off away from trade receivables. Multiply what is left by the rate: that is the new provision. Then compare it with the old provision.
+00:00:34.628 --> 00:00:42.102
+If one debt is already known to be lost, take it away first. We do not guess about something we already know.
 
-00:00:53.350 --> 00:01:05.079
-Finally, say clearly which way it moved. If the new provision is bigger, it is an increase, which reduces profit. If it is smaller, it is a decrease, which is added to profit.
+00:00:42.701 --> 00:00:50.424
+Last year there was a guess too. So we compare. Bigger now is an increase. Smaller now is a decrease.
 
-00:01:06.200 --> 00:01:19.093
-Worked example. Here is a real question from June 2024. We must calculate the change in Shahid's provision, and say clearly whether it is an increase or a decrease. Three marks.
+00:00:52.824 --> 00:00:57.460
+Copy these lines. Take receivables, minus the bad debt.
 
-00:01:19.650 --> 00:01:34.315
-The provision is four per cent. Last year it was one thousand two hundred and five dollars. Trade receivables are twenty-eight thousand seven hundred and fifty, but that includes a debt of four hundred and fifty that will never be paid.
+00:00:58.060 --> 00:01:04.950
+Times the rate gives the new provision. For four percent, multiply by four, then divide by one hundred.
 
-00:01:34.900 --> 00:01:44.777
-Step one: take the irrecoverable debt away. Twenty-eight thousand seven hundred and fifty minus four hundred and fifty is twenty-eight thousand three hundred.
+00:01:05.550 --> 00:01:14.151
+New against old gives the change, increase or decrease. And the rate is the provision divided by receivables, times one hundred.
 
-00:01:45.350 --> 00:01:53.669
-Step two: four per cent of twenty-eight thousand three hundred is one thousand one hundred and thirty-two. That is the new provision.
+00:01:16.551 --> 00:01:19.997
+Step one. Subtract any irrecoverable debt.
 
-00:01:54.250 --> 00:02:08.553
-Step three: the old provision was one thousand two hundred and five. The new one is smaller, so the provision has decreased by seventy-three dollars. This explanation is by olevels dot com, not an official mark scheme.
+00:01:20.597 --> 00:01:23.915
+Step two. Find the percent of what is left.
 
-00:02:09.700 --> 00:02:19.181
-Common mistake. A common mistake is using the receivables before the write-off. That gives one thousand one hundred and fifty, and the wrong change.
+00:01:24.515 --> 00:01:34.116
+Step three. Read the question. Do they want the balance, or the change? The word change means last year against this year.
 
-00:02:19.750 --> 00:02:26.841
-Another is giving the new provision when the question asks for the change, or leaving out the word increase or decrease.
+00:01:34.716 --> 00:01:39.885
+Step four. For a change, write the word increase or decrease.
 
-00:02:27.950 --> 00:02:38.490
-Your turn. Now you try. Priya's provision is three per cent of trade receivables. Calculate the change and say which way it moved. Pause here and work it out.
+00:01:42.285 --> 00:01:47.729
+Exam trap! Do not take the percent before removing the lost debt.
 
-00:02:39.600 --> 00:02:55.245
-Answer. Forty-six thousand minus one thousand is forty-five thousand. Three per cent of that is one thousand three hundred and fifty. That is bigger than one thousand two hundred, so the provision has increased by one hundred and fifty dollars.
+00:01:48.329 --> 00:01:56.004
+And when they ask for the change, the new total is not the answer. Give the difference, and the direction.
 
-00:02:55.800 --> 00:03:04.907
-Remember: take off the write-off, apply the rate, then compare with the old provision and name the direction. Now try the practice questions.
+00:01:58.404 --> 00:02:12.244
+A real exam question, from June twenty twenty-four, Paper one. Shahid keeps a four percent provision. Calculate the change, and state increase or decrease. Three marks.
+
+00:02:13.194 --> 00:02:26.899
+First, remove the lost debt. Twenty-eight thousand seven hundred and fifty, minus four hundred and fifty, is twenty-eight thousand three hundred. Shahid will never get it, so it is no longer owed.
+
+00:02:27.499 --> 00:02:31.307
+Four percent of that is one thousand one hundred and thirty-two.
+
+00:02:31.907 --> 00:02:40.248
+Last year was one thousand two hundred and five. The new figure is smaller by seventy-three. That is a decrease.
+
+00:02:41.198 --> 00:02:45.926
+That is the mark scheme. Two marks for the figure and one for the word.
+
+00:02:46.526 --> 00:02:49.311
+Take a moment... and read the mark scheme.
+
+00:02:59.711 --> 00:03:09.409
+Your turn! November twenty twenty-one, Paper one. Rashida keeps a five percent provision. Can you work out the increase or decrease?
+
+00:03:10.009 --> 00:03:14.256
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:19.656 --> 00:03:26.964
+Answer. Remove the debt: thirty-eight thousand nine hundred and twenty. Same four steps as before.
+
+00:03:27.564 --> 00:03:31.434
+Five percent is one thousand nine hundred and forty-six.
+
+00:03:32.034 --> 00:03:40.260
+Minus the old one thousand six hundred and thirty-five leaves three hundred and eleven. It is bigger now, so an increase.
+
+00:03:40.860 --> 00:03:51.286
+Remember. Remove the lost debt, then take the percent. Compare with last year, and name the direction. Well done!

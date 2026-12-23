@@ -1,11 +1,23 @@
-Idea۔ ایک shop ہر مہینے سینکڑوں credit customers کو بیچتی ہے۔ ہر invoice کو sales account میں post کرنے میں بہت وقت لگے گا۔ اس لیے sales day book انہیں list کرتی ہے، اور صرف اس کا total post ہوتا ہے۔ Sales، purchases اور expenses nominal accounts ہیں۔ Sales income ہے، اس لیے اس کے totals credit side پر جاتے ہیں۔ Purchases اور expenses debit side پر جاتے ہیں، ہر petty cash analysis column کے total سمیت۔
-
-Method۔ Opening balance اس کی normal side پر رکھیں۔ Book کے totals نکالیں، مثلاً total to date plus نئی entries۔ ہر total کو اسی side پر post کریں، date اور book کے نام کے ساتھ۔ Returns کو چھوڑ دیں۔ پھر account بند کریں۔ Year-end transfer کے لیے دوسری side پر income statement لکھیں، تاکہ دونوں sides کا total برابر ہو۔ اگر question کہے account کو balance کریں تو اس کی جگہ balance carried down اور brought down استعمال کریں۔
-
-Worked Example۔ یہ جون دو ہزار تئیس، Paper ایک کا real question ہے۔ یکم مارچ کو sales account کا balance اکہتر ہزار سات سو تیس dollars تھا۔ Sales account تیار کریں، income statement میں transfer دکھاتے ہوئے۔ پانچ marks۔ مارچ میں Mitch نے Jay اور Mateta کو credit پر goods بیچے، Jay نے goods واپس کیے، اور پچاس dollars کی ایک cash sale ہوئی۔ Sales day book کا total to date تین ہزار ایک سو چورانوے تھا۔ نئی credit sales کو total to date میں جمع کریں: تین ہزار ایک سو چورانوے plus پانچ سو ستر plus تین سو سولہ، چار ہزار اسی۔ Sales income ہے، اس لیے opening balance credit side پر جاتا ہے۔ Day book کا total اور cash sale بھی credit side پر post کریں۔ Jay کی پچاسی dollars کی return sales returns account میں جاتی ہے، یہاں نہیں۔ Credit side کا total پچھتر ہزار آٹھ سو ساٹھ ہے۔ اسے debit side پر income statement میں transfer کریں، تاکہ دونوں sides برابر ہوں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ sales day book کے total کو debit کر دیں۔ Sales income ہے، اس لیے یہ credit ہے۔ ایک اور غلطی: جب question transfer مانگے تو balance carried down لکھ دینا۔ Label income statement ہونا چاہیے۔
-
-Your Turn۔ اب آپ کریں۔ Data پڑھیں، پھر مئی کا purchases account تیار کریں، income statement میں transfer دکھاتے ہوئے۔ یہاں رک کر حل کریں۔
-
-Answer۔ Day book کا total تین ہزار ایک سو ہے۔ Debit side اٹھارہ ہزار چار سو plus تین ہزار ایک سو plus نوے ہے: اکیس ہزار پانچ سو نوے۔ Return purchases returns account میں جاتی ہے۔ Purchases ایک expense ہے، اس لیے balance اور totals debits ہیں۔ اکیس ہزار پانچ سو نوے credit side پر income statement میں transfer ہوتے ہیں۔ یاد رکھیں: opening balance اس کی normal side پر، book totals اسی side پر post کریں، پھر income statement میں close کریں۔ اب practice questions کریں۔
+canteen والے uncle ہر چھوٹی sale ایک rough list میں لکھتے ہیں۔ month کے آخر میں ہر one کو دوبارہ copy نہیں کرتے۔ سب add کر کے بس total لکھتے ہیں۔
+Exam میں آپ لکھیں: ادھار پر بکی goods کی list، Sales day book۔ Credit یعنی customer بعد میں pay کرے گا۔
+پھر total جاتا ہے sales، یا purchases، یا کسی cost کے page پر۔ Exam میں آپ لکھیں: nominal accounts۔ یہ چیزوں کے pages ہیں، لوگوں کے نہیں۔
+کمایا پیسہ، جیسے sales، right پر، جسے credit کہتے ہیں۔ خرچ پیسہ، جیسے purchases اور travel، left پر، جسے debit کہتے ہیں۔
+یہ لکھ لیں۔ Sales day book کا total sales کی credit side پر۔ Purchases day book کا total purchases کی debit side پر۔
+Petty cash چھوٹے خرچوں کے سکوں والا ڈبہ ہے۔ اس کے totals ہر expense account کی debit side پر۔ سال کے آخر میں آپ لکھیں Income statement۔
+Step one۔ پہلے opening balance، اس کی اپنی side پر۔
+Step two۔ ہر book total نکالیں، اور اسی side پر add کریں۔ date اور book کا نام لکھیں۔
+Step three۔ returns چھوڑ دیں۔ واپس آتی goods کا اپنا page ہے۔
+Step four۔ page بند کرنے کو، question transfer کہے تو Income statement لکھیں۔ balance کہے تو Balance c/d لکھیں۔
+Exam trap! Customer goods واپس بھیجتا ہے۔ اسے sales account میں مت ڈالیں۔ وہ sales returns میں جاتا ہے۔
+اور cash sales بھی گنتی ہیں۔ فوراً دیا پیسہ day book میں نہیں ہوتا۔ وہ cash book سے آتا ہے۔
+ایک real exam question، June twenty twenty-three، Paper one R سے۔ Prepare the sales account for the year, showing the transfer to the income statement. Five marks.
+پہلے day book۔ Three thousand one hundred and ninety-four، plus Jay کے five hundred and seventy، plus Mateta کے three hundred and sixteen۔
+اب account۔ Sales کمایا پیسہ ہے، تو پرانا balance right پر۔ day book total بھی وہیں، اور cash sale بھی۔
+add کریں۔ Seventy-five thousand eight hundred and sixty۔ left پر Income statement لکھیں۔ دونوں totals match۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ Can you prepare the travel expenses account, and balance it?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Travel خرچ ہے، تو دونوں amounts left پر۔ Eighty، پھر petty cash book سے forty۔
+Balance کریں، right پر one hundred and twenty۔ Totals match۔ پھر first April کو left پر نیچے bring کریں۔
+یاد رکھیں۔ books کے Totals balance والی side پر ہی جاتے ہیں۔ Transfer ہو تو income statement۔ Balance ہو تو carried down۔ شاباش!

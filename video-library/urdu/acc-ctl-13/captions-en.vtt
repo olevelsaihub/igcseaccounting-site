@@ -1,43 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.539
-You write a cheque to a friend on Friday. Your notebook already shows the money gone. But the bank only takes it out when your friend pays it in. For a few days, the two records differ.
+00:00:01.200 --> 00:00:18.935
+A shopkeeper writes a cheque to pay his supplier. A cheque is a written note asking the bank to pay. But the supplier keeps it in his pocket for a week! So has the money left the bank? Not yet!
 
-00:00:15.100 --> 00:00:27.007
-A bank reconciliation statement explains these timing differences. There are two: unpresented cheques, which the bank has not paid yet, and outstanding lodgements, which the bank has not added yet.
+00:00:19.535 --> 00:00:28.853
+So the shopkeeper has taken it off his money, but the bank has not. In the exam, you write: Unpresented cheque.
 
-00:00:28.150 --> 00:00:41.296
-Start from the updated cash book balance. Add unpresented cheques, because the bank has not taken that money out yet. Deduct outstanding lodgements, because the bank has not added them yet.
+00:00:29.803 --> 00:00:49.679
+The other way round: he drops cash into the bank at night, and the bank has not counted it yet. In the exam, you write: Outstanding lodgement. Lodgement means money paid in. Both are just timing. The money will get there, only later.
 
-00:00:41.850 --> 00:00:54.156
-An overdraft is a negative balance, so write it in brackets and use the same rules. An overdraft of five hundred, plus an unpresented cheque of three hundred, minus an outstanding lodgement of one hundred, gives an overdraft of three hundred.
+00:00:52.079 --> 00:00:56.831
+Copy this shape. Start with your updated cash book balance.
 
-00:00:54.750 --> 00:01:03.200
-The result must equal the bank statement balance in the question. If you start from the bank statement instead, the signs reverse.
+00:00:57.431 --> 00:01:10.502
+Add the unpresented cheques. Take away the outstanding lodgements. You land on the balance per bank statement. That means the balance written on the bank's own list, on the same date.
 
-00:01:04.350 --> 00:01:18.600
-Here is a real question from June 2024. It follows on from Nabil's updated cash book. Prepare a bank reconciliation statement at thirty April. Four marks.
+00:01:12.902 --> 00:01:24.216
+Step one. Update the cash book first. A standing order is not a waiting item. The bank has already paid it, so it goes in the cash book.
 
-00:01:19.200 --> 00:01:31.565
-The bank statement shows a credit balance of three hundred and eighty-six. That is our target. Fatima's cheque of two hundred and forty-eight, and cash sales of eight hundred and ninety banked, are the timing differences.
+00:01:24.816 --> 00:01:32.893
+Step two. If you owe the bank, put that balance in brackets. Brackets mean minus.
 
-00:01:32.150 --> 00:01:41.171
-Start with the updated cash book balance of one thousand and twenty-eight. Fatima's cheque has not been paid by the bank yet, so add two hundred and forty-eight.
+00:01:33.493 --> 00:01:38.205
+Step three. Add the cheques, take away the lodgements.
 
-00:01:41.750 --> 00:01:59.300
-The cash sales of eight hundred and ninety are not on the statement yet, so deduct them. One thousand and twenty-eight plus two hundred and forty-eight, minus eight hundred and ninety, is three hundred and eighty-six. It matches the bank statement. This explanation is by olevels dot com, not an official mark scheme.
+00:01:38.805 --> 00:01:44.465
+Step four. Label every line, then check against the bank's figure.
 
-00:02:00.450 --> 00:02:09.295
-A common mistake is swapping the signs when starting from the cash book. Unpresented cheques are added, outstanding lodgements deducted.
+00:01:46.865 --> 00:01:56.732
+Exam trap! Starting from the cash book, do not add lodgements and take away cheques. It is the other way.
 
-00:02:09.850 --> 00:02:16.685
-Another is putting standing orders or bank charges in the statement. They go in the cash book first.
+00:01:57.332 --> 00:02:02.693
+And never give a number with no label. Write what each line is.
 
-00:02:17.800 --> 00:02:28.911
-Now you try. Prepare Hana's bank reconciliation statement, and check it against the bank statement. Pause here and work it out.
+00:02:05.093 --> 00:02:24.144
+A real exam question, June twenty twenty-three, Paper one R. Xi owes the bank four hundred and eighty three dollars. Prepare the bank reconciliation statement. Five marks. Do the cash book first, then the statement.
 
-00:02:30.050 --> 00:02:44.960
-Start at two thousand three hundred. Add the two unpresented cheques, four hundred and twenty and one hundred and eighty. Deduct the lodgement of six hundred and fifty. The result is two thousand two hundred and fifty, the same as the bank statement.
+00:02:25.094 --> 00:02:39.475
+A credit balance here means overdraft, minus. Yung paid money in, so add eight hundred and twenty five. The updated balance is three hundred and forty two.
 
-00:02:45.550 --> 00:02:55.560
-Remember: start from the updated cash book, add unpresented cheques, deduct outstanding lodgements, and check against the statement. Now try the practice questions.
+00:02:40.075 --> 00:02:57.908
+Add the cheques, one hundred and seven. Take away the lodgements, two hundred and seventy six. The bank should show one hundred and seventy three. One hundred and seventy three, a positive number, means Xi has money at the bank on that list.
+
+00:02:58.858 --> 00:03:00.292
+That is the mark scheme.
+
+00:03:00.892 --> 00:03:04.765
+Take a moment... and read the mark scheme.
+
+00:03:15.165 --> 00:03:25.661
+Your turn! June twenty twenty-one, Paper one. Can you prepare Daya's statement? Watch the standing order.
+
+00:03:26.261 --> 00:03:31.309
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:36.709 --> 00:03:48.207
+Answer. First take the standing order out of the cash book. Eight hundred and sixty three, minus three hundred and twenty, leaves five hundred and forty three.
+
+00:03:48.807 --> 00:04:04.901
+Add the cheques, six hundred and forty. Take away the lodgements. The bank shows three hundred and two in brackets, so Daya is overdrawn at the bank. Overdrawn means she owes the bank money.
+
+00:04:05.501 --> 00:04:13.852
+Remember. Start with the updated balance. Plus unpresented cheques, minus outstanding lodgements.

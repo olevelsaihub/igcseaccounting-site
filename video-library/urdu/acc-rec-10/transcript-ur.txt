@@ -1,11 +1,26 @@
-Idea۔ office میں ایک cash tin کا تصور کریں جس میں دو سو پچاس dollars ہیں۔ staff stamps، taxis اور صفائی کے لیے تھوڑی رقم لیتے ہیں اور ہر بار ایک slip چھوڑتے ہیں۔ مہینے کے آخر میں آپ slips کو groups میں چھانٹتے ہیں تاکہ دیکھیں پیسہ کہاں گیا۔ یہی analysed petty cash book ہے۔ ہر payment total column میں جاتی ہے، اور دوبارہ اپنے analysis column میں۔ اس لیے analysis columns ہمیشہ ایک row میں جمع ہو کر total کے برابر آتے ہیں۔
-
-Method۔ book میں بائیں طرف receipts side ہے، debit side کی طرح، اور دائیں طرف payments side۔ شروع receipts column میں opening balance سے کریں، date اور balance brought down کے الفاظ کے ساتھ۔ ہر payment کو اس کی date اور details کے ساتھ لکھیں، ایک بار total column میں اور ایک بار اپنے analysis column میں۔ پھر ہر column جمع کریں، اور check کریں کہ analysis totals ایک row میں جمع ہو کر total کے برابر ہیں۔ آخر میں top-up۔ imprest system میں business بالکل اتنی رقم واپس دیتی ہے جتنی خرچ ہوئی، bank سے receipt کے طور پر۔ پھر balance carried down پورا float ہوتا ہے، دونوں sides کا total برابر ہوتا ہے، اور balance اگلے مہینے نیچے آتا ہے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا real question ہے۔ Tariq نے یکم جنوری کو petty cash میں دو سو پچاس dollars جمع کرائے۔ ہمیں جنوری کی petty cash book تیار کرنی ہے، اسے balance کرنا ہے اور balance down لانا ہے۔ نو marks۔ یہ جنوری کی چھ payments ہیں۔ اکتیس تاریخ کو Tariq opening balance بحال کرنے کے لیے bank سے petty cash کا top-up کرتا ہے۔ opening دو سو پچاس receipts میں جاتے ہیں۔ پھر چھ payments، payments side پر، ہر ایک total column میں۔ مل کر یہ ایک سو دس dollars بنتی ہیں۔ اب analysis۔ Postage stamps، stationery اور printer ink، postage and stationery میں جاتے ہیں: اڑتالیس۔ taxi اور train کے کرائے travel میں: بتیس۔ cleaner، cleaning میں: تیس۔ اڑتالیس، بتیس اور تیس جمع ہو کر ایک سو دس بنتے ہیں۔ اکتیس تاریخ کو bank سے ایک سو دس آتے ہیں، receipts میں۔ balance carried down دو سو پچاس ہے۔ دونوں sides کا total تین سو ساٹھ ہے، اور دو سو پچاس یکم فروری کو نیچے آتے ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ bank سے top-up کو payments side پر لکھ دیں۔ petty cash میں آنے والی رقم receipt ہے۔ ایک اور غلطی: top-up سے پہلے بچی ہوئی cash، ایک سو چالیس، carry down کر دینا، بحال شدہ float دو سو پچاس کی جگہ۔
-
-Your Turn۔ اب آپ کریں۔ Sami کی shop کی petty cash کی details پڑھیں، پھر مارچ کی petty cash book تیار کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ کل خرچ پچاسی dollars ہے۔ Postage نو plus سولہ، پچیس۔ Travel چودہ plus اکیس، پینتیس۔ Cleaning پچیس۔ یہ ایک row میں جمع ہو کر پچاسی بنتے ہیں۔ bank سے پچاسی آتے ہیں۔ balance carried down float ہے، ایک سو پچاس۔ دونوں sides کا total دو سو پینتیس ہے، اور ایک سو پچاس یکم اپریل کو نیچے آتے ہیں۔ یاد رکھیں: opening balance receipts میں، ہر payment دو بار، totals cross-check کریں، خرچ ہونے والی رقم کا top-up کریں، پھر balance کر کے float نیچے لائیں۔ اب practice questions کریں۔
+سوچیں، school office میں چھوٹے money کا ایک tin۔ اوپر سے money آتا ہے، اور چھوٹی payments جاتی ہیں، جیسے stamps اور taxi کا کرایہ۔
+Exam میں آپ لکھیں: a petty cash book۔ ملا ہوا money left پر Receipts column میں۔ ہر payment Total column میں۔
+پھر ہر payment دوبارہ اپنے column میں لکھتے ہیں، جیسے Travel یا Postage۔ اسے analysis کہتے ہیں، یعنی type کے حساب سے الگ کرنا۔
+اور Ledger column اس money کا ہے جو supplier کے account میں جائے، روز کے expense کا نہیں۔
+Notes میں لکھ لیں۔ Balance b/d یعنی پہلے سے آیا ہوا money۔ Cash book, Bank، وہ money جو top up کے لیے آتا ہے۔
+اور Balance c/d یعنی اگلے month کو جانے والا money۔
+Float وہ fixed amount ہے جس سے box شروع ہوتا ہے، اور top up اسے پھر float پر لے آتا ہے۔
+Step one۔ Opening money Receipts میں لکھیں، Balance b/d کے ساتھ۔
+Step two۔ ہر slip کے لیے date، details، figure Total میں، اور پھر اس کے column میں۔
+Step three۔ ہر column جمع کریں۔ الگ columns کا جوڑ Total کے برابر ہو۔
+Step four۔ Top up Receipts میں لکھیں، پھر Balance c/d، two equal totals، اور Balance b/d۔
+Exam trap! Top up والا money coming in ہے۔ یہ payments side پر کبھی نہیں جاتا۔
+اور ہر line میں date اور details چاہئیں، صرف number نہیں۔ Marks ان کے ساتھ مل کر ملتے ہیں۔
+ایک real exam question، January twenty twenty-three، Paper one۔ Sven کا float one hundred and fifty dollars ہے۔ Prepare the petty cash book for August.
+Start کریں Receipts میں one hundred and fifty سے۔ پھر پہلی two slips: travel fourteen، stamps twenty-six eighty۔
+Fabrizi supplier ہے، تو thirty Ledger میں۔ Parcel post forty-five، Postage ہے۔ Taxi nine sixty، Travel ہے۔
+اب جمع کریں۔ Total one hundred and twenty-five forty۔ Travel twenty-three sixty، Postage seventy-one eighty، Ledger thirty۔
+جو خرچ ہوا، bank واپس دیتا ہے: one hundred and twenty-five forty۔ Carry down کریں one hundred and fifty۔
+Both sides کا total two hundred and seventy-five forty۔ پھر first September کو one hundred and fifty bring down کریں۔
+یہ رہیں mark scheme کی lines۔
+تھوڑا time لیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one۔ کیا آپ یہ book balance کر کے، balance bring down کر کے، imprest restore کر سکتے ہیں؟
+اپنا جواب بولیں۔ جب ready ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Two hundred آئے، اور one hundred and thirty-six eighty گئے۔ تو Balance c/d ہے sixty-three twenty۔
+دونوں totals two hundred ہیں۔ First February کو bring down کریں sixty-three twenty۔ پھر cash book one hundred and thirty-six eighty دیتی ہے۔
+یاد رکھیں۔ Payments، Total میں اور ایک column میں۔ Top up خرچ ہوئے money کے برابر۔

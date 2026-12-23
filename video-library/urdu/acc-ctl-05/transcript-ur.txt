@@ -1,11 +1,25 @@
-Idea۔ آپ کا دوست آپ سے پیسے ادھار لے، تو دوبارہ ادھار لینے پر وہ آپ کا زیادہ مقروض ہوتا ہے، اور واپس کرنے پر کم۔ Trade receivables control account یہی سب credit customers کے لیے ایک ساتھ track کرتا ہے۔ Customers ہمارے مقروض ہیں، اس لیے جو چیز debt بڑھائے وہ debit ہے، اور جو گھٹائے وہ credit۔ یہ customer کے اپنے account کی طرح ہے۔ Trade payables control اس کا الٹ عکس ہے۔ ہم suppliers کے مقروض ہیں، اس لیے جو چیز ہمارا قرض بڑھائے وہ credit ہے، اور جو گھٹائے وہ debit۔
-
-Method۔ پہلے، کون سا account: receivables یا payables؟ پھر، کیا item میں credit customer یا supplier شامل ہے بھی؟ اگر نہیں، تو no entry۔ پھر پوچھیں: debt بڑھتا ہے یا گھٹتا ہے؟ ان items پر نظر رکھیں جو کبھی نہیں جاتے۔ Cash sales اور cash purchases سے کوئی debt نہیں بنتا۔ Provision for irrecoverable debts enter نہیں ہوتا۔ اور دوسرے ledger کے discounts اور returns دوسرے account میں جاتے ہیں۔ پھر غیر معمولی items دوبارہ دیکھیں۔ Contra تب ہوتا ہے جب ایک firm ہماری customer بھی ہو اور supplier بھی۔ ہم چھوٹی amount کو set off کرتے ہیں: receivables control میں credit اور payables control میں debit۔
-
-Worked Example۔ یہ نومبر دو ہزار پچیس کا اصل question ہے۔ Trade receivables control account میں ہر item کے سامنے tick کریں: debit، credit، یا no entry۔ پانچ marks۔ Cash sales: customer فوراً payment کرتا ہے، اس لیے کوئی debt نہیں۔ No entry۔ Payables کے ساتھ contra، customer کے debt کا کچھ حصہ ختم کرتا ہے۔ Debt گھٹتا ہے، تو credit۔ Discount allowed سے customer کم payment کرتا ہے۔ Debt گھٹتا ہے: credit۔ Customer پر لگایا گیا interest، یعنی وہ زیادہ مقروض ہے: debit۔ Returns outwards وہ goods ہیں جو ہم suppliers کو واپس بھیجتے ہیں، اس لیے یہ payables میں جاتے ہیں۔ No entry۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی contra کو receivables control کی debit side پر لکھنا ہے۔ یہ customer کا debt گھٹاتا ہے، اس لیے credit ہے۔ ایک اور غلطی، dishonoured cheque کو receipt سمجھنا ہے۔ پیسے کبھی پہنچے ہی نہیں، اس لیے customer دوبارہ مقروض ہے۔ یہ debit ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ اس بار trade payables control account ہے۔ Debit، credit یا no entry؟ رک کر فیصلہ کریں۔
-
-Answer۔ Credit purchases ہمارا قرض بڑھاتی ہیں: credit۔ Discount allowed customer کا item ہے: no entry۔ Payments ہمارا قرض گھٹاتی ہیں: debit۔ Supplier کا لگایا interest اسے بڑھاتا ہے: credit۔ Cash purchases سے کوئی debt نہیں بنتا: no entry۔ یاد رکھیں: کون سا account، کیا item اس کا ہے، اور debt بڑھتا ہے یا گھٹتا ہے۔ اب practice questions کریں۔
+ایک shopkeeper کے پاس ایک total page ہے، ادھار لینے والے سب customers کا۔ اس پر کیا آتا ہے؟ صرف وہ چیزیں جو بدلیں کہ وہ کتنے owe کرتے ہیں۔
+Exam میں آپ لکھیں: the trade receivables control account۔ Receivables یعنی وہ پیسہ جو ہمیں ملنا ہے۔ Control یعنی یہ سارے single pages کو check کرتا ہے۔
+ایک بچے کا page سوچیں۔ اگر اس پر زیادہ ادھار چڑھے، تو left پر، debit side۔ کم ہو، تو right پر، credit side۔
+Suppliers، یعنی جن shops سے ہم خریدتے ہیں، ان کے لیے other طریقہ ہے، الٹا۔ وہ page payables control account ہے۔
+Customers کے لیے یہ notes میں لکھ لیں۔ Credit sales، returned cheque اور interest charged debit ہیں۔ Returned cheque وہ ہے جسے bank نے pay کرنے سے منع کر دیا۔ Interest دیر سے pay کرنے کا extra charge ہے۔
+Money received، discount allowed، returns inwards اور bad debts written off credit ہیں۔ Returns inwards یعنی سامان جو ہمیں واپس آیا۔
+Contra تب ہوتا ہے جب ایک firm ہماری customer بھی ہو اور supplier بھی، تو ہم ایک debt دوسرے سے cancel کر دیتے ہیں۔
+Cash sales کبھی نہیں جاتیں، کیونکہ کسی پر کوئی ادھار ہی نہیں۔
+Step one۔ یہ کس کا account ہے: customers کا یا suppliers کا؟
+Step two۔ کیا یہ cash sale ہے، یا صرف دوسرے page والی بات ہے؟ تو پھر no entry۔
+Step three۔ اس سے ادھار بڑھتا ہے یا گھٹتا ہے؟ Tick سے پہلے دل میں بولیں۔
+Step four۔ ہر row میں one tick لگائیں، اور عجیب والی check کریں: contra، interest اور cheques۔
+Exam trap! Bounced cheque ملا ہوا پیسہ نہیں ہے۔ Customer اب بھی owe کرتا ہے، تو وہ واپس debit side پر جاتا ہے۔
+اور interest charged سے ادھار bigger ہوتا ہے۔ چھوٹا نہیں ہوتا۔
+ایک real exam question، November twenty twenty-five، Paper one سے۔ Tick where each would be entered in a trade receivables control account. Five marks.
+Cash sales، کوئی ادھار نہیں، تو no entry۔ Contra سے ادھار کم ہوتا ہے، تو credit۔
+Discount allowed بھی کم کرتا ہے: credit۔ Interest بڑھاتا ہے: debit۔
+Returns outwards وہ سامان ہے جو ہم suppliers کو واپس بھیجتے ہیں۔ Customers کی بات ہی نہیں۔ No entry۔ تو five میں سے two rows میں entry ہی نہیں۔
+یہ رہی mark scheme۔ ہر row کا one mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one۔ دھیان سے، یہ suppliers کا account ہے۔ ہر ایک کے لیے debit یا credit؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ ادھار خریدنے سے ہمارا debt بڑھتا ہے: credit۔ Discount received سے گھٹتا ہے: debit۔
+Interest charged: credit۔ جو سامان ہم return کریں: debit۔ Transfer، جو contra ہے: debit۔ جو ہم owe کرتے ہیں، اس کا حصہ اس firm کے ہمیں owe کرنے سے cancel کر دیتے ہیں۔ شاباش!
+یاد رکھیں۔ Customers کے لیے، زیادہ ادھار debit ہے۔ Suppliers کے لیے، زیادہ ادھار credit ہے۔

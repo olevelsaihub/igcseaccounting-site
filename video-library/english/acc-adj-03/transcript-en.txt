@@ -1,11 +1,25 @@
-Idea. A new car loses a lot of value in its first year, and less each year after. Some assets, like office shelving, are used evenly for years. So businesses can choose how to spread the cost. Here, reducing balance at twenty per cent on a twenty thousand dollar van: the charge starts high and falls. Straight line gives the same charge every year. Twenty per cent of the twenty thousand dollar cost is four thousand, every year. After year one, it is higher than reducing balance. So which suits which asset? Reducing balance suits assets that lose most value early, or need more repairs as they age, such as vehicles. Straight line suits assets used evenly over their life.
-
-Method. To discuss a method, first say how it charges depreciation. Then give the effect on profit for the year, and on the carrying value in the statement of financial position. In later years, reducing balance gives a lower charge than straight line. So profit is higher, and so is the carrying value. Straight line is the opposite. If a change is proposed, bring in the consistency concept. A method should be kept from year to year, so results can be compared. Then give a clear decision.
-
-Worked example. Here is a real question from June 2025. Shauna uses reducing balance, and is thinking of changing to straight line. Advise her whether to change, discussing both methods. Five marks. Her current method, reducing balance, gives the biggest charge in the first year, then smaller charges each year. So in later years, the expense is smaller and profit for the year is higher. Straight line gives the same charge every year. After the first year, that charge would usually be bigger, so profit would be lower, and so would the carrying value of the asset and the net assets. The advice: Shauna should not change. Keeping reducing balance also follows the consistency concept, so her yearly results can be compared fairly. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is describing the methods without saying what happens to profit or the carrying value. Another is ending with no decision, or forgetting consistency when a change is proposed.
-
-Your turn. Now you try. Tom uses straight line for his delivery vans, but the vans lose most of their value early. Advise Tom whether to change. Pause and decide.
-
-Answer. Straight line gives an equal charge, so it understates the early loss in value. Reducing balance gives high early charges that fall later, which matches how his vans lose value. Early profits would be lower, and later profits higher. Consistency says he should not change often, so his years can be compared. But here there is a good reason. So sensible advice is: change once, to reducing balance, and keep it from then on. Remember: describe each method's pattern, give its effect on profit and carrying value, bring in consistency, and make a clear decision. Now try the practice questions.
+A machine loses value every year. We call that loss depreciation. There are two ways to share it out. A machine the business keeps for years is called a non-current asset.
+Way one: the same slice every year, like the same pocket money every month. In the exam, you write: Straight line. Simple and steady.
+Way two: a big slice first, then smaller and smaller, because we take a share of what is left. You write: Reducing balance. Like eating half of what remains on a plate.
+Which one fits? If the machine helps most when it is new, use reducing balance. You write: greater benefits in the early years. It may also cost less to repair in those early years.
+And if you keep changing your way, nobody can compare this year with last year. In the exam, you write: the consistency concept. Stick to it.
+Copy this. Straight line: the same depreciation charge each year.
+A smaller charge means a higher profit for the year, and a higher carrying value. Carrying value means cost minus all the depreciation so far. The charge is the depreciation taken this year.
+Consistency: once a method is chosen, use it consistently, so results can be compared.
+Step one. What happens to the depreciation charge: up or down? Do this before you write anything else.
+Step two. Say what happens in the income statement: the profit.
+Step three. Say what happens in the statement of financial position: the carrying value. That is the list of what the business owns and owes.
+Step four. Bring in consistency, and finish with your decision.
+Exam trap! Stopping at profit is only half. Talk about the statement of financial position too. The scheme gives two marks to each statement.
+And never leave a judging question without a decision. The last mark is for your conclusion.
+A real exam question, from November twenty twenty, Paper one R. The business uses straight line at twenty percent. Evaluate the effect of changing to reducing balance. Five marks.
+Income statement first. The change will reduce the charge for depreciation, so profit for the year is higher. The charge is a cost, so a smaller cost leaves more profit.
+Now the statement of financial position. The carrying value of machinery is higher, so net assets are higher. Less value has been taken away, so more value stays.
+Conclusion: the change looks helpful, but it must follow the consistency concept.
+That is the mark scheme. Two marks for profit, two for financial position, one for the conclusion.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper two R. How does Tim apply the consistency concept when depreciating non-current assets?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Once Tim has selected a method, he should use it consistently. That is what consistency means.
+This allows him to compare results from year to year.
+Remember. Effect on profit, effect on value, then decide. A change of method breaks consistency unless there is a good reason. Well done!

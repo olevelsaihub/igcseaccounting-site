@@ -1,11 +1,23 @@
-Idea. A partner earns from the business during the year: interest, perhaps a salary, and a share of the profit. The partner also takes money out: drawings. A current account keeps track of both. Each partner has two accounts. The capital account holds the money invested, and usually stays the same. The current account records what the partner earns and takes, and changes every year.
-
-Method. What the partner earns goes on the credit side: interest on capital, salary, share of profit, and loan interest. What the partner takes goes on the debit side: drawings and interest on drawings. Take the figures from the appropriation account. Post each to its side. Then balance: the balance carried down goes on the smaller side, and is brought down on the other side, the next day.
-
-Worked example. Here is a real question from June 2022. Prepare Ming's current account for the year ended thirty-first March 2022, balance it, and bring the balance down. Eight marks. Ming's capital is fifty thousand, the current account starts at nine hundred credit, and drawings were twenty-six thousand. Interest on capital is eight per cent, interest on drawings nine per cent, and Ming's salary is eighteen thousand. Interest on drawings is nine per cent of twenty-six thousand: two thousand three hundred and forty. Interest on capital is eight per cent of fifty thousand: four thousand. Ming's share of profit, from the corrected profit, is eight thousand four hundred and forty-five. The credit side: the opening balance of nine hundred, then interest on capital, salary and share of profit. These are what Ming earned. The debit side: drawings of twenty-six thousand, and interest on drawings of two thousand three hundred and forty. These are what Ming took. Credits total thirty-one thousand three hundred and forty-five. Debits are twenty-eight thousand three hundred and forty. The difference, three thousand and five, is the balance carried down, on the debit side. Bring it down on the credit side on the first of April 2022. The business owes Ming three thousand and five dollars. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is putting drawings on the credit side. The partner takes them, so they are a debit. Another is misreading a debit balance. It does not mean a profit. It means the partner took out more than they earned.
-
-Your turn. Now you try. Read Priya's figures, then prepare her current account and balance it. Pause here and work it out.
-
-Answer. Credits total twenty-nine thousand two hundred. Debits total thirty-one thousand five hundred. So the balance carried down, two thousand three hundred, goes on the credit side, and is brought down as a debit. A debit balance means Priya took out more than she earned this year. Remember: earnings on the credit side, drawings on the debit side, then balance and bring it down. Now try the practice questions.
+The tuck shop uncle keeps a notebook for each boy: what the boy is owed, and what he took. Partners have the same kind of page. One page for each person, so nobody argues.
+Money put in at the start sits in the Capital Account. The everyday ins and outs go in the Current Account. Capital hardly changes. The current one changes every year.
+It is shaped like a big letter T. Left is debit. Right is credit.
+What the partner earns goes on the right: interest on capital, salary, and share of profit. The right side is money the business owes him.
+What the partner takes goes on the left: drawings, meaning money taken for yourself, and interest on drawings.
+A balance on the right means the business owes the partner. In the exam, you write: The amount owed by the partnership to the partner.
+A balance on the left means he took too much. In the exam, you write: taken more money than allowed.
+Step one. Put the opening balance on its side. Step two. Earnings go right. Takings go left. C r means credit. D r means debit.
+Step three. Balance c/d fills the smaller side. Total both. Step four. Bring the balance down on the other side, with the next day's date. C d means carried down, and b d means brought down.
+Exam trap! An opening balance marked D r is a debit. It goes on the left.
+And each mark needs the right detail, the right amount and the right side.
+A real exam question, from November twenty twenty, Paper two. Prepare the current account of Muneeb, balance it and bring the balance down. Six marks.
+The old balance is a debit, so it starts on the left. Drawings go left too. It means Muneeb already owed the business.
+His earnings go right: ten thousand interest, twelve thousand salary, thirty-four thousand profit.
+The right side is bigger: fifty-six thousand. So the left needs seven thousand seven hundred and fifty. Then bring it down on the right.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-one, Paper two. Can you prepare Beena's current account? Draw the big T first, then place one line at a time.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The old balance, drawings, and interest on drawings go left.
+Interest on capital, salary and profit share go right. These are all things Beena earned.
+This time the left is bigger. So the balance fills the right: one thousand six hundred. Totals, fourteen thousand three hundred. Bring it down on the left.
+Remember. Earnings right, takings left. Beena has a debit balance: she took more than she earned.

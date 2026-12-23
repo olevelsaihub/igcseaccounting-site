@@ -1,11 +1,25 @@
-Idea۔ ایک shop کا rent ایک ہزار dollars ماہانہ ہے، تو سال کا rent بارہ ہزار ہے۔ year end تک اس نے صرف گیارہ ہزار دیے۔ ابھی ایک ہزار باقی ہیں۔ سال کا expense پھر بھی بارہ ہزار ہے، جو دیا گیا وہ نہیں۔ expense account میں، opening prepayment، cash paid اور closing amount owing، debit side پر جاتے ہیں۔ Opening amount owing اور closing prepayment، credit side پر جاتے ہیں۔ دونوں کا فرق، income statement کا figure ہے۔
-
-Method۔ پہلے دن opening balances لکھیں۔ پھر cash paid لکھیں۔ آخری دن closing balances carried down لکھیں۔ balancing figure، income statement میں transfer ہوتا ہے۔ پھر دونوں sides کا total نکالیں، اور اگلے دن closing balances کو الٹی side پر brought down کریں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا اصل question ہے۔ یکم مئی دو ہزار تئیس کو Alex کے ذمے ایک ہزار پانچ سو اسی wages واجب تھے، اور اس نے نو سو بیس advance میں دیے تھے۔ سال میں اس نے ستاسی ہزار نو سو دیے۔ تیس اپریل دو ہزار چوبیس کو اس کے ذمے چار ہزار دو سو تیس واجب تھے۔ پانچ marks۔ Wages ایک expense ہیں۔ Wages paid in advance، نو سو بیس، debit side پر جاتے ہیں۔ Wages owing، ایک ہزار پانچ سو اسی، credit side پر جاتے ہیں۔ دونوں balance brought down ہیں، یکم مئی دو ہزار تئیس کو۔ سال میں دیے گئے wages، ستاسی ہزار نو سو، bank سے debit side پر جاتے ہیں۔ year end پر Alex کے ذمے ابھی چار ہزار دو سو تیس ہیں۔ یہ اسی سال کا ہے، اس لیے اسے debit side پر carry down کریں۔ اس طرح یہ اس سال کے expense میں شامل ہو جاتا ہے۔ debit side کا total ترانوے ہزار پچاس ہے۔ credit side بھی اتنی ہی ہونی چاہیے۔ تو income statement کا figure، ترانوے ہزار پچاس minus ایک ہزار پانچ سو اسی، یعنی اکیانوے ہزار چار سو ستر ہے۔ چار ہزار دو سو تیس کو یکم مئی دو ہزار چوبیس کو credit side پر brought down کریں: wages still owing۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔ formula سے check کریں۔ Cash paid، minus opening amount owing، plus opening prepayment، plus closing amount owing۔ جواب پھر اکیانوے ہزار چار سو ستر آتا ہے۔
-
-Common Mistake۔ عام غلطی یہ ہے کہ cash paid کو expense لے لیا جائے۔ expense تو balancing figure ہے۔ ایک اور غلطی، opening prepayment کو credit side پر لکھنا ہے، یا balance کو اسی side پر brought down کرنا جس پر carried down کیا تھا۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Sara اپنی shop کا rent دیتی ہے۔ دو ہزار پچیس کے لیے اس کا rent payable account بنائیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ debit side پر opening prepayment، پانچ سو، اور bank، چھ ہزار تین سو، ہیں: کل چھ ہزار آٹھ سو۔ closing prepayment، آٹھ سو، credit side پر carried down ہے۔ تو income statement کا figure چھ ہزار ہے۔ دونوں sides کا total چھ ہزار آٹھ سو ہے۔ آٹھ سو کو یکم جنوری دو ہزار چھبیس کو debit side پر brought down کریں: rent paid in advance۔ یاد رکھیں: opening balances، cash، closing balances، پھر فرق income statement میں جاتا ہے۔ اب practice questions کریں۔
+ایک family کرائے کے house میں رہتی ہے۔ کبھی وہ late pay کرتے ہیں۔ کبھی early۔ تو اس سال کا rent کتنا ہوا؟ صرف اس سال کے مہینوں کا، پیسے جب بھی دیے ہوں۔
+Exam میں، اس سال کی اصل cost ایسے لکھتے ہیں: Income statement۔ یہ وہ page ہے جو profit دکھاتا ہے۔
+ہم T account بناتے ہیں۔ Left ہے debit، right ہے credit۔ جو paid کیا وہ left پر۔ پچھلے سال کا owed rent right پر۔ سمجھیں ایک گلّک ہے صرف rent کے لیے۔
+Balance b/d مطلب پچھلے سال سے نیچے لایا ہوا۔ Balance c/d مطلب اگلے سال کے لیے carried down۔ Owing مطلب استعمال کر لیا، pay نہیں کیا۔ In advance مطلب استعمال سے پہلے pay کر دیا۔
+یہ اپنے notes میں لکھ لیں، ایک cost کے لیے۔ شروع میں، owing credit ہے۔ Early والی payment debit ہے۔
+Cash دیا تو debit۔ End پر، owing کو debit side پر carry down کریں، اور early والی payment کو credit side پر۔
+Owner جو goods گھر لے جائے، انہیں Drawings لکھتے ہیں، credit side پر۔
+Step one۔ Opening balances لکھیں۔
+Step two۔ جو money دی یا ملی، وہ لکھیں۔
+Step three۔ Closing balances لکھیں جو carry down ہوں گے۔
+Step four۔ جو gap بچا، وہ Income statement کا figure ہے۔ Total کریں، پھر balances نیچے لائیں۔
+Exam trap! جو money paid ہوئی، وہ ہمیشہ سال کی cost نہیں ہوتی۔ یہاں دیے three thousand seven hundred and fifty، مگر سال کا rent three thousand ہے۔
+اور balance کو کبھی اسی side پر نیچے مت لائیں۔ یہ side swap کرتا ہے۔
+ایک real exam question، June twenty twenty-one، Paper one سے۔ Yasir کے two months کا rent باقی تھا۔ Prepare his rent account and bring the balance down. Five marks.
+شروع میں owed rent right پر: five hundred۔ Payment left پر: three thousand seven hundred and fifty۔
+Two مہینے five hundred کے، تو one month two hundred and fifty۔ پورا year twelve months، تو three thousand۔ یہی Income statement میں جاتا ہے۔
+انہوں نے two hundred and fifty پہلے دے دیے۔ Carry down کریں right پر، دونوں sides total کریں، اور left پر نیچے bring کریں۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper one۔ Can you prepare the wages account for Alex?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ شروع میں، early دیا ہوا left پر، اور owing right پر۔
+Cash paid left پر: eighty-seven thousand nine hundred۔ آخر کی wages owing، four thousand two hundred and thirty، وہ بھی left پر carry down ہوں گی۔
+Gap، ninety-one thousand four hundred and seventy، Income statement ہے۔ Owing کو right پر نیچے bring کریں۔ شاباش!
+یاد رکھیں۔ پہلے openings اور closings لکھیں۔ Gap income statement میں جاتا ہے۔

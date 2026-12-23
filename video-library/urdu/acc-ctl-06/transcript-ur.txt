@@ -1,11 +1,25 @@
-Idea۔ دو سو credit customers والی shop ہر مہینے دو سو accounts جمع نہیں کر سکتی۔ اس کے بجائے، وہ مہینے کے totals اپنی books سے ایک account میں post کرتی ہے: trade receivables ledger control account۔ یہ کسی بھی ledger account جیسا ہے: debit بائیں طرف اور credit دائیں طرف۔ جو چیز customers کا قرض بڑھائے وہ debit ہے۔ جو گھٹائے وہ credit۔
-
-Method۔ پہلے، پہلے دن دونوں opening balances لکھیں، debit اور credit الگ الگ۔ پھر وہ items کاٹ دیں جو یہاں نہیں آتے، جیسے cash sales اور دوسرے ledger کے discounts۔ آخر میں اگر کچھ customers نے زیادہ payment کی ہو، تو وہ amount debit side پر carry down کریں۔ پھر main balance نکالیں، برابر totals لکھیں، اور دونوں balances brought down کریں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا اصل question ہے۔ مارچ کے لیے Jonas کا trade receivables ledger control account تیار کریں، balance کریں، اور balances brought down کریں۔ دس marks۔ یہ paper سے Jonas کا data ہے۔ دو traps دیکھیں: cash sales، اور discounts received۔ ان میں سے کوئی بھی receivables control account میں نہیں آتا۔ opening balances الگ الگ لکھیں: بیالیس ہزار پانچ سو debit side پر، اور آٹھ سو پچاس credit side پر۔ Sales، customers کو refunds اور dishonoured cheques، customers کا قرض بڑھاتے ہیں، اس لیے یہ debits ہیں: اکیاون ہزار دو سو ساٹھ، دو سو پچاس، اور چار سو اکتیس۔ Receipts، discount allowed اور sales returns قرض گھٹاتے ہیں، اس لیے یہ credits ہیں: چھتیس ہزار پانچ سو، چھ سو پچاس، اور دو ہزار تین سو پینتالیس۔ ایک customer نے ایک ہزار دو سو زیادہ payment کی۔ یہ credit balance ہے، اس لیے اسے debit side پر carry down کریں۔ debit side کا total پچانوے ہزار چھ سو اکتالیس ہے۔ ابھی تک credits چالیس ہزار تین سو پینتالیس ہیں۔ فرق، پچپن ہزار دو سو چھیانوے، main balance carried down ہے۔ یکم اپریل کو، main balance، پچپن ہزار دو سو چھیانوے، debit side پر brought down کریں۔ Customers پر Jonas کی اتنی رقم واجب ہے۔ debit side پر carried down ایک ہزار دو سو، credit side پر brought down ہوتے ہیں۔ Jonas اس customer کا مقروض ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی cash sales یا discounts received شامل کرنا ہے۔ ان کا credit customers کے قرض پر کوئی اثر نہیں۔ ایک اور غلطی، opening balances کو net کر کے ایک figure بنانا ہے۔ ہر balance اپنی side پر رہتا ہے۔
-
-Your Turn۔ اب آپ trade payables control account بنائیں۔ جو یہاں نہیں آتا اسے چھوڑ دیں، پھر balance کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Cash purchases اور discount allowed چھوڑ دیں۔ Credits: آٹھ ہزار چار سو plus بارہ ہزار چھ سو، اکیس ہزار۔ Debits: بارہ ہزار پچاس۔ Balance carried down آٹھ ہزار نو سو پچاس ہے، جو credit side پر brought down ہوتا ہے۔ یاد رکھیں: opening balances، traps کاٹیں، ہر item post کریں، پھر balance کر کے brought down کریں۔ اب practice questions کریں۔
+ایک wholesaler بہت سی shops کو maal بیچتا ہے، جو بعد میں pay کرتی ہیں۔ اسے ایک page چاہیے کہ ان سب نے کتنا دینا ہے۔
+Exam میں آپ لکھیں: the control account۔ اس میں پورے period کے totals آتے ہیں، ہر sale الگ نہیں۔ Control یعنی یہ customers کے سارے الگ pages کو check کرتا ہے۔ Receivables یعنی money جو ہمیں آنی ہے۔
+یہ ایک بڑا letter T ہے۔ Left side debit: جس سے ان کا قرض زیادہ ہو۔ Right side credit: جس سے ان کا قرض کم ہو۔
+Balance b/d یعنی brought down، جو شروع میں باقی تھا۔ Balance c/d یعنی carried down، جو آخر میں ابھی باقی ہے۔
+یہ اپنے notes میں لکھ لیں۔ Debit: opening balance اور sales day book، یعنی credit sales کی list۔
+Credit: ملی ہوئی money، returns، bad debts، اور set off۔ Returns inwards یعنی واپس آئے goods۔ Bad debt یعنی money جو کبھی نہیں ملے گی، irrecoverable۔
+Set-off یعنی ایک shop ہم سے خریدتی بھی ہے اور ہمیں بیچتی بھی ہے، تو ایک قرض دوسرے سے cancel۔ Journal وہ book ہے جس میں ایسی entries پہلے لکھی جاتی ہیں۔
+Step one۔ Customers کے لیے opening balance debit side پر رکھیں۔
+Step two۔ ہر figure لیں اور پوچھیں: قرض بڑھا، یا کم ہوا؟ Returned cheque یعنی bank نے pay نہیں کیا، تو قرض پھر بڑھا۔
+Step three۔ Cash sales چھوڑ دیں۔ باقی ہر چیز کی date، details اور amount لکھیں۔
+Step four۔ Balance c/d، دو برابر totals، پھر Balance b/d۔
+Exam trap! Cash sales کے پیسے فوراً مل جاتے ہیں۔ کسی نے کچھ دینا نہیں، تو وہ باہر رہتی ہیں۔
+اور set-off یہاں credit side پر جاتا ہے۔ یہ customer کا قرض کم کرتا ہے۔ یہ دو بار check کریں، الٹا ہونا آسان ہے۔
+ایک real exam question، June twenty nineteen، Paper one سے۔ Josephine نے یہ figures دیے۔ Prepare the control account and bring the balance down. Seven marks.
+Opening balance، debit۔ Credit sales، debit۔ Cash sales، چھوڑ دیں۔ ہر line میں اس کی date، وہ کیا ہے، اور amount۔
+Credit side پر: returns، bad debts، ملا ہوا cash اور set off۔ ان میں سے ہر ایک customers کا قرض کم کرتا ہے۔
+Carry down کریں sixty-eight thousand four hundred and twenty-eight۔ دونوں sides کا Total کریں، اور bring down کریں۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one R۔ Can you prepare Hanif's account? Returned cheque کا خاص خیال رکھیں۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Debit side پر: balance، sales، اور returned cheque۔
+Credit side پر: bank، discount، set off، bad debts اور returns۔ ان میں سے ہر ایک customers کا قرض کم کرتا ہے۔
+Carry down کریں sixteen thousand three hundred and twenty۔ Totals برابر، پھر bring down کریں۔ شاباش!
+یاد رکھیں۔ Owe more یعنی قرض بڑھے تو debit۔ کم ہو تو credit۔ Cash sales باہر رہتی ہیں۔

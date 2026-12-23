@@ -1,11 +1,24 @@
-Idea۔ ایک دکان کا سوچیں جو customer کو آج سامان لینے دیتی ہے اور اگلے مہینے payment۔ اسے selling on credit کہتے ہیں۔ جب تک customer payment نہ کرے، وہ دکان کا مقروض ہے۔ وہ trade receivable ہے۔ Credit control کا مطلب ہے credit customers کو اس طرح manage کرنا کہ وہ پوری payment کریں، اور وقت پر کریں۔ Credit پر بیچنے سے زیادہ customers آتے ہیں، اس لیے revenue اور profit بڑھ سکتے ہیں۔ مگر cash دیر سے آتی ہے، اور کچھ customers شاید کبھی payment نہ کریں۔ وہ irrecoverable debts profit کم کرتے ہیں۔
-
-Method۔ customers سے وقت پر payment کرانے کے لیے: پہلے ان کی credit history check کریں، credit limits مقرر کریں، جلدی payment پر cash discount دیں، باقاعدہ statements اور reminders بھیجیں، دیر سے payment پر interest لگائیں، اور جو customers payment نہ کریں انہیں supply بند کر دیں۔ کسی proposal کو جانچنے کے لیے، ایک advantage اور ایک disadvantage دیں، ہر ایک کے ساتھ customers، revenue، profit یا cash پر اس کا اثر۔ انہیں trader سے جوڑیں، پھر واضح decision پر ختم کریں۔
-
-Worked Example۔ یہ جون دو ہزار بائیس، Paper ایک کا real question ہے۔ Martina صرف cash پر بیچتی ہے اور credit terms دینا چاہتی ہے۔ Evaluate کریں کہ اسے آگے بڑھنا چاہیے یا نہیں۔ پانچ marks۔ Advantage۔ Credit نئے customers کو کھینچ سکتی ہے جو بعد میں payment کرنا پسند کرتے ہیں۔ اس لیے Martina کا revenue اور profit بڑھ سکتا ہے۔ Disadvantage۔ کچھ customers شاید payment نہ کریں، اس لیے irrecoverable debts کا خطرہ ہے۔ انہیں write off کرنے سے profit کم ہوتا ہے، اور cash بھی دیر سے آتی ہے۔ Decision: Martina کو آگے بڑھنا چاہیے، مگر customers کے credit records check کرنے چاہییں اور credit limits مقرر کرنی چاہییں تاکہ خطرہ کم رہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ صرف ایک پہلو دیا جائے، یا decision بھول جایا جائے۔ Evaluation کو دونوں پہلو اور واضح conclusion چاہیے۔ ایک اور غلطی: payment جلدی کرانے کے لیے trade discount دینا۔ Trade discount تو list price میں سے کٹتا ہے۔ جلدی payment کا انعام cash discount ہے۔
-
-Your Turn۔ اب آپ کریں۔ Ravi عمارتی سامان credit پر بیچتا ہے، مگر کچھ builders کبھی payment نہیں کرتے۔ وہ صرف cash پر بیچنا چاہتا ہے۔ کیا اسے ایسا کرنا چاہیے؟ رک کر فیصلہ کریں۔
-
-Answer۔ صرف cash کا advantage: اب کوئی irrecoverable debts نہیں، اس لیے profit write-offs سے کم نہیں ہوتا۔ Cash بھی فوراً آتی ہے۔ Disadvantage: builders credit کی توقع کرتے ہیں، اس لیے بہت سے شاید کسی rival سے خرید لیں۔ Ravi کا revenue اور profit گر سکتا ہے۔ Decision: credit پر بیچنا جاری رکھے، مگر credit control سخت کرے، credit limits، credit checks، اور جو builders payment نہ کریں انہیں مزید سامان نہیں۔ کوئی بھی decision ٹھیک ہے، بشرطیکہ آپ کے points سے نکلتا ہو۔ یاد رکھیں: advantage اپنے اثر کے ساتھ، disadvantage اپنے اثر کے ساتھ، پھر decision۔ اب practice questions کریں۔
+آپ کی school canteen ایک friend کو آج کھانے دے، اور وہ Friday کو pay کرے۔ یہ ہے credit پر بیچنا۔ بعد میں pay کرو۔ پیسہ ابھی نہیں، بعد میں آتا ہے۔
+اور friends بھی آئیں گے۔ مگر کچھ pay کرنا بھول سکتے ہیں۔ تو canteen کو rules چاہییں۔ جو پیسہ کبھی نہ آئے وہ loss ہے، اور دیر سے آئے تو آج cash کم۔
+Exam میں آپ لکھیں: credit control۔ یعنی نظر رکھنا کہ کس پر پیسہ ہے، تاکہ وہ پورا اور time پر pay کرے۔ Trade receivable وہ customer ہے جس نے ابھی پیسے دینے ہیں۔
+ایک rule: جلدی pay کرو، تھوڑی رقم کم۔ آپ لکھیں: cash discount۔ لوگوں کو بچت پسند ہے، تو وہ جلدی کرتے ہیں۔
+دوسرا rule: دیر سے pay کرو، تو extra دو۔ آپ لکھیں: charge interest on late payment۔ Extra دینا کسی کو پسند نہیں، تو وہ جلدی کرتے ہیں۔
+اور ہر month ایک چھوٹا سا reminder۔ آپ لکھیں: monthly statements۔ اس میں لکھا ہوتا ہے کتنا باقی ہے۔
+یہ copy کریں۔ Cash discount۔ Monthly statements۔ Interest on late payment۔ ان تینوں سے لوگ جلدی pay کرتے ہیں۔
+اور strict credit control، یا cash sales only۔ Cash sales only یعنی کسی پر کچھ باقی نہیں، تو کوئی debt ڈوب نہیں سکتا۔
+Step one۔ Ways پوچھیں تو rule کا name لکھیں۔ پھر explain کہیں، تو بتائیں کیسے help ہوتی ہے۔ سوچیں: shop کیا کرے گی، اور customer پھر کیوں pay کرے گا۔
+Step two۔ Credit پر بیچنا چاہیے؟ تو ایک اچھی side دیں: new customers، زیادہ turnover اور profit۔
+Step three۔ ایک بری side دیں: irrecoverable debts، جو profit کم کرتے ہیں۔ اور cash بھی دیر سے آتا ہے۔
+Step four۔ Decide کریں: proceed کرے، یا نہ کرے۔
+Exam trap! صرف good points، یا صرف bad points، تو marks جاتے ہیں۔ both دیں، پھر decide کریں۔
+اور trade discount زیادہ خریدنے پر ملتا ہے۔ وہ early pay کرنے کا انعام نہیں۔
+ایک real exam question، June twenty twenty-five، Paper one R۔ Asif کے customers time پر pay نہیں کر رہے۔ Explain two ways he could encourage them. Four marks.
+Way one، اور وہ کیوں help کرتا ہے۔ Cash discount، اگر specified period میں pay کریں۔ Specified period یعنی ایک طے date سے پہلے۔
+Way two: regular monthly statements، جو انہیں pay کرنا یاد دلاتی ہیں۔ Statement یعنی customer پر جو باقی ہے اس کی list۔
+یہ رہی mark scheme۔ کوئی بھی two ways۔ ہر way کا ایک mark، اور reason کا دوسرا۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! November twenty twenty-three، Paper one۔ State two ways in which Vijul can encourage his credit customers to pay promptly. Promptly یعنی جلدی۔
+اپنا جواب بولیں۔ Ready ہوں تو Continue to Answer دبائیں۔
+جواب۔ One: better credit control۔ Two: charge interest on late payment۔ بس two چھوٹی lines کافی ہیں۔
+دوسرے sensible ways بھی score کرتے ہیں۔ Cash discount یا regular reminders بھی ٹھیک ہیں۔
+یاد رکھیں۔ State یعنی name لکھو۔ Explain یعنی name اور کیسے help۔ Decision میں both sides دیں۔ شاباش!

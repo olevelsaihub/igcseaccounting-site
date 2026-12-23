@@ -1,11 +1,26 @@
-Idea. A business is owed money by many credit customers. From experience, it knows a small part of it will probably never be collected. So it keeps a provision for irrecoverable debts: an estimate of that loss. Say customers owe ten thousand dollars, and the business uses a rate of five per cent. The provision is five per cent of ten thousand: five hundred dollars. Each year the provision is worked out again. Only the change goes to the income statement. If it grows from five hundred to six hundred and fifty dollars, the increase of one hundred and fifty is an expense.
-
-Method. Here is the method. First, take any debt to be written off away from trade receivables. Multiply what is left by the rate: that is the new provision. Then compare it with the old provision. Finally, say clearly which way it moved. If the new provision is bigger, it is an increase, which reduces profit. If it is smaller, it is a decrease, which is added to profit.
-
-Worked example. Here is a real question from June 2024. We must calculate the change in Shahid's provision, and say clearly whether it is an increase or a decrease. Three marks. The provision is four per cent. Last year it was one thousand two hundred and five dollars. Trade receivables are twenty-eight thousand seven hundred and fifty, but that includes a debt of four hundred and fifty that will never be paid. Step one: take the irrecoverable debt away. Twenty-eight thousand seven hundred and fifty minus four hundred and fifty is twenty-eight thousand three hundred. Step two: four per cent of twenty-eight thousand three hundred is one thousand one hundred and thirty-two. That is the new provision. Step three: the old provision was one thousand two hundred and five. The new one is smaller, so the provision has decreased by seventy-three dollars. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is using the receivables before the write-off. That gives one thousand one hundred and fifty, and the wrong change. Another is giving the new provision when the question asks for the change, or leaving out the word increase or decrease.
-
-Your turn. Now you try. Priya's provision is three per cent of trade receivables. Calculate the change and say which way it moved. Pause here and work it out.
-
-Answer. Forty-six thousand minus one thousand is forty-five thousand. Three per cent of that is one thousand three hundred and fifty. That is bigger than one thousand two hundred, so the provision has increased by one hundred and fifty dollars. Remember: take off the write-off, apply the rate, then compare with the old provision and name the direction. Now try the practice questions.
+Many customers owe a shop money. The shopkeeper guesses that a small part of it will never come back. Today we find out how big that guess should be.
+In the exam, you write: provision for irrecoverable debts. A careful guess of the money we may lose. It is not a box of money. It is only a number in the books.
+The money all customers owe is called trade receivables. The guess is a percent of it. Percent means out of every hundred.
+If one debt is already known to be lost, take it away first. We do not guess about something we already know.
+Last year there was a guess too. So we compare. Bigger now is an increase. Smaller now is a decrease.
+Copy these lines. Take receivables, minus the bad debt.
+Times the rate gives the new provision. For four percent, multiply by four, then divide by one hundred.
+New against old gives the change, increase or decrease. And the rate is the provision divided by receivables, times one hundred.
+Step one. Subtract any irrecoverable debt.
+Step two. Find the percent of what is left.
+Step three. Read the question. Do they want the balance, or the change? The word change means last year against this year.
+Step four. For a change, write the word increase or decrease.
+Exam trap! Do not take the percent before removing the lost debt.
+And when they ask for the change, the new total is not the answer. Give the difference, and the direction.
+A real exam question, from June twenty twenty-four, Paper one. Shahid keeps a four percent provision. Calculate the change, and state increase or decrease. Three marks.
+First, remove the lost debt. Twenty-eight thousand seven hundred and fifty, minus four hundred and fifty, is twenty-eight thousand three hundred. Shahid will never get it, so it is no longer owed.
+Four percent of that is one thousand one hundred and thirty-two.
+Last year was one thousand two hundred and five. The new figure is smaller by seventy-three. That is a decrease.
+That is the mark scheme. Two marks for the figure and one for the word.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-one, Paper one. Rashida keeps a five percent provision. Can you work out the increase or decrease?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Remove the debt: thirty-eight thousand nine hundred and twenty. Same four steps as before.
+Five percent is one thousand nine hundred and forty-six.
+Minus the old one thousand six hundred and thirty-five leaves three hundred and eleven. It is bigger now, so an increase.
+Remember. Remove the lost debt, then take the percent. Compare with last year, and name the direction. Well done!

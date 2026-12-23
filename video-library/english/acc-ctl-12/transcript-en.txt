@@ -1,11 +1,23 @@
-Idea. You track your pocket money in a notebook. Then your bank app shows a fee you did not know about. You add the fee to your notebook, so your balance is right. Items only on the bank statement go into the cash book. Items only in the cash book, unpresented cheques and outstanding lodgements, do not. They go in the reconciliation.
-
-Method. Start with the opening balance. Debit means money in the bank. Credit means an overdraft. Money in, such as credit transfers and interest received, goes on the debit side. Money out, such as standing orders, direct debits, bank charges and dishonoured cheques, goes on the credit side. A dishonoured cheque is a credit, because the money we recorded as received never arrived. Correct any cash book errors by the difference only. Then balance and bring down.
-
-Worked example. Here is a real question from June 2024. Nabil's cash book shows a debit balance of one thousand four hundred and ten. Prepare the updated cash book and bring the balance down. Seven marks. Five items appeared only on the bank statement: these go in. Two appeared only in the cash book: Fatima's cheque and the cash sales banked. Leave those out. Start with the debit balance of one thousand four hundred and ten. Bank interest of twenty-eight and the transfer from Bob of eighty-five are money in, so debits. Rent by standing order, three hundred and fifty. Petra's dishonoured cheque, one hundred and ten. Bank charges, thirty-five. All money out, so credits. Debits total one thousand five hundred and twenty-three. Credits are four hundred and ninety-five. The balance carried down is one thousand and twenty-eight. Bring one thousand and twenty-eight down on the debit side on the first of May. Nabil has that much in the bank. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is entering unpresented cheques or outstanding lodgements in the cash book. They are already there. Another is debiting a dishonoured cheque. The money never arrived, so it comes out of the bank balance: credit.
-
-Your turn. Now you try. Update Omar's cash book and balance it. Pause here and work it out.
-
-Answer. Leave out Sam's cheque. Debits: six hundred and twenty plus one hundred and forty, seven hundred and sixty. Credits: ninety plus fifteen, one hundred and five. The balance is six hundred and fifty-five, brought down on the debit side. Remember: opening balance, enter only the bank's items, money in on the debit side, money out on the credit side, then balance. Now try the practice questions.
+You write your pocket money in a little book. Then the bank sends its own list. It shows things you never wrote down! Your book for money is called the cash book. The bank's list is the bank statement.
+Maybe the bank took a fee, or paid some interest, which is extra money for keeping yours there. So first, you add them to your book. In the exam, you write: Cash Book, Bank Column.
+Money coming in goes on the left, called debit. Money going out goes on the right, called credit.
+Copy this. Left side: money in, like transfers from customers and bank interest.
+Right side: money out. Anything that leaves your account. Standing orders, direct debits, bank charges, which are the bank's fees, and a dishonoured cheque, which the bank refused to pay.
+Then find what is left. That is the balance, carried down and brought down.
+Step one. Put the old balance in. Debit if the money is there, credit if you owe the bank. Owing the bank is called an overdraft.
+Step two. Add only what is on the bank statement and missing from your book.
+Step three. Fix any mistake in your own book, by the difference only.
+Step four. Balance c/d, two equal totals, then Balance b/d.
+Exam trap! A cheque you wrote that the bank has not paid yet is already in your book. Do not write it again.
+The same for money you banked that the bank has not added. And a refused cheque goes on the right, not the left.
+A real exam question, June twenty twenty-four, Paper one. Nabil has one thousand four hundred and ten dollars in his cash book. Prepare the updated cash book. Seven marks. Only the items on the bank statement are new.
+Money in hand, so start on the left. Then interest, and Bob's money, both left.
+Now money out, on the right. Rent three hundred and fifty, Petra's refused cheque one hundred and ten, charges thirty five.
+What is left is one thousand and twenty eight. Both totals, one thousand five hundred and twenty three. Then bring it down on the first of May. The cheque to Fatima and the cash sales banked are only in his book, so they stay out.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty-three, Paper one. Can you calculate Sam's updated balance?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Start at two thousand six hundred and forty. The direct debit was written too big, so give back thirty six. One hundred and eighty four minus one hundred and forty eight is thirty six.
+Take away the bank charges, one hundred and eighty two. The answer is two thousand four hundred and ninety four dollars. The cheques not yet processed stay out.
+Remember. Add only what the bank knew first. Items only in your book wait for the reconciliation.

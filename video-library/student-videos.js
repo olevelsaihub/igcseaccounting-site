@@ -5,11 +5,11 @@
   window.olvAccountingVideosLoaded = true;
   const base = '/igcseaccounting/video-library/';
   const style = document.createElement('link');
-  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=39388026ec'; document.head.append(style);
+  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=0199676a89'; document.head.append(style);
   const chapterPlayerReady = new Promise(resolve => {
     if (window.olvCreateChapterPlayer) { resolve(window.olvCreateChapterPlayer); return; }
     const script = document.createElement('script');
-    script.src = base + 'chapter-player.js?v=39388026ec';
+    script.src = base + 'chapter-player.js?v=0199676a89';
     script.onload = () => resolve(window.olvCreateChapterPlayer);
     script.onerror = () => resolve(null);
     document.head.append(script);
@@ -19,11 +19,20 @@
   function loadGuidedPlayer() {
     guidedAssets ||= chapterPlayerReady.then(() => new Promise(resolve => {
       if (window.olvMountGuidedPlayer) { resolve(window.olvMountGuidedPlayer); return; }
-      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=39388026ec'; document.head.append(css);
-      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=39388026ec';
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=0199676a89'; document.head.append(css);
+      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=0199676a89';
       script.onload = () => resolve(window.olvMountGuidedPlayer); script.onerror = () => resolve(null); document.head.append(script);
     }));
     return guidedAssets;
+  }
+  // Teach Me questions and progress (Nov 2026), also used to open the worked example and practice.
+  let quizApi;
+  function loadQuizApi() {
+    quizApi ||= window.olvVideoQuiz ? Promise.resolve(window.olvVideoQuiz) : new Promise(resolve => {
+      const script = document.createElement('script'); script.src = base + 'video-questions.js?v=0199676a89';
+      script.onload = () => resolve(window.olvVideoQuiz || null); script.onerror = () => resolve(null); document.head.append(script);
+    });
+    return quizApi;
   }
   let catalogue, serial = 0;
   const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
@@ -45,6 +54,7 @@
     mounted.add(root);
     const id = root.dataset.typeLesson || root.dataset.methodCard;
     if (!/^ACC-[A-Z0-9-]+$/.test(id || '')) return;
+    const held = root.matches('[data-type-lesson]') ? holdSections(root) : null;
     // The direct lesson link stays useful even if the catalogue cannot load.
     const page = base + 'english/' + id.toLowerCase() + '/index.html';
     const entry = node('aside', undefined, 'accounting-teach-me-entry');
@@ -84,7 +94,7 @@
       close.addEventListener('click', () => dialog.close());
       header.append(heading, close); dialog.append(header);
       const body = node('div', undefined, 'accounting-video-body');
-      body.append(node('p', lesson.guidedSteps ? 'Learn one part at a time. The video pauses after each part. Continue when you are ready, or repeat it.' : 'Start with the idea, follow the worked example, then try a short question yourself.'));
+      body.append(node('p', lesson.guidedSteps ? 'The video stops for a question every few sentences; the dots on the timeline show where. Answer each one to keep watching: you cannot move past a question until you answer it, and you get one try. Your score shows at the end, and finishing the lesson opens the worked example and practice questions.' : 'Start with the idea, follow the worked example, then try a short question yourself.'));
       const video = node('video'); video.controls = true; video.playsInline = true; video.preload = 'none';
       video.setAttribute('aria-label', lesson.title + ', ' + language + ' explanation'); video.poster = base + lesson.poster;
       const track = node('track'); track.kind = language === 'English' ? 'captions' : 'subtitles'; track.srclang = 'en'; track.label = 'English'; track.src = base + lesson.captions;
@@ -103,17 +113,20 @@
       let chapterPlayer, guidedPlayer, guidedMount, selection = 0;
       const ensureGuided = () => {
         if (!lesson.guidedSteps) return Promise.resolve(null);
-        guidedMount ||= loadGuidedPlayer().then(mount => {
+        guidedMount ||= loadGuidedPlayer().then(async mount => {
           if (!mount || !dialog.isConnected) return null;
-          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus});
+          const quiz = window.olvLoadVideoQuiz ? await window.olvLoadVideoQuiz(id, lesson.language || 'en', lesson.guidedSteps) : null;
+          if (!dialog.isConnected) return null;
+          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus, quiz});
           return guidedPlayer;
         });
         return guidedMount;
       };
       const requestChapter = async seconds => {
         const request = ++selection;
-        video.pause();
         seekStatus.textContent = `Opening ${clock(seconds)}…`;
+        // 14 Nov 2026: a guided lesson pauses only when the jump is allowed (a part not watched yet keeps playing).
+        if (!lesson.guidedSteps) video.pause();
         if (lesson.guidedSteps) {
           const guided = await ensureGuided();
           if (request !== selection || !dialog.open || !dialog.isConnected) return;
@@ -167,15 +180,16 @@
     }
     lessons().then(data => {
       const lesson = data.lessons[id];
-      if (!lesson) { for (const launcher of launchers) (launcher === primary ? entry : launcher).remove(); return; }   // no video for this type yet
+      if (!lesson) { held?.finish('open'); return; }
       prepare(lesson);
       const urdu = lesson.variants?.ur;
+      lockUntilWatched(root, lesson, () => [['▶  Teach Me', primary]].concat(urdu ? [['▶  Teach Me in Urdu', entry.querySelector('.accounting-teach-me-action-urdu') || primary]] : []), held);
       if (!urdu) return;
       const urduLink = node('a', undefined, 'accounting-teach-me-action accounting-teach-me-action-urdu');
       urduLink.href = base + urdu.page;
       const urduIcon = node('span', '▶', 'accounting-teach-me-icon'); urduIcon.setAttribute('aria-hidden', 'true');
       const urduWording = node('span', undefined, 'accounting-teach-me-wording');
-      urduWording.append(node('strong', 'Teach Me in Urdu', 'accounting-video-title'), node('span', 'Urdu explanation with English accounting terms.', 'accounting-teach-me-description'));
+      urduWording.append(node('strong', 'Teach Me in Urdu', 'accounting-video-title'), node('span', 'Urdu explanation with English exam words.', 'accounting-teach-me-description'));
       const urduDuration = node('span', 'Urdu video', 'accounting-video-duration');
       urduLink.append(urduIcon, urduWording, urduDuration); primary.after(urduLink);
       const urduLaunchers = [urduLink];
@@ -184,7 +198,59 @@
         shortcut.href = base + urdu.page; launchers[1].after(shortcut); urduLaunchers.push(shortcut);
       }
       prepare(urdu, 'Urdu', urduLaunchers, urduDuration);
-    }).catch(() => {});
+    }).catch(() => held?.finish('open'));
+  }
+  /* The worked example and practice questions open once the Teach Me video has been watched to the end,
+     in English or in Urdu (either counts). Teachers always see them. They are hidden at once, before the server
+     replies (course.css hides them until data-tm-state is "open"), so they never show and then disappear. */
+  function holdSections(root) {
+    const sections = ['#worked-example', '#practice'].map(s => root.querySelector(s)).filter(Boolean);
+    if (!sections.length) return null;
+    root.dataset.tmState = 'pending';
+    const note = node('p', 'Checking your Teach Me progress…', 'accounting-teachme-checking');
+    sections[0].before(note);
+    const finish = state => { note.remove(); root.dataset.tmState = state; };
+    return {sections, finish};
+  }
+  /* 8 Nov 2026 (owner, after student feedback): a type the student has marked complete, or has already checked a
+     practice answer on, is never locked again (students who did the type before the lock came in). */
+  function alreadyWorked(typeId) {
+    try {
+      if ((JSON.parse(localStorage.getItem('igcseaccounting-completed-types-v1') || '[]') || []).includes(typeId)) return true;
+      const results = JSON.parse(localStorage.getItem('igcseaccounting-practice-results-v1') || '{}') || {};
+      return Object.values(results).some(r => r && r.typeId === typeId && r.status && (r.status !== 'draft' || r.checkKind));
+    } catch (_) { return false; }
+  }
+  function lockUntilWatched(root, lesson, open, held) {
+    if (!held) return;
+    const {sections, finish} = held;
+    if (!lesson.guidedSteps || alreadyWorked(lesson.id)) { finish('open'); return; }
+    loadQuizApi().then(api => api && api.watched(lesson.id)).then(state => {
+      if (!state || state.done || !state.signedIn) { finish('open'); return; }
+      const cards = sections.map(section => {
+        const what = section.id === 'practice' ? 'Practice questions' : 'Worked example';
+        const card = node('section', undefined, 'accounting-teachme-lock');
+        card.setAttribute('aria-label', what + ' (locked)');
+        card.append(node('p', '🔒 ' + what, 'accounting-teachme-lock-title'),
+          node('p', 'Watch the Teach Me video for this type to the end first, in English or in Urdu. Answer the questions in the video as you go. This opens straight after.'));
+        const buttons = node('div', undefined, 'accounting-teachme-lock-actions');
+        for (const [label, launch] of open()) {
+          const button = node('button', label); button.type = 'button';
+          button.addEventListener('click', () => launch.click());
+          buttons.append(button);
+        }
+        card.append(buttons);
+        section.before(card);
+        return card;
+      });
+      finish('locked');
+      const unlock = event => {
+        if (event.detail?.type !== lesson.id) return;
+        window.removeEventListener('olv:teachme-complete', unlock);
+        cards.forEach(card => card.remove()); finish('open');
+      };
+      window.addEventListener('olv:teachme-complete', unlock);
+    }).catch(() => finish('open'));
   }
   function initialise(root = document) {
     const types = [...root.querySelectorAll('[data-type-lesson]')];

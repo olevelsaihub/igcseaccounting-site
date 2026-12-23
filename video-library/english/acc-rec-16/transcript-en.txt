@@ -1,11 +1,22 @@
-Idea. Imagine you buy a bike for two hundred dollars. You pay one hundred and fifty from your own savings and borrow fifty from your sister. The bike's value equals what you borrowed plus what you put in. A business is the same. What it owns are assets. What it owes are liabilities. What the owner has put in is equity, also called capital. So assets equal liabilities plus equity.
-
-Method. Write the equation down first. To find a missing figure, rearrange it so the unknown is on its own. Liabilities equal assets minus equity. Equity equals assets minus liabilities. But equity minus liabilities never equals assets. Then put in the two figures you know and calculate. Always check that the equation still balances. Every transaction has a dual effect: two items change, and the equation still balances. Buy a machine on credit for five thousand dollars. Assets go up five thousand, and liabilities go up five thousand.
-
-Worked example. Here is a real question from November 2024. Complete the table: there is one missing figure in each row. Three marks. Here is the table, in dollars, with a question mark where each figure is missing. Row one gives liabilities of twenty thousand and equity of sixty thousand. Assets equal liabilities plus equity: eighty thousand dollars. Row two gives assets of one hundred and fifty thousand and equity of ninety-five thousand. Liabilities equal assets minus equity: fifty-five thousand dollars. Row three gives assets of eighty thousand and liabilities of eighteen thousand. Equity equals assets minus liabilities: sixty-two thousand dollars. Check each row: assets equal liabilities plus equity every time. That is one mark for each missing figure. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is adding when you should subtract. To find liabilities, take equity away from assets. Another is giving only one effect of a transaction. Two items always change.
-
-Your turn. Now you try. Tariq's business has assets of sixty-four thousand dollars and liabilities of twenty-two thousand. Find his equity, then the effect of paying a supplier. Pause here and work it out.
-
-Answer. Equity equals assets minus liabilities: sixty-four thousand minus twenty-two thousand is forty-two thousand dollars. Paying the supplier reduces the bank, an asset, by three thousand. It also reduces trade payables, a liability, by three thousand. Sixty-one thousand equals nineteen thousand plus forty-two thousand. Remember: write the equation, rearrange for the unknown, and for a transaction name two effects and check it still balances. Now try the practice questions.
+You buy a cricket kit. Part of the money is your own pocket money. Part you borrowed from your cousin. The kit is equal to both together! Nothing is lost, and nothing is magic. Every rupee in the kit came from somewhere.
+A business is the same. What it has, we call assets. What it owes to others, we call liabilities. What belongs to the owner, we call capital, or equity. The owner is the person who started the shop.
+In the exam, you write: Assets equals Capital plus Liabilities. This is called the accounting equation.
+Like a weighing scale in the bazaar, both sides must stay level. We can turn it round. Assets minus liabilities equals capital. Or liabilities equals assets minus capital. It is the same three words, only moved to different places.
+Copy these. Assets are things like premises, inventory and cash. Inventory means goods waiting to be sold. Premises means the building. Trade receivables is money customers still owe us.
+Trade payables is money we still owe to suppliers. It is a liability, not an asset. If we must pay it later, it is a liability. If we will get it, it is an asset.
+Step one. Write the equation at the top.
+Step two. For a missing number, add if assets are missing. Take away if one of the other two is missing. Then check your line. Both sides should be equal.
+Step three. For a transaction, name the two things that change, and say up or down.
+Exam trap! Capital minus liabilities does not give assets. The exam often asks you to spot this wrong one. Assets are the whole pile. You add the two parts to reach the whole, you never take one away.
+And one effect is not enough. Writing only that assets increase misses the second change.
+A real exam question, from November twenty twenty-four, Paper one. Complete the following table. Three marks. Each row has two numbers given, and one box empty.
+Row one, assets are missing, so we add. Twenty thousand plus sixty thousand equals eighty thousand. Always write the little sum first, then put the answer in the box.
+Row two, liabilities are missing, so we take away. One hundred and fifty thousand minus ninety-five thousand equals fifty-five thousand.
+Row three, equity is missing. Eighty thousand minus eighteen thousand equals sixty-two thousand.
+That is the mark scheme. One mark for each missing figure. So even if one row goes wrong, the other two can still score.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-four, Paper one. A business buys a car on credit. What happens to the equation?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Assets and liabilities will both increase. We get a car, and we owe for it. The car is something we have, so assets go up. The unpaid money is something we owe, so liabilities go up too.
+Capital stays the same, because the owner put in nothing extra. The scale stays level. Both sides grew by the same amount.
+Remember. Assets equals capital plus liabilities. Every deal changes two things. Well done!

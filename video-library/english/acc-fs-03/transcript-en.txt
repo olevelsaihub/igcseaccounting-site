@@ -1,11 +1,22 @@
-Idea. You pay back ten dollars you borrowed from a friend. Your cash goes down, but are you poorer? No. You also owe ten dollars less. Profit works the same way: it only changes when income or an expense changes. More income or less expense raises profit. More expense or less income lowers it. Capital, drawings, buying a non-current asset, or paying a debt only move assets, liabilities and capital, so profit stays the same.
-
-Method. Write the double entry first. If neither account is income or an expense, there is no effect. If income rises or an expense falls, profit increases. The opposite, and profit decreases. For an error, compare profit now with what it should be. An expense left out, such as rent owing, makes profit too high: overstated. A prepayment ignored makes the expense too high, so profit is understated. Working capital is current assets minus current liabilities. It only changes if the total of either changes. Moving cash into the bank swaps two current assets, so there is no effect.
-
-Worked example. Here is a real question from November 2024. Which transaction would affect a business's profit? One mark. Write the double entry for each option. Option A: selling an asset at its book value. Debit bank, credit the asset, with the same amount. There is no gain and no loss, so no effect on profit. Option B: paying a supplier and receiving a discount. Debit the supplier with the full debt. Credit bank with the amount paid, and discount received with the rest. Discount received is income, so profit increases. Option C: paying a debt in full. Debit the supplier, credit bank. A liability and an asset both fall. Option D: cash paid into the bank. Debit bank, credit cash. Two assets swap. Neither changes profit. So the answer is B. It is the only option that touches an income account. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is thinking any cash going out lowers profit. Drawings reduce the owner's capital, not profit. Another is getting omissions backwards. If an expense was left out, profit is too high, so it is overstated.
-
-Your turn. Now you try. For each item, decide the effect on profit for the year. Pause and decide.
-
-Answer. Capital and the van only move assets and capital, so no effect. Interest received is income: an increase. Electricity is an expense: a decrease. Missing depreciation leaves profit too high: overstated. Remember: write the double entry, check for income or an expense, then decide the direction. Now try the practice questions.
+A tuck shop boy earns money from sales, and pays bills. What is left for him is profit. If something happens... does his profit go up, go down, or stay the same? Let us learn how to tell, without doing any big sums.
+In the exam, you write: Increase, Decrease, or No effect.
+Profit moves only when money is earned, called income, or a bill is used up, called an expense. More expense, profit goes down. More income, profit goes up. Think of a seesaw.
+Abbu takes cash for home. Or the shop buys a new table it will keep. No bill, no sale. So profit does not change. Money taken home by the owner is called drawings. A big thing kept for years is a non-current asset.
+And if a page shows a figure too big, we say Overstated. Too small is Understated.
+One more word. Working capital is what you have for now, minus what you must pay soon. Current assets less current liabilities.
+Copy these. A forgotten expense makes profit overstated. A wrong extra expense makes profit understated. Miss one, and you took away too little. Add an extra one, and you took away too much.
+Step one. Ask which two pages of the records change. Each page is called an account. Every money event touches two of them.
+Step two. Is one of them income or expense? If no, tick No effect.
+Step three. If yes, decide. Expense up, Decrease. Expense down, Increase. Tick one box only in each row.
+Exam trap! Thinking all money going out lowers profit. Money taken home is drawings. It does not touch profit.
+Second trap. Getting a missing expense backwards. If you forget a bill, profit looks bigger than it should.
+A real question, November twenty twenty-three, Paper one. Jones found three mistakes. Tick the effect on profit for the year after each one is corrected. Three marks. He is a sole trader, one owner.
+Mistake one. Cash taken home was not written. Writing it now is drawings, not a bill. So, No effect.
+Mistake two. A fuel or repair bill was put on the car's page, as if it were part of the car. Moving it adds an expense. So, Decrease.
+Mistake three. Sixty-five was written as fifty-six. Nine dollars of expense is missing. Add it... profit goes down. Decrease.
+Here is the mark scheme. One mark for each correct tick.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty, Paper one. Omitting means leaving out. Which letter is it? Think about two things. The value of the old things, and the profit.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer A. Depreciation is the value a thing loses with age. Leave it out, and the thing looks too valuable, and the profit looks too big.
+Remember. No income or expense, No effect. A forgotten expense means profit is overstated. Well done!

@@ -1,11 +1,20 @@
-Idea. Your phone has a passcode, and your photos may be backed up to the cloud. A business protects its accounting records on computer in the same kinds of way. Data is at risk in two main ways. It can be lost or damaged. Or it can be seen or changed by people who should not have access. That is called unauthorised access.
-
-Method. Step one. Decide what the question is about: stopping access, stopping loss, or both. Step two. To stop access, use passwords, a firewall, anti-virus software, encryption, or locked rooms. To stop loss, take regular backups and keep copies off-site or in the cloud. Step three. Write one different measure for each mark, in a few words. No long explanation is needed for a state question.
-
-Worked example. Here is a real question from November 2025, Paper 1. State three ways that data may be protected when using a computerised accounting system. Three marks. First, stop outsiders getting in through the internet. Install a firewall. Second, stop harmful programs damaging or stealing data. Use anti-virus software. Third, stop unauthorised people using the system. Protect it with strong passwords. Check: three different ideas. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is giving the same method twice in different words. Passwords and secret login codes are one idea, so they earn one mark. Another is writing something vague, such as keep it safe, or giving a benefit of computers instead. Name a specific measure.
-
-Your turn. Now you try. Lena runs a travel agency. Read her problems, then state one way to protect her data from each risk. Pause here and work it out.
-
-Answer. The staff problem is access, so protect the accounts with a strong password. The hard drive problem is loss, so back up the data regularly and keep a copy off-site or in the cloud. Remember: decide the risk, choose a matching measure, and give one different idea for each mark. Now try the practice questions.
+Your family keeps money in a locked cupboard. A shop keeps its money records on a computer. Those records need a lock too! Imagine if a stranger could open them, or if they all disappeared. What a mess that would be.
+The records are called data. A person with no permission must not get in. In the exam, you write: unauthorised access. Unauthorised means not allowed. Access means getting in.
+Lock one. A secret word that only you know, like a secret code for your phone. In the exam, you write: Secure passwords. A good one is hard to guess. Not your name, and not one two three four.
+Lock two. A guard at the gate of the computer, who stops strangers coming in from the internet. In the exam, you write: Firewalls. It checks who is knocking, and keeps the bad ones out.
+Lock three. A virus is a harmful program, like germs for a computer. We need a medicine that catches it. In the exam, you write: Anti-virus software. It looks through the computer, finds the germ, and removes it.
+A spy program watches secretly and steals. In the exam, you write: Anti-spyware software. It could copy the shop's secrets and send them away. This tool hunts the spy.
+Copy these four into your notes. Passwords. Firewalls. Anti-virus software. Anti-spyware software. Software just means a computer program.
+Step one. Count the marks. One mark means one way. Three marks mean three ways. The word state tells you to just say it. No explaining.
+Step two. Write a short name on each line. No long story is needed.
+Step three. Check that every line is a different way.
+Exam trap! Writing the same idea twice. Passwords, and then secret codes. That is only one mark. They are the same lock with two names.
+Second trap. Writing something vague, like keep it safe. Name a real tool. Vague means not clear. The examiner cannot give a mark for a wish.
+A real question, November twenty twenty-five, Paper one. State three ways that data may be protected when using a computerised accounting system. Three marks.
+Three ways, so three lines. Stop strangers from the internet: Firewalls. Catch harmful programs: Anti-virus software. Stop people logging in: Secure passwords. Secure means strong and safe. Logging in means opening the program with your name.
+Here is the mark scheme. One mark for each. Any three different real ways would work, but these are the ones printed.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper one R. Can you name two methods? A method is simply a way of doing something.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The mark scheme gives Passwords, one mark, and Firewalls, one mark. Both stop people who are not allowed.
+Remember. Protect the data with a real tool. One different tool for each mark. Well done!

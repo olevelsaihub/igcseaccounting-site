@@ -1,11 +1,21 @@
-Idea۔ تصور کریں کہ ہر football referee مختلف rules استعمال کرے۔ کوئی بھی ایک match کا دوسرے سے موازنہ نہیں کر سکتا۔ Accountants بھی مشترکہ rules پر متفق ہیں، تاکہ accounts پر بھروسا ہو سکے اور ان کا موازنہ ہو سکے۔ ان rules کو accounting concepts کہتے ہیں۔ آپ کو چھ چاہییں، اور going concern بھی: accruals، business entity، consistency، materiality، money measurement، اور prudence۔
-
-Method۔ ہر ایک کا ایک key idea سیکھیں۔ Accruals: income اور expenses اسی period میں record کریں جس سے ان کا تعلق ہے۔ Business entity: business اپنے مالک سے الگ ہے۔ Consistency: ہر سال ایک ہی method استعمال کریں۔ Materiality: بہت چھوٹی items، جیسے stapler، کو سیدھا expense مانا جا سکتا ہے۔ Money measurement: صرف وہی record کریں جس کی money value ہو۔ Prudence: profit یا assets کو بڑھا کر نہ دکھائیں۔ Going concern: business چلتا رہے گا۔ Question میں statement سے key idea ڈھونڈیں، اسے ایک concept سے ملائیں، اور نام بالکل ٹھیک لکھیں۔ اگر description مانگی جائے، تو اسے اپنے مختصر جملے میں سمجھائیں۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا اصل question ہے۔ یہ تین descriptions دیتا ہے، اور ہر ایک کے لیے ہمیں accounting concept کا نام لکھنا ہے۔ تین marks۔ Row ایک کہتی ہے کہ کم قیمت کی items کو الگ record کرنے کی ضرورت نہیں۔ Key idea ہے: اتنی چھوٹی کہ فرق نہیں پڑتا۔ یہ materiality ہے۔ Row دو کہتی ہے کہ صرف وہی items record ہوتی ہیں جنہیں money میں ناپا جا سکے۔ Key idea ہے: money value۔ یہ money measurement ہے۔ Row تین کہتی ہے کہ business اپنے مالک سے بالکل الگ ہے۔ یہ business entity ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی business entity اور going concern کو ملانا ہے۔ Business entity کا مطلب ہے کہ مالک کو الگ رکھا جاتا ہے۔ Going concern کا مطلب ہے کہ business چلتا رہتا ہے۔ ایک اور غلطی، concept کو اسی کے نام سے بیان کرنا ہے، جیسے consistency means being consistent۔ بتائیں کہ وہ اصل میں کرتا کیا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ تین statements پڑھیں، اور ہر ایک کے لیے accounting concept کا نام لکھیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ ایک: holiday کو shop کی books سے باہر رکھا گیا، تو مالک الگ ہے۔ یہ business entity ہے۔ دو: ہر سال ایک ہی method، consistency ہے۔ تین: محتاط figure prudence ہے۔ یاد رکھیں: key idea ڈھونڈیں، اسے ایک concept سے ملائیں، اور اس کا صحیح نام لکھیں۔ اب practice questions کریں۔
+Cricket کے rules ہوتے ہیں، تاکہ ہر match fair ہو۔ Accounts لکھنے کے بھی rules ہیں! اگر ہر کوئی اپنے طریقے سے money لکھے، تو two shops کو compare کوئی نہیں کر سکتا۔
+ہر rule کا ایک نام ہے۔ Exam میں آپ لکھیں: an accounting concept۔ Concept مطلب ایک بڑا idea، ایک rule جو سب مانتے ہیں۔
+ایک مثال۔ Uncle کی shop کا پیسہ ان کے home کا پیسہ نہیں۔ وہ دونوں کو الگ رکھتے ہیں۔ تو جب Uncle بیٹے کے لیے bicycle لیں، تو وہ shop کی cost نہیں۔ Exam میں آپ لکھیں: Business entity۔
+یہ لکھ لیں۔ Accruals: costs اور income اسی time میں جاتے ہیں جس کے ہیں، cash جب بھی چلے۔ December کی بجلی December کی ہے، چاہے January میں pay کریں۔ Consistency: ہر سال ایک ہی طریقہ۔
+Materiality: بہت چھوٹی چیز، جیسے ایک pencil، الگ record نہیں ہوتی۔ Money measurement: صرف وہ، جس کی money value دی جا سکے۔ Happy worker کی قیمت نہیں لگا سکتے، تو اسے نہیں لکھتے۔
+Prudence: احتیاط کریں، profit بڑا کر کے مت دکھائیں۔ شک ہو تو چھوٹا profit لیں۔ Going concern: business چلتا رہے گا۔ اور Business entity: owner سے الگ۔
+Step one۔ Key words ڈھونڈیں۔ Step two۔ انہیں ایک concept سے match کریں۔ ایک sentence، ایک concept۔
+Step three۔ نام بالکل صحیح لکھیں۔
+Step four۔ اگر description مانگیں، تو اپنے words میں سمجھائیں، نام دہرا کر نہیں۔ Consistency کا مطلب consistent ہونا، اس پر کوئی mark نہیں۔
+Exam trap! Confidentiality، یعنی راز رکھنا، accounting concept نہیں ہے۔ یہ اچھے رویے کا rule ہے، جسے ethics کہتے ہیں۔
+اور business entity کو going concern سے mix up مت کریں۔ ایک owner کے بارے میں ہے۔ دوسرا business چلتے رہنے کے بارے میں۔
+ایک real exam question، June twenty twenty-five، Paper one۔ State which accounting concept is being described. Three marks. ہر نام کا ایک mark، تو بس نام لکھیں، کچھ extra نہیں۔ ہر row الگ سے، آرام سے پڑھیں۔
+پہلا: low value، اتنی چھوٹی کہ فرق نہیں پڑتا۔ Materiality۔
+دوسرا: measured in money۔ Money measurement۔
+تیسرا: separate from the owner۔ Business entity۔ تینوں ہو گئے۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper one۔ Which concept says profits and assets are not overstated? Assets وہ چیزیں ہیں جو business کی ہیں۔ Overstated مطلب اصل سے بڑا دکھانا۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ D، prudence۔ Prudence مطلب احتیاط، شیخی نہیں۔ جتنا profit ہے، اس سے زیادہ مت دکھائیں۔ A، business entity، owner کے بارے میں ہے۔ B، consistency، same method کے بارے میں۔ C، going concern، چلتے رہنے کے بارے میں۔
+یاد رکھیں۔ پہلے key words spot کریں۔ پھر one concept کا نام لکھیں، بالکل صحیح۔ ایک صاف نام، لمبے تُکے سے بہتر ہے۔

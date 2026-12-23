@@ -1,11 +1,23 @@
-Idea۔ ایک teacher school trip کے پیسے جمع کرتی ہے۔ وہ ایک list رکھتی ہے کہ ہر student کے ذمے کیا باقی ہے۔ وہ الگ sheet پر ایک running total بھی رکھتی ہے۔ list کا جمع اس total کے برابر ہو، تو اسے پتا چل جاتا ہے کہ list ٹھیک ہے۔ Accounting میں control account یہی کام کرتا ہے۔ یہ ایک summary account ہے جو تمام customer accounts، یا تمام supplier accounts کے totals ایک جگہ رکھتا ہے۔ یہ books of prime entry کے totals سے لکھا جاتا ہے، جیسے sales day book اور cash book، customer accounts سے نہیں۔ اس لیے یہ ایک independent check ہے۔
-
-Method۔ پہلے اہم benefits سیکھیں۔ یہ ledger کی arithmetic check کرتا ہے۔ یہ financial statements کے لیے تیار total دیتا ہے۔ یہ fraud کو روکتا ہے۔ اور errors جلدی ڈھونڈنے میں مدد دیتا ہے۔ پھر ہر benefit کو because یا so that کے ساتھ develop کریں۔ Fraud کے لیے وجہ بتائیں: control account کوئی اور شخص رکھتا ہے، اس لیے جھوٹی entry سے totals مختلف ہو جائیں گے۔ آخر میں، نام لیے گئے trader کو judgement یا advice کے ساتھ ختم کریں۔
-
-Worked Example۔ یہ جنوری دو ہزار تئیس کا اصل question ہے۔ Beth کا خیال ہے کہ اس کا control account بہت وقت لیتا ہے۔ Beth کو اسے رکھنے کے benefits Explain کریں۔ پانچ marks۔ Benefit one: یہ receivables ledger کی arithmetic check کرتا ہے۔ اس کے balance کا موازنہ تمام customer balances کے total سے ہوتا ہے۔ اگر agree ہوں، تو Beth جان لیتی ہے کہ ledger صحیح جمع ہوا۔ Benefit two: یہ fraud کو روکتا ہے۔ اسے ledger clerk کے علاوہ کوئی اور رکھتا ہے، اس لیے customer کے account میں کوئی بے ایمانی والی تبدیلی، فرق پیدا کرے گی جو نظر میں آ جائے گا۔ Conclusion: benefits وقت کے قابل ہیں، اس لیے Beth کو control account رکھنا چاہیے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی یہ بیان کرنا ہے کہ control account میں کیا جاتا ہے۔ question یہ پوچھتا ہے کہ اسے کیوں رکھا جاتا ہے۔ ایک اور غلطی یہ کہنا ہے کہ یہ ثابت کرتا ہے کہ ہر entry درست ہے۔ یہ غلط customer کے account میں posting کو ظاہر نہیں کر سکتا۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Sami کو ایک benefit وجہ کے ساتھ Explain کریں، اور اسے اپنی advice دیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ ایک اچھا جواب: یہ trade payables کا تیار total دیتا ہے، اس لیے Sami تین سو accounts جمع کیے بغیر اپنا trial balance اور statement of financial position جلدی بنا سکتا ہے۔ تو اسے یہ رکھنا چاہیے۔ یاد رکھیں: benefit کا نام لیں، because سے develop کریں، اور advice پر ختم کریں۔ اب practice questions کریں۔
+آپ کی class کا monitor thirty بچوں سے fee کے پیسے لیتا ہے۔ Teacher بھی ایک total رکھتی ہیں۔ Teacher یہ زحمت کیوں کریں؟ کیونکہ ایک total سے پوری picture فوراً دِکھتی ہے، اور monitor کا کام check ہو جاتا ہے۔
+اگر دونوں totals match نہ کریں، تو کچھ گڑبڑ ہے۔ Business میں اس one total والے page کو control account کہتے ہیں۔ ایک ان customers کا جنہوں نے ہمیں دینے ہیں، receivables۔ ایک ان suppliers کا جنہیں ہم نے دینے ہیں، payables۔
+ہر single customer کے pages کو subsidiary ledger کہتے ہیں۔ Ledger یعنی accounts کی book۔ Control account انہیں check کرتا ہے۔ یہ sales، پیسوں اور returns کی daily lists سے بنتا ہے، ان single pages سے نہیں۔
+Exam میں آپ لکھیں: it is reconciled with the subsidiary ledger accounts۔ Reconciled یعنی تب تک compare کرو جب تک match نہ ہو جائیں۔
+یہ اپنے notes میں لکھ لیں۔ پہلا: یہ جلدی سے one total دیتا ہے۔ Financial statements سال کے وہ pages ہیں جو profit، اور business کی چیزیں اور قرض دکھاتے ہیں۔
+دوسرا: یہ cheating روکتا ہے، کیونکہ اسے کوئی اور بندہ بناتا ہے۔ اگر ایک worker چوری چھپانے کو page بدلے، تو دوسرے کا total match نہیں کرے گا۔ Fraud یعنی پیسے کے لیے دھوکا۔
+تیسرا: یہ mistakes پکڑنے میں help کرتا ہے۔ اور ledger کے sums صحیح ثابت کرتا ہے۔
+مگر یاد رکھیں، یہ ہر چیز نہیں پکڑتا۔ Error of commission یعنی صحیح amount، غلط بندے کے page پر۔
+Step one۔ Marks گنیں، اور دیکھیں کتنے benefits چاہییں۔
+Step two۔ Benefit کا نام لکھیں: total، fraud، یا errors۔
+Step three۔ لکھیں کہ اس سے help کیوں ہوتی ہے۔ وہ دوسرا mark ہے۔ Because، یا which can be used to لکھیں۔
+Step four۔ اگر evaluate یا advise لکھا ہو، تو آخر میں اپنا decision دیں۔
+Exam trap! صرف benefit کا نام لکھنے پر half marks ملتے ہیں۔ ساتھ why بتائیں۔
+اور یہ مت لکھیں کہ یہ ہر غلطی پکڑتا ہے۔ نہیں پکڑتا۔ Sale غلط بچے کے page پر لکھ دیں، totals پھر بھی برابر رہیں گے۔
+ایک real exam question، June twenty nineteen، Paper one سے۔ Evaluate why a business maintains ledger control accounts. Five marks.
+two marks تک benefits کے نام، two انہیں develop کرنے کے، اور one آخری judgement کا۔ تو two benefits دیں، ہر ایک کی reason، پھر decide کریں۔ جیسے، لکھیں کہ business کو یہ بناتے رہنا چاہیے۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper one۔ یہ payables کے بارے میں ہے، وہ پیسے جو ہم نے suppliers کو دینے ہیں۔ Can you give two reasons?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ One: it provides the total figures for trade payables, which can be used to prepare the financial statements۔
+Two: it helps to prevent fraud, because a different person makes it۔ Errors پکڑنا بھی اچھا جواب ہوتا۔ شاباش!
+یاد رکھیں۔ Total، fraud، errors۔ اور ہمیشہ why بتائیں۔

@@ -1,11 +1,22 @@
-Idea۔ آپ اپنے دوست کو دس dollars ادھار دیں، تو دوست آپ کا مقروض ہے۔ لیکن اگر آپ غلطی سے shop کو دو بار payment کر دیں، تو shop آپ کی مقروض ہے۔ balance ہمیشہ بتاتا ہے کہ کون کس کا مقروض ہے۔ بہت سے credit customers والا business ان سب کے accounts ایک account میں جمع کرتا ہے۔ یہ control account ہے۔ ایک receivables کا ہوتا ہے اور ایک payables کا۔ Receivables control account کا normal balance debit ہے: وہ total جو credit customers، business کو دیتے ہیں۔ Payables control account میں یہ credit ہے: وہ total جو business اپنے credit suppliers کو دیتا ہے۔
-
-Method۔ پہلے account کا نام لیں: receivables یعنی customers، payables یعنی suppliers۔ پھر بتائیں کہ کون کس کا مقروض ہے۔ control account میں ایک ہی وقت میں دونوں sides پر balance ہو سکتا ہے۔ زیادہ تر suppliers کو پیسے دینے ہوتے ہیں، مگر ایک دو ہمارے مقروض ہو سکتے ہیں۔ دونوں balances الگ الگ brought down ہوتے ہیں۔ انہیں کبھی net off نہیں کرتے۔ غیر معمولی side کے balance کے لیے سوچیں کہ debt الٹ گیا ہے۔ کسی نے زیادہ دیا، جلدی دیا، یا payment کے بعد goods واپس کیے۔ ہر وجہ کو ایک مختصر الگ point میں لکھیں۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا اصل question ہے۔ یکم اپریل کو، Saima کے trade payables ledger control account میں چھ ہزار سات سو dollars credit تھے، اور تین سو پچاس dollars debit۔ State two reasons for a debit balance۔ دو marks۔ یہ payables account ہے، تو normal balance credit ہے۔ چھ ہزار سات سو dollars وہ ہیں جو Saima اپنے suppliers کو دیتی ہے۔ تین سو پچاس کا debit بتاتا ہے کہ کچھ suppliers، Saima کے مقروض ہیں۔ تو supplier، Saima کا مقروض کیسے ہو سکتا ہے؟ debt الٹ گیا ہے۔ پہلی وجہ: Saima نے supplier کو invoice سے زیادہ payment کی، overpaid۔ دوسری وجہ: اس نے goods آنے سے پہلے supplier کو advance میں payment کی۔ Payment کے بعد goods واپس کرنے پر بھی mark ملے گا۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی customers اور suppliers کو الٹ دینا ہے۔ payables account پر debit کا مطلب ہے کہ suppliers، business کے مقروض ہیں، الٹ نہیں۔ ایک اور غلطی، دونوں balances کو net کر کے ایک figure بنانا ہے۔ ہر balance اپنی ہی side پر brought down ہوتا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Leila کے balances پڑھیں اور دونوں parts کے جواب دیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Receivables یعنی customers، اور debit normal side ہے۔ تو نو ہزار چار سو dollars وہ total ہے جو Leila کے credit customers اسے دیتے ہیں۔ receivables پر credit balance کا مطلب ہے کہ Leila کچھ customers کی مقروض ہے۔ کسی customer نے اسے زیادہ payment کی، یا advance میں کی، یا payment کے بعد goods واپس کیے۔ یاد رکھیں: account کا نام لیں، بتائیں کون کس کا مقروض ہے، اور غیر معمولی balance کے لیے سوچیں کہ debt الٹ گیا ہے۔ اب practice questions کریں۔
+آپ کا tuck shop والا ایک notebook رکھتا ہے۔ ten children نے اسے money دینا ہے۔ کیا total جاننے کے لیے ten pages چاہئیں؟ نہیں، اگر وہ ایک summary page رکھے۔
+Exam میں آپ لکھیں: a control account۔ یہ ایک page ہے جس پر بہت سے pages کا total ہوتا ہے۔ وہ pages بھی رہتے ہیں، ہر بندے کا ایک۔
+Customers کے لیے، اس پر بچا money وہ ہے جو ان کی طرف owing ہے۔ Exam میں آپ لکھیں: the amount owing by credit customers۔
+Suppliers، یعنی جن shops سے ہم خریدتے ہیں، ان کے لیے یہ وہ money ہے جو ہماری طرف owing ہے۔ Exam میں آپ لکھیں: owing to credit suppliers۔ Credit یعنی ابھی خریدو، بعد میں pay کرو۔
+Notes میں لکھ لیں۔ عام طور پر customers کا debit balance ہوتا ہے، left پر، اور suppliers کا credit balance، right پر۔
+کبھی یہ flips ہو جاتا ہے۔ Suppliers کے page پر تھوڑا debit side پر آ جاتا ہے۔ مطلب supplier کو ہمیں money دینا ہے۔ جیسے milkman کو extra دے دیا، تو اب وہ آپ کا قرض دار۔ وجہ یہ ہے۔
+ہم نے advance میں pay کیا۔ Bill سے زیادہ، یعنی more دے دیا۔ یا payment کے بعد goods واپس بھیجے۔
+Step one۔ دیکھیں کون سا account ہے: receivables یعنی customers، payables یعنی suppliers۔
+Step two۔ Words میں بتائیں کہ کس نے کس کو دینا ہے۔ ایسے شروع کریں: the business owes، یا the business is owed۔
+Step three۔ Balance الٹی side پر ہو، تو سوچیں: زیادہ pay ہوا، پہلے pay ہوا، یا goods واپس گئے۔
+Step four۔ ہر mark کے لیے ایک چھوٹی line لکھیں۔
+Exam trap! Balance سال کی credit sales کا total نہیں ہے۔ یہ صرف وہ ہے جو اس date پر ابھی owing ہے۔
+اور دونوں کو swap مت کریں۔ Customers ہمیں دیتے ہیں۔ ہم suppliers کو دیتے ہیں۔ اور چھوٹے debit کو credit سے minus take مت کریں۔ Both دکھائے جاتے ہیں۔
+ایک real exam question، November twenty twenty-four، Paper one سے۔ State two reasons why a business may have a debit balance on its trade payables ledger control account. Two marks.
+Payables یعنی suppliers۔ Debit balance الٹی side ہے، تو supplier owes us۔ سوچیں ایسا کیسے ہوتا ہے۔ two reasons، تو two الگ lines لکھیں۔
+یہ رہی mark scheme۔ ان میں سے کوئی دو، ہر ایک کا one mark۔
+تھوڑا time لیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! November twenty twenty-five، Paper one۔ What does the closing balance on a payables account show?
+اپنا جواب بولیں۔ جب ready ہوں، تو Continue to Answer دبائیں۔
+جواب۔ D, the total amount owing to credit suppliers.
+A اور B پورے سال کے totals ہیں، بچا ہوا money نہیں۔ Sales اور purchases account میں جاتے ہیں، مگر balance صرف وہ ہے جو ابھی unpaid ہے۔ C customers کے بارے میں ہے۔ Payables یعنی جو money ہمیں pay کرنا ہے۔ شاباش!
+یاد رکھیں۔ Receivables: they owe us. Payables: we owe them.

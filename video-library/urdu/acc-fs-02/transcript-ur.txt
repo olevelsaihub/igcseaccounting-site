@@ -1,11 +1,23 @@
-Idea۔ Trader تیار مال خریدتا ہے، اس لیے اس کا cost of sales purchases استعمال کرتا ہے۔ Manufacturer اپنا مال خود بناتا ہے، اس لیے وہ manufacturing account سے production cost استعمال کرتا ہے۔ Income statement میں صرف finished goods inventories جاتی ہیں۔ Raw materials اور work in progress، manufacturing account میں رہتے ہیں۔ مشترکہ costs، جیسے rent، تقسیم ہوتی ہیں۔ فرض کریں rent دس ہزار ہے، اسی per cent factory کا۔ آٹھ ہزار manufacturing account میں جاتے ہیں، اور office کا حصہ، دو ہزار، income statement میں۔
-
-Method۔ Heading اور revenue لکھیں۔ پھر cost of sales بنائیں: opening finished goods، plus production cost، plus خریدا ہوا کوئی بھی finished goods، less closing finished goods۔ Revenue minus cost of sales، gross profit ہے۔ اگلا، expenses۔ ہر مشترکہ expense کو پہلے owing یا prepaid رقم کے لیے adjust کریں۔ پھر صرف office کا حصہ لیں۔ Depreciation کے ساتھ بھی یہی کریں۔ آخر میں administrative اور selling expenses کا total نکالیں اور انہیں gross profit سے منہا کر کے سال کے profit تک پہنچیں۔
-
-Worked Example۔ یہ جون دو ہزار پچیس، Paper Two کا اصل question ہے۔ اکتیس مارچ دو ہزار پچیس کو ختم ہونے والے سال کا Josh کا income statement تیار کریں۔ تیرہ marks۔ یہ Josh کے balances کی table ہے، حصہ ایک۔ اور حصہ دو۔ Data میں سے صرف finished goods inventories لیں: شروع میں بیس ہزار پانچ سو اور آخر میں اکتیس ہزار ایک سو دس۔ Josh نے چودہ ہزار کا finished goods بھی خریدا۔ Cost of sales: بیس ہزار پانچ سو، plus production cost تین لاکھ انچاس ہزار آٹھ سو بیاسی، plus چودہ ہزار، less اکتیس ہزار ایک سو دس۔ یہ تین لاکھ تریپن ہزار دو سو بہتر ہے۔ Revenue پانچ لاکھ دو ہزار پانچ سو ہے۔ Cost of sales منہا کریں: gross profit ایک لاکھ انچاس ہزار دو سو اٹھائیس ہے۔ اب مشترکہ costs، بیس per cent office کو۔ Electricity پر ایک ہزار چار سو owing ہیں، اس لیے پہلے add کریں۔ Rent پر آٹھ ہزار نو سو prepaid ہیں، اس لیے پہلے منہا کریں۔ Depreciation carrying value پر پندرہ per cent reducing balance ہے۔ Administrative expenses، carriage outwards اور administrative wages add کریں۔ Expenses کا total انہتر ہزار دو سو اٹھہتر ہے، تو سال کا profit اناسی ہزار نو سو پچاس ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی cost of sales میں raw materials یا work in progress inventories استعمال کرنا ہے۔ یہاں صرف finished goods inventories آتی ہیں۔ ایک اور غلطی، prepayment منہا کرنے سے پہلے rent کا بیس per cent لینا ہے۔ پہلے adjust کریں، پھر تقسیم کریں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Tomas bicycles بناتا ہے۔ سال کے profit تک اس کا income statement تیار کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Cost of sales ہے پندرہ ہزار، plus ایک لاکھ بیس ہزار، plus چھ ہزار، less گیارہ ہزار: ایک لاکھ تیس ہزار۔ Gross profit ستر ہزار ہے۔ سال کا rent بیس ہزار ہے، اور office کا حصہ پانچ ہزار۔ Office wages add کریں: expenses پینتیس ہزار ہیں۔ سال کا profit پینتیس ہزار ہے۔ یاد رکھیں: finished goods اور production cost سے cost of sales بنتا ہے، پھر gross profit، پھر ہر adjusted expense کا office حصہ۔ اب practice questions کریں۔
+ایک uncle bats خریدتے ہیں اور بیچتے ہیں۔ دوسرے uncle اپنی چھوٹی factory میں لکڑی سے bats بناتے ہیں۔ Exam میں آپ لکھیں: a manufacturer۔ یعنی بنانے والا۔
+وہ بھی پیسوں کا ایک page بناتے ہیں، Income statement۔ اس میں نظر آتا ہے کہ سال میں کیا کمایا۔ یہ shopkeeper کے page جیسا ہی ہے۔ تو اگر آپ shopkeeper کا page جانتے ہیں، تو اس کا زیادہ تر پہلے ہی جانتے ہیں۔
+صرف ایک چیز بدلتی ہے۔ Shopkeeper لکھتا ہے Purchases، یعنی جو goods خریدے۔ بنانے والا لکھتا ہے Production cost، یعنی goods بنانے پر کتنا خرچ ہوا۔
+اور stock، یعنی shelf پر رکھا maal، صرف finished goods ہیں۔ یہ وہ bats ہیں جو بیچنے کے لیے ready ہیں۔ لکڑی نہیں، اور آدھے بنے bats بھی نہیں۔ Opening یعنی سال کے شروع میں۔ Closing یعنی آخر میں۔
+یہ لکھ لیں۔ Opening inventory of finished goods, plus Production cost, less Closing inventory, equals Cost of sales۔ Revenue less Cost of sales is Gross profit۔
+Step one۔ Revenue لیں، اور returns نکالیں، یعنی واپس آیا ہوا maal۔ Step two۔ Cost of sales بنائیں۔
+Step three۔ Gross profit۔ Step four۔ Office اور selling expenses۔ جو bill ابھی دینا ہے، اسے add کریں۔ جو پہلے دے دیا، اسے نکال دیں۔
+Step five۔ Profit for the year۔
+Exam trap! یہاں لکڑی والا stock، یعنی raw materials، use کر لینا۔ وہ factory کے اپنے page کا ہے، اس page کا نہیں۔ آدھے بنے bats کو work in progress کہتے ہیں۔
+دوسرا trap۔ یہاں depreciation صرف اس سال کی آتی ہے۔ Depreciation یعنی چیز پرانی ہونے سے value کم ہونا۔ نیا total لیں، minus پرانا total۔
+ایک real question، November twenty twenty-one، Paper two۔ Thomas ایک manufacturer ہے۔ Prepare the income statement. Eleven marks.
+Cost of sales۔ Twenty-seven thousand five hundred، plus three hundred thousand، less thirty thousand۔ That is two hundred and ninety-seven thousand, five hundred۔
+تو gross profit ہے one hundred and twenty-seven thousand, five hundred۔
+اب expenses۔ Office costs پہلے دے دیے تھے، five thousand نکالیں: forty thousand۔ Office rent ابھی دینا ہے، three thousand add کریں: twenty-seven thousand۔
+Depreciation، three thousand two hundred۔ Provision، یعنی ان لوگوں کے لیے الگ رکھا پیسہ جو شاید pay نہ کریں، five hundred سے grew ہوا۔
+Total، seventy-three thousand, four hundred and forty-five۔ Profit for the year، fifty-four thousand and fifty-five۔
+یہ رہی mark scheme۔ o f والے letters کا مطلب ہے کہ آپ کی اپنی figure پر بھی mark ملتا ہے۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-one، Paper two۔ صرف trading section، جو gross profit پر رک جاتا ہے۔ Leo کی production cost part A سے آئی تھی۔ Trading یعنی خریدنا، بنانا اور بیچنا۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Revenue less returns ہے six hundred and eighteen thousand۔
+One hundred and eight thousand، plus production cost، less one hundred and twelve thousand۔ Cost of sales، five hundred and eight thousand, three hundred۔
+Gross profit، one hundred and nine thousand, seven hundred۔ Remember۔ صرف Production cost، اور finished goods۔ شاباش!

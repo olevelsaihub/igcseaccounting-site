@@ -1,11 +1,22 @@
-Idea۔ اگر آپ homework diary میں غلط mark لکھ دیں، تو اچھی teacher اسے کاٹتی نہیں۔ وہ واضح correction لکھ دیتی ہے۔ Accountants بھی یہی کرتے ہیں: وہ error کو کبھی مٹاتے نہیں۔ Correction journal میں لکھی جاتی ہے۔ جس account کو debit کرنا ہو وہ پہلے آتا ہے۔ جس کو credit کرنا ہو وہ نیچے والی line پر، اور ہر amount اپنے column میں۔
-
-Method۔ ہر error کے لیے لکھیں کہ کیا کیا گیا۔ پھر لکھیں کہ کیا کرنا چاہیے تھا۔ Correction صرف ان دونوں کا فرق ہے۔ اگر error میں debits، credits کے برابر رہے، تو اسے دو عام accounts کے درمیان correct کریں۔ اگر صرف ایک account غلط ہے، تو دوسری leg suspense account ہے۔ Amount check کریں۔ غلط figure ہو تو فرق استعمال کریں۔ Complete reversal یا غلط side پر posting کے لیے amount کا double استعمال کریں: ایک بار ختم کرنے کے لیے، ایک بار ٹھیک کرنے کے لیے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا اصل question ہے۔ Brandon کا trial balance balance نہیں کرتا۔ پانچ errors کو correct کرنے کی journal entries تیار کریں۔ دس marks۔ یہ پانچ errors ہیں۔ ہر ایک پڑھیں اور پوچھیں: کیا کیا گیا، اور کیا کرنا چاہیے تھا؟ Error one۔ Motor expenses دو سو undercast ہوا، اس لیے اس کا debit کم ہے اور باقی کچھ غلط نہیں۔ Motor expenses کو دو سو debit کریں، suspense کو credit۔ Error two۔ دو ہزار کی motor vehicle، motor expenses میں چلی گئی۔ اسے move کریں: motor vehicles debit، motor expenses credit۔ دونوں sides post ہوئیں، اس لیے suspense نہیں۔ Error three۔ Palmer کی receipt، Parker کے account میں credit ہو گئی۔ Parker کا account ساٹھ کے debit سے واپس ٹھیک کریں، اور Palmer کو ساٹھ credit کریں۔ Error four۔ ایک سو چوون کی wages، ایک سو پینتالیس post ہوئیں۔ Wages نو کم ہیں، صرف ایک side پر۔ Wages کو نو debit کریں، suspense کو credit۔ Error five۔ چالیس کی stationery، bank میں debit اور stationery میں credit ہو گئی، یعنی الٹ۔ Double استعمال کریں: stationery کو اسی debit، bank کو اسی credit۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی complete reversal کو ایک ہی amount سے correct کرنا ہے۔ اس سے error صرف ختم ہوتی ہے۔ آپ کو double چاہیے۔ ایک اور غلطی، ایسی error کے لیے suspense استعمال کرنا ہے جس میں totals برابر رہے، جیسے error of principle۔
-
-Your Turn۔ اب آپ کوشش کریں۔ ان تین errors کو correct کرنے کی journal entries لکھیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ ایک: دونوں expenses ہیں، تو move کریں: insurance debit، rent credit، تین سو۔ دو: complete reversal ہے، تو double: cash debit، sales credit، ایک سو پچاس۔ تین: purchases کا debit پچاس زیادہ ہے، تو suspense کو پچاس debit کریں اور purchases کو پچاس credit۔ یاد رکھیں: کیا کیا گیا، کیا کرنا چاہیے تھا، پھر فرق post کریں، یا reversal کے لیے double۔ اب practice questions کریں۔
+آپ کی teacher Ali کو present لگاتی ہیں، مگر Ahmed کی line پر۔ وہ register پھاڑتی نہیں۔ Ahmed سے ہٹا کر Ali پر لگا دیتی ہیں۔ Accounts میں بھی ایسا ہی ہے۔ مٹاتے نہیں۔ ایک second entry سے ٹھیک کرتے ہیں۔
+Exam میں آپ اس fix کو journal لکھتے ہیں۔ یہ چھوٹی سی list بتاتی ہے کہ کس account کو debit کرنا ہے، left side، اور کس کو credit، right side۔
+کبھی صرف one side غلط ہوتی ہے، تو دوسرا آدھا رکھنے کی جگہ نہیں ہوتی۔ Exam میں آپ لکھیں: Suspense۔ یہ انتظار کی جگہ ہے۔ جیسے desk پر ایک tray، جہاں کاغذ پڑا رہے جب تک صحیح file نہ ملے۔
+یہ لکھ لیں۔ Journal میں پہلے debit والا account لکھیں، پھر credit والا، ہر ایک کے ساتھ amount۔ Narrative نیچے ایک چھوٹا note ہے کہ کیوں۔ صرف تب لکھیں جب question مانگے۔
+Suspense صرف تب، جب غلطی کی وجہ سے دونوں totals match نہ کریں۔
+اور اگر left اور right پوری طرح swap ہو گئے، تو double amount سے ٹھیک کریں۔ ایک بار cancel، ایک بار صحیح۔
+Step one۔ بتائیں کیا کیا گیا۔ Step two۔ بتائیں کیا ہونا چاہیے تھا۔
+Step three۔ صرف فرق move کریں۔ ایک account debit، دوسرا credit، amount same۔
+Step four۔ اگر صرف ایک account غلط تھا، تو partner Suspense ہے۔
+Exam trap! اگر sixty five دیے، مگر fifty six لکھا، تو دوبارہ sixty five مت لکھیں۔ صرف missing nine۔
+اور جب دونوں sides پر same figure لکھا ہو، تو Suspense استعمال مت کریں۔
+ایک real exam question، November twenty twenty-three، Paper one۔ Prepare journal entries to correct each error. Six marks.
+Error one۔ Owner cash گھر لے گیا اور کچھ نہیں لکھا۔ تو Drawings debit، یعنی owner کا لیا ہوا، اور Cash credit۔ Six hundred and fifty ہر ایک۔
+Error two۔ یہ motor vehicles میں چلا گیا، مگر motor expenses کا ہے۔ Debit Motor expenses، credit Motor vehicles، two hundred and thirty four۔
+Error three۔ Sixty five minus fifty six، بچے nine۔ General expenses debit، Bank credit، nine۔ Bank سے sixty five مانگے گئے تھے، تو ہماری books میں nine اور نکلنے چاہئیں۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one۔ For each mistake, what type is it, and which account do you debit and credit?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ پہلا، commission۔ Jon نے pay کیا، مگر Ron کو مل گیا۔ تو Ron کو debit کریں، واپس لینے کے لیے، اور Jon کو credit۔ دونوں customers ہیں، same قسم کا account، بس نام غلط۔
+دوسرا، original entry۔ دونوں جگہ same چھوٹی amount کم ہے۔ Debit Wages، credit Bank۔ دیے تھے three hundred and seventy six، مگر دونوں books میں چھوٹا number گیا۔
+یاد رکھیں۔ ٹھیک صرف وہ کریں، جو غلط ہوا۔ اگر صرف ایک side غلط تھی، تو اس کا partner Suspense ہے۔

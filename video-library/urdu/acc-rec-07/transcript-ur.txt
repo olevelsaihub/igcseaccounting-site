@@ -1,11 +1,29 @@
-Idea۔ ایک مصروف office کا تصور کریں۔ کوئی stamps خریدتا ہے، taxi کا کرایہ دیتا ہے، یا صفائی کا سامان لیتا ہے۔ یہ بہت چھوٹی cash payments ہیں، اور بہت سی ہیں۔ ہر ایک کو main cash book میں لکھیں تو وہ بھر جائے گی۔ اس لیے businesses petty cash book رکھتی ہیں۔ Petty کا مطلب چھوٹا ہے۔ اس میں office میں رکھے float سے کی گئی چھوٹی cash payments record ہوتی ہیں، main cash book سے الگ۔ یہ کیوں رکھتے ہیں؟ اس سے main cash book چھوٹی entries سے خالی رہتی ہے۔ chief cashier کا وقت بچتا ہے اور junior کی training ہوتی ہے۔ چھوٹے اخراجات control میں رہتے ہیں، اور اس کے analysis columns اخراجات کو type کے مطابق group کرتے ہیں۔
-
-Method۔ پہلے list میں سے ایک purpose چنیں۔ ہر mark کے لیے الگ idea چاہیے، اس لیے ایک ہی بات دوسرے لفظوں میں دوبارہ نہ کہیں۔ اگر question میں explain ہے، تو business پر effect بھی شامل کریں۔ مثلاً: junior چھوٹی payments سنبھالتا ہے، اس لیے chief cashier کے پاس بڑی items کے لیے زیادہ وقت ہوتا ہے۔ اگر question میں discuss ہے، تو drawback بھی دیں، جیسے اضافی کام یا cash کے گم یا چوری ہونے کا خطرہ۔ پھر اس business کے لیے judgement دیں۔ بہت چھوٹی business کو شاید اس کی ضرورت نہ ہو۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا real question ہے۔ State کریں کہ petty cash book رکھنے کے دو purposes کیا ہیں۔ دو marks، اس لیے دو الگ ideas چاہییں۔ Purpose ایک: بہت سی چھوٹی payments کو main cash book سے باہر رکھنا، تاکہ اس book میں entries کم ہوں۔ Purpose دو: چھوٹے office expenses پر نظر رکھنا، تاکہ postage اور صفائی جیسی چیزوں پر خرچ control میں رہے۔ check کریں کہ دونوں points الگ ہیں۔ ایک main cash book کے بارے میں ہے، دوسرا control کے بارے میں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ ایک ہی purpose دو بار مختلف الفاظ میں دے دیں۔ cashier کا وقت بچانا اور cashier کو کم مصروف کرنا ایک ہی idea ہے۔ ایک اور غلطی: یہ بتانا کہ book کیسی نظر آتی ہے، بجائے اس کے کہ یہ کیوں رکھی جاتی ہے۔
-
-Your Turn۔ اب آپ کریں۔ Omar ایک مصروف dental clinic چلاتا ہے۔ Explain کریں کہ اسے petty cash book کیوں رکھنی چاہیے، ایک وجہ۔ یہاں رک کر حل کریں۔
-
-Answer۔ ایک جواب: receptionist چھوٹی payments petty cash سے کر سکتی ہے، اس لیے Omar کے chief cashier کے پاس بڑی payments کے لیے زیادہ وقت ہے۔ ایک اور اچھا جواب: main cash book میں entries کم ہیں، اس لیے check کرنا آسان ہے۔ یاد رکھیں: الگ الگ purposes چنیں، ہر ایک کو so کے ساتھ develop کریں، اور discuss میں drawback اور judgement دیں۔ اب practice questions کریں۔
+گھر میں Ammi ایک jar میں تھوڑی money رکھتی ہیں، دودھ، bread اور bus کے کرائے کے لیے۔ بڑی رقم bank میں رہتی ہے۔
+Business بھی یہی کرتا ہے۔ چھوٹے cash کو petty cash کہتے ہیں، اور اس کی اپنی copy ہوتی ہے۔ Exam میں آپ لکھیں: petty cash book۔
+Main cash book بڑی رقم کے لیے ہے۔ سوچیں اس میں ہر tiny چائے کا cup بھی لکھنا پڑے!
+تو چھوٹی چیزیں چھوٹی book میں جاتی ہیں، اور کوئی junior بھی لکھ سکتا ہے۔
+Float یعنی تھوڑی fixed رقم جو ready رکھی جاتی ہے۔ اور main cashier وہ بندہ جو پورے business کی بڑی رقم سنبھالتا ہے۔
+یہ notes میں لکھ لیں۔ To keep the main cash book free from small expenses۔ To reduce the workload of the main cashier۔
+To train junior employees۔ To monitor and control the expenses۔ To record small transactions۔
+اور یہ acts as a deterrent to fraud۔ یعنی cheating مشکل ہو جاتی ہے۔
+Expense یعنی business چلانے کا خرچہ، جیسے stamps، صفائی، یا travel۔ Junior employee یعنی نیا، young worker جو ابھی سیکھ رہا ہے۔
+Step one۔ ایک benefit بتائیں، یعنی اس کا ایک فائدہ۔
+Step two۔ Explain لکھا ہو تو so لگائیں، اور بتائیں آگے کیا ہوتا ہے۔
+Step three۔ دوسرا، different benefit دیں، اسی طرح آگے بڑھا کر۔
+Step four۔ اگر advice، یا کسی بندے کے لیے benefits پوچھیں، تو اس بندے کے بارے میں conclusion دیں۔
+مثلاً، main cashier کا کام کم ہوا، تو اسے بڑی payments کے لیے زیادہ time ملتا ہے۔ So والا word one mark کو two بناتا ہے۔
+Exam trap! Fewer entries کہنا، اور پھر less crowded کہنا، same idea two times ہے۔
+Two different چنیں، جیسے کم overcrowding اور کم fraud۔
+اور یہ کبھی مت لکھیں کہ book دکھتی کیسی ہے۔ Columns اور lines کا کوئی mark نہیں۔ Examiner جاننا چاہتا ہے business اسے کیوں رکھتا ہے۔
+ایک real exam question، June twenty twenty-one، Paper one۔ Raheem کے پاس cash book ہے۔ Explain the benefits for Raheem of maintaining a petty cash book.
+Benefit one۔ یہ cheating روک سکتا ہے، کیونکہ staff کا different بندہ اسے دیکھتا ہے، cash book clerk نہیں۔
+Benefit two۔ Main cash book crowded نہیں ہوتی، تو main cashier fewer entries کرتا ہے۔ پھر کہیں yes, it helps Raheem۔
+Mark scheme یہی دکھاتی ہے۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+Sample answer میں ہر benefit کے two marks ہیں، ایک point کا اور ایک development کا۔ آخری mark conclusion کا۔
+اب آپ کی باری! June twenty nineteen، Paper one۔ State two reasons for keeping a petty cash book.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ ان میں سے کوئی بھی two پر full marks۔ To monitor and control the expenses۔ Or to keep the main cash book free from small expenses۔
+Or to train junior employees, to record small transactions, or to reduce the workload of the main cashier۔
+یاد رکھیں۔ State یعنی چھوٹی reasons۔ Explain یعنی ہر reason، پھر so، اور آگے کیا ہوتا ہے۔
+صرف two چاہییں، کیونکہ two marks ہیں۔ انہیں two الگ، چھوٹے sentences میں لکھیں، one line پر one۔

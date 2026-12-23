@@ -1,11 +1,28 @@
-Idea۔ آپ کے پاس تین سو dollars کی bike اور دو سو کا phone ہے۔ آپ کی بہن کے آپ پر ایک سو واجب ہیں۔ اصل میں آپ کا کیا ہے؟ پانچ سو minus ایک سو: چار سو dollars۔ Business بھی ایسا ہی ہے۔ جو اس کے پاس ہے وہ assets ہیں۔ جو اس پر واجب ہے وہ liabilities ہیں۔ فرق equity ہے، یعنی مالک کا capital۔ جب trader مکمل records نہیں رکھتا، تو ہم کسی تاریخ پر assets اور liabilities کی فہرست بناتے ہیں۔ یہ فہرست statement of affairs ہے۔
-
-Method۔ پہلے ہر balance کو assets یا liabilities میں چھانٹیں۔ دھیان رکھیں: bank overdraft وہ رقم ہے جو bank کو دینی ہے، اس لیے یہ liability ہے۔ اگلا، non-current assets کے لیے carrying amount استعمال کریں: cost minus اب تک کی depreciation۔ پھر total assets اور total liabilities الگ الگ جمع کریں، اور ایک کو دوسرے میں سے منہا کریں۔ یہی equity ہے۔ Profit نکالنے کے لیے closing equity کا opening equity سے موازنہ کریں۔ Drawings واپس جمع کریں، کیونکہ انہوں نے equity نکالی۔ نیا capital منہا کریں، کیونکہ وہ لگایا گیا، کمایا نہیں گیا۔
-
-Worked Example۔ یہ نومبر دو ہزار تئیس کا real question ہے۔ Ed ایک sole trader ہے۔ یکم مئی دو ہزار بائیس کو اس کی equity calculate کریں۔ تین marks۔ یہ Ed کے balances ہیں۔ Fixtures and fittings کی cost ایک لاکھ تئیس ہزار پانچ سو ہے، اور depreciation پچپن ہزار پانچ سو پچھتر۔ Carrying amount ہے: ایک لاکھ تئیس ہزار پانچ سو minus پچپن ہزار پانچ سو پچھتر: سڑسٹھ ہزار نو سو پچیس۔ Assets جمع کریں: fixtures، bank، inventory اور trade receivables۔ Total assets ایک لاکھ اکہتر ہزار ایک سو پانچ dollars ہیں۔ Liabilities: other payables، ایک ہزار چار سو، اور trade payables، پچیس ہزار ایک سو: کل چھبیس ہزار پانچ سو۔ Equity ہے ایک لاکھ اکہتر ہزار ایک سو پانچ، minus چھبیس ہزار پانچ سو: ایک لاکھ چوالیس ہزار چھ سو پانچ dollars۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی non-current assets کو cost پر جمع کرنا ہے۔ Carrying amount استعمال کریں۔ ایک اور غلطی profit نکالتے وقت drawings بھول جانا ہے۔ Drawings نے closing equity کم کی، اس لیے انہیں واپس جمع کریں۔
-
-Your Turn۔ اب آپ کریں۔ سال کے آخر میں Nadia کی equity نکالیں، پھر اس کا profit۔ یہاں رک کر حل کریں۔
-
-Answer۔ Equipment بارہ ہزار minus تین ہزار ہے: نو ہزار۔ Assets کا total انیس ہزار سات سو ہے۔ Overdraft اور payables مل کر چار ہزار سات سو بنتے ہیں۔ Equity پندرہ ہزار dollars ہے۔ Equity تین ہزار کم ہوئی۔ نو ہزار کی drawings واپس جمع کریں: چھ ہزار۔ دو ہزار کا نیا capital منہا کریں۔ Profit چار ہزار dollars ہے۔ یاد رکھیں: assets minus liabilities سے equity ملتی ہے۔ Equity میں تبدیلی، plus drawings، minus نیا capital، سے profit ملتا ہے۔ اب practice questions کریں۔
+Bilal ایک cart پر fruit بیچتا ہے۔ اس کے پاس ایک cart، کچھ mangoes، اور جیب میں cash ہے۔ لیکن اسے fruit market کو کچھ پیسے دینے بھی ہیں۔
+تو اصل میں کتنا اس کا ہے؟ جو کچھ اس کے پاس ہے لیں، اور جو اس نے دینا ہے وہ نکال دیں۔ سوچیں اس نے cart بیچی اور market کو pay کر دیا۔ جو اس کے پاس بچا، وہ اس کا حصہ ہے۔
+Exam میں آپ لکھیں: Equity۔ Equity یعنی owner کا اپنا حصہ۔
+جو اس کے پاس ہے، وہ assets۔ جو اس نے دینا ہے، وہ liabilities۔
+یہ اپنے notes میں لکھ لیں۔ ایک date پر assets اور debts کی list کو statement of affairs کہتے ہیں۔ یہ تب use ہوتی ہے جب trader نے پوری books نہ رکھی ہوں۔
+پرانی چیزوں کی value use ہونے سے کم ہوتی ہے۔ جو value ابھی باقی ہے، وہ carrying value ہے۔
+اور اگر bank balance overdrawn ہو، یعنی ہم نے bank کے پیسے دینے ہوں، تو وہ Bank overdraft ہے۔
+Profit کے لیے two dates compare کریں۔ Closing equity، minus opening equity، plus Drawings، minus new capital۔ Drawings یعنی جو owner گھر لے گیا۔
+Step one۔ ہر balance دیکھیں: asset ہے، یا liability؟
+Step two۔ Depreciation نکالیں، تاکہ carrying value ملے۔
+Step three۔ Assets add کریں۔ Step four۔ Liabilities add کریں۔
+Step five۔ Assets میں سے liabilities نکالیں۔ یہی equity ہے۔ بس اتنا ہی ہے: دو lists، دو totals، ایک minus۔
+Exam trap! پرانی cost add مت کریں۔ پہلے depreciation نکالیں۔
+اور overdraft آپ کے پاس پڑا پیسہ نہیں ہے۔ یہ liabilities کے ساتھ جاتا ہے۔ اور اپنی working دکھائیں، ورنہ کچھ marks جا سکتے ہیں۔
+ایک real exam question، November twenty twenty-three، Paper two سے۔ Ed ایک sole trader ہے، یعنی business اکیلا چلاتا ہے۔ Calculate the equity on the first of May. Three marks.
+پہلے fixtures۔ Cost minus depreciation، بچے sixty-seven thousand, nine hundred and twenty-five۔
+اس میں bank add کریں، inventory، یعنی shop کا maal، اور trade receivables، یعنی وہ customers جنہوں نے ابھی Ed کو پیسے دینے ہیں۔
+Total assets: one hundred and seventy-one thousand, one hundred and five۔
+اب جو Ed نے دینا ہے: other payables، اور trade payables۔ دونوں ملا کر، twenty-six thousand, five hundred۔
+ایک کو دوسرے سے minus کریں۔ Equity ہے one hundred and forty-four thousand, six hundred and five dollars۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper two۔ Can you work out Mia's equity? Bank کو دھیان سے دیکھیں۔ C R لکھا ہے، یعنی Mia نے bank کو دینا ہے۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Fixtures forty-eight thousand پر، یہ پہلے ہی carrying value ہے، plus inventory، other receivables اور trade receivables۔ Assets ہوئے one hundred and nine thousand, one hundred۔
+Liabilities ہیں overdraft اور trade payables: forty thousand, seven hundred۔
+Equity ہے sixty-eight thousand, four hundred dollars۔ شاباش!
+یاد رکھیں۔ Assets minus liabilities سے equity ملتی ہے۔ Overdraft ایک liability ہے۔

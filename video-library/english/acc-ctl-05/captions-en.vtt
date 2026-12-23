@@ -1,46 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.863
-Idea. If a friend borrows money from you, they owe you more when they borrow again, and less when they pay you back. A trade receivables control account tracks this for all credit customers together.
+00:00:01.200 --> 00:00:09.540
+A shopkeeper has one total page for all his customers who pay later. What goes on it? Only things that change what they owe.
 
-00:00:13.450 --> 00:00:22.611
-Customers owe us, so anything that raises the debt is a debit, and anything that lowers it is a credit. It mirrors a customer's own account.
+00:00:10.140 --> 00:00:21.053
+In the exam, you write: the trade receivables control account. Receivables means money coming to us. Control means it checks all the single pages.
 
-00:00:23.200 --> 00:00:33.065
-Trade payables control is the mirror image. We owe suppliers, so anything that raises what we owe is a credit, and anything that lowers it is a debit.
+00:00:22.003 --> 00:00:32.144
+Think of one child's page. If they owe more, it goes on the left, the debit side. If they owe less, it goes on the right, the credit side.
 
-00:00:34.200 --> 00:00:47.582
-Method. First, which account: receivables or payables? Next, does the item involve a credit customer or supplier at all? If not, it is no entry. Then ask: does the debt go up or down?
+00:00:32.744 --> 00:00:40.686
+For suppliers, the shops we buy from, it is the other way round. That page is the payables control account.
 
-00:00:48.150 --> 00:01:01.929
-Watch for items that never go in. Cash sales and cash purchases create no debt. Provision for irrecoverable debts is not entered. And the other ledger's discounts and returns belong in the other account.
+00:00:43.086 --> 00:00:58.285
+Copy these into your notes, for customers. Credit sales, a returned cheque and interest charged are debits. A returned cheque is one the bank refused to pay. Interest is an extra charge for paying late.
 
-00:01:02.500 --> 00:01:15.959
-Then recheck unusual items. A contra happens when a firm is both our customer and our supplier. We set the smaller amount off: a credit in receivables control and a debit in payables control.
+00:00:58.885 --> 00:01:08.464
+Money received, discount allowed, returns inwards and bad debts written off are credits. Returns inwards means goods sent back to us.
 
-00:01:17.100 --> 00:01:30.154
-Worked example. Here is a real question from November 2025. Tick where each item goes in a trade receivables control account: debit, credit, or no entry. Five marks.
+00:01:09.064 --> 00:01:15.931
+A contra is when one firm is both our customer and our supplier, so we cancel one debt against the other.
 
-00:01:30.750 --> 00:01:41.635
-Cash sales: the customer pays at once, so there is no debt. No entry. A contra with payables cancels part of what a customer owes. The debt falls, so credit.
+00:01:16.531 --> 00:01:20.580
+Cash sales never go in, because nobody owes anything.
 
-00:01:42.200 --> 00:01:50.946
-Discount allowed lets a customer pay less. The debt falls: credit. Interest charged to a customer means they owe more: debit.
+00:01:22.980 --> 00:01:27.561
+Step one. Which account is it: customers or suppliers?
 
-00:01:51.500 --> 00:02:03.019
-Returns outwards are goods we send back to suppliers, so they belong in payables. No entry. This explanation is by olevels dot com, not an official mark scheme.
+00:01:28.161 --> 00:01:34.906
+Step two. Is it a cash sale, or only about the other page? Then it is no entry.
 
-00:02:04.150 --> 00:02:14.133
-Common mistake. A common mistake is putting a contra on the debit side of receivables control. It lowers what the customer owes, so it is a credit.
+00:01:35.505 --> 00:01:42.033
+Step three. Does it make the debt bigger or smaller? Say it in your head before you tick.
 
-00:02:14.700 --> 00:02:22.571
-Another is treating a dishonoured cheque as a receipt. The money never arrived, so the customer owes it again. It is a debit.
+00:01:42.633 --> 00:01:50.019
+Step four. Put one tick in each row, and check the odd ones: contra, interest and cheques.
 
-00:02:23.700 --> 00:02:32.348
-Your turn. Now you try. This time it is the trade payables control account. Debit, credit or no entry? Pause and decide.
+00:01:52.419 --> 00:02:01.224
+Exam trap! A bounced cheque is not money received. The customer still owes us, so it goes back on the debit side.
 
-00:02:33.450 --> 00:02:50.114
-Answer. Credit purchases raise what we owe: credit. Discount allowed is a customer item: no entry. Payments lower what we owe: debit. Interest charged by a supplier raises it: credit. Cash purchases create no debt: no entry.
+00:02:01.824 --> 00:02:07.284
+And interest charged makes the debt bigger. It does not make it smaller.
 
-00:02:50.700 --> 00:02:57.489
-Remember: which account, does it belong, and does the debt go up or down. Now try the practice questions.
+00:02:09.684 --> 00:02:20.615
+A real exam question, from November twenty twenty-five, Paper one. Tick where each would be entered in a trade receivables control account. Five marks.
+
+00:02:21.565 --> 00:02:28.496
+Cash sales, nothing is owed, so no entry. The contra lowers the debt, so credit.
+
+00:02:29.096 --> 00:02:34.289
+Discount allowed lowers it too: credit. Interest raises it: debit.
+
+00:02:34.889 --> 00:02:45.135
+Returns outwards are goods we send back to our suppliers. Not customers at all. No entry. So two of the five rows have no entry at all.
+
+00:02:46.085 --> 00:02:49.848
+That is the mark scheme. One mark for each row.
+
+00:02:50.448 --> 00:02:53.232
+Take a moment... and read the mark scheme.
+
+00:03:03.632 --> 00:03:13.104
+Your turn! June twenty twenty-three, Paper one. Careful, this is the suppliers' account. Debit or credit for each?
+
+00:03:13.704 --> 00:03:17.951
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:23.351 --> 00:03:31.175
+Answer. Buying on credit makes our debt bigger: credit. Discount received makes it smaller: debit.
+
+00:03:31.775 --> 00:03:44.953
+Interest charged: credit. Goods we return: debit. The transfer, which is a contra: debit. We cancel part of what we owe against what that firm owes us. Well done!
+
+00:03:45.553 --> 00:03:53.509
+Remember. For customers, more owed is debit. For suppliers, more owed is credit.

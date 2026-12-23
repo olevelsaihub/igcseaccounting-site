@@ -1,11 +1,24 @@
-Idea. If a teacher asks how you know something, you show your evidence. Accountants need evidence too. The original paper behind a transaction is its source document. Credit sales and purchases are evidenced by invoices. Goods returned are evidenced by a credit note. Money is different. A cheque we write is evidenced by its counterfoil. Cash paid or received, by a receipt. Credit transfers, interest and bank charges, by the bank statement. Small cash spending, by a petty cash voucher.
-
-Method. Step one: is it a sale, a purchase, a return, or money in or out? Step two: is it on credit, or by cash or bank? Step three: name the document the business itself would hold. If the book is asked too, match it separately: day books for credit goods, the cash book for money, and the journal for the rest. A non-current asset on credit has a purchase invoice, but goes in the journal.
-
-Worked example. Here is a real question from November 2025. We must state the source document for each transaction. The first is done for us: the sale on credit has a sales invoice. The others are a credit transfer received, a return to a supplier, an asset bought on credit, bank interest, and a cheque for personal use. Five marks. A receipt by credit transfer goes straight into the bank. The customer sends a remittance advice, and the bank statement shows it. A return to a credit supplier: the supplier sends us a credit note. A non-current asset on credit: the supplier's invoice, which to us is a purchase invoice. Bank interest: only the bank knows the amount, so the bank statement. A cheque for personal use: we keep the cheque counterfoil. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is answering from the wrong side. When the business buys goods, its document is a purchase invoice, not a sales invoice. Another is writing invoice for a cash sale. Invoices are for credit. A cash sale is evidenced by a receipt or till roll.
-
-Your turn. Now you try. State the source document for each of Noor's four transactions. Pause here and work it out.
-
-Answer. One: goods bought on credit, so a purchase invoice. Two: Noor sends her customer a credit note, and keeps a copy. Three: only the bank knows its charge, so the bank statement. Four: small cash spending, so a petty cash voucher. Remember: what happened, credit or money, then the document the business holds. Now try the practice questions.
+Your mother keeps the electricity bill, the school fee slip and the shop receipts. If someone asks, did you pay? she shows the paper. Accountants do the same thing: no paper, no entry.
+In the exam, you write: the source document. That is the paper that proves something happened.
+Then she writes it into a notebook. A business has different notebooks for different things. In the exam, you write: Book of original entry. It is the first notebook the deal goes into. Later the figures are copied from there into the accounts.
+Copy these into your notes. Credit sales go in the sales day book. Credit purchases of goods go in the purchases day book. Credit means pay later. A day book is just a list, written day by day.
+Goods we send back: a credit note, into the purchases returns day book. Money through the bank or in cash: the cash book.
+Tiny spending, like stamps: a petty cash voucher. And a big thing bought on credit, like a van, goes in the journal. A journal is the notebook for unusual things that fit nowhere else.
+Step one. Is it a sale, a purchase, a return, or money moving?
+Step two. Is it on credit, or paid now? This one choice decides most answers.
+Step three. Name the paper the business would actually hold. Think from our side: what paper is in our drawer?
+Step four. If it asks for a book too, match it. Never put a book in the paper column!
+Exam trap! A van or machine bought on credit is not in the purchases day book. It goes in the journal. Things the business keeps for years are called non-current assets.
+And for a cheque we write ourselves, we keep the little stub that stays in the cheque book. It is called the cheque counterfoil, not an invoice.
+A real exam question, from June twenty twenty-four, Paper one. State the source document for each transaction. Five marks. A supplier is a shop we buy from. A non-current asset is something kept for years.
+Goods go back to the supplier, so he gives us a credit note. Tea and biscuits for the office are tiny spending: a petty cash voucher. A voucher is a little slip signed for small cash.
+Only the bank knows the interest, so it is the bank statement. A big item on credit comes with an invoice.
+And a cheque the owner takes for home: the cheque counterfoil.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-one, Paper one. This time there are two boxes each time. Which paper, and which book? Write the paper first, then the notebook, for all four lines.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Bank charges show on the bank statement, and go in the cash book.
+Damaged goods going back: a credit note, and the purchases returns day book. Returns have their own notebook, so they do not mix with purchases.
+The vehicle: an invoice, and the journal. Paying a supplier: remittance advice, and the cash book. A credit transfer means money sent straight from our bank to theirs.
+Remember. First the paper, then the book. And big things on credit go in the journal. Well done!

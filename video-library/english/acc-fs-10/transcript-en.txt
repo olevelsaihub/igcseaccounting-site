@@ -1,11 +1,24 @@
-Idea. Think of a bakery. It buys flour, mixes and bakes it, then sells loaves of bread. A business that turns materials into products is called a manufacturer. At the end of the year, the bakery may have something at every stage. So a manufacturer holds three kinds of inventory: raw materials, work in progress and finished goods. Raw materials and work in progress are used in the manufacturing account. Finished goods are used in the income statement, because they are ready to sell.
-
-Method. Step one. Write one sentence for each inventory, saying what stage of production it is at. Not yet started, partly made, or complete. Step two. When the question asks for the difference, link your sentences with words such as whereas. Step three. For a why question, give a reason and then develop it. For example, a manufacturer may buy in finished goods because it cannot make enough itself.
-
-Worked example. Here is a real question from June 2023, Paper 2. Explain the difference between the three types of inventories. Three marks, so one for each inventory. Picture a furniture maker. Wood not yet cut is raw materials. A chair half built at the year end is work in progress. A finished chair in the showroom is finished goods. Now write it. Raw materials are inputs bought to be made into products, whereas work in progress is only partly made at the year end, and finished goods are complete and ready to sell. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is calling work in progress goods waiting to be sold. Those are finished goods. Work in progress is still being made. Another is describing raw materials as any goods bought. Say that they will be turned into products.
-
-Your turn. Now you try. Kemi makes leather bags. Name the inventory for each item, then explain one reason why she might buy in finished bags. Pause here and work it out.
-
-Answer. The hides are not yet used, so they are raw materials. Bags without handles are partly made: work in progress. Packed bags are complete: finished goods. For part b, give a reason and develop it. Demand for her bags may be higher than her workshop can make, so she buys some in and does not lose sales. Remember: not started is raw materials, partly made is work in progress, and complete is finished goods. Now try the practice questions.
+Think of a carpenter in your street. In one corner, planks of wood. In the middle, a chair with only two legs. By the door, a chair ready to sell. Are all three the same thing?
+Someone who makes goods is called a manufacturer. All the things waiting in the workshop are called inventory. There are three kinds.
+The wood is not yet made into anything. In the exam, you write: Raw materials, the resource needed to make finished goods. Like flour still in the bag, before Ammi makes roti.
+The half chair. In the exam, you write: Work in progress, partly completed at the end of the financial year. Like dough rolled out, but not yet on the tawa.
+The ready chair. In the exam, you write: Finished goods, fully completed and ready for sale. Like the hot roti on your plate.
+Copy three short words. Raw means not started. Progress means partly done. Finished means ready.
+Financial year means the twelve months the business is counting. At the end of it, we count all three piles.
+Step one. Count the marks. Three marks means three kinds, one sentence each.
+Step two. Say how far along the making is. Step three. Join them with the word whereas. It means, but on the other side. Not started, half done, or all done.
+For a why question, give a reason, then explain what caused it. Think of the word because, and keep going after it.
+Exam trap! Work in progress is not goods waiting to be sold. It is half made. You cannot sell a chair with two legs.
+And never write the same idea twice. Each kind needs its own words.
+A real exam question, from June twenty twenty-three, Paper two. Explain the difference between the three types of inventories. Three marks.
+Start with the wood. Raw materials are bought to be turned into finished goods. One mark. Name it first, then say what it is.
+Then say whereas. Work in progress is partly completed goods. Second mark.
+And finished goods are those which are completed. Third mark. Three kinds, three clear meanings, three marks.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! Same paper, another part. A carpenter makes chairs. Why might he also buy ready chairs?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First the reason. He could not make enough to give customers what they wanted. That is one mark.
+Then what caused it. Maybe there were problems while making them, like a broken machine. That is the second mark.
+Demand means how much people want to buy. Eid is coming, everyone wants a chair!
+Remember. Raw, progress, finished. A why answer needs a reason and its cause.

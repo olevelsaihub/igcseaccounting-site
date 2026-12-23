@@ -1,11 +1,24 @@
-Idea. Partners make a profit together. But who gets what? They follow their partnership agreement: first some extras for each partner, then the rest is split in an agreed ratio. The appropriation account shows exactly how the profit is shared. Start with profit for the year. Add interest on drawings, because partners pay it. Take off interest on capital and salaries. What is left, the residual profit, is shared in the profit-sharing ratio.
-
-Method. Work out each partner's figures. Interest on drawings is a percentage of total drawings, including goods taken. Interest on capital is a percentage of each capital. A monthly salary is multiplied by twelve. Share the residual profit in the ratio, and check the shares add back to it. Interest on a partner's loan is not in this account: it is an expense, taken off before profit for the year.
-
-Worked example. Here is a real question from June 2023. Prepare Belen and Charo's appropriation account for the year ended thirty-first December 2022. Eight marks. They share profits equally. Interest on capital is five per cent of opening capital, interest on drawings is eight per cent of total drawings, and Charo gets two thousand dollars a month. Profit for the year was sixty-six thousand two hundred. Now look at the drawings. Charo also took goods worth two thousand for her own use. Goods taken count as drawings too. Belen drew twenty thousand. Charo drew thirty-six thousand in cash, plus two thousand in goods: thirty-eight thousand. At eight per cent, that is one thousand six hundred and three thousand and forty: four thousand six hundred and forty to add. Interest on capital: five per cent of eighty thousand is four thousand, and of ninety thousand is four thousand five hundred. Charo's salary is two thousand times twelve: twenty-four thousand. Residual profit: sixty-six thousand two hundred, plus four thousand six hundred and forty, minus eight thousand five hundred, minus twenty-four thousand, is thirty-eight thousand three hundred and forty. Shared equally, that is nineteen thousand one hundred and seventy each. Here is the finished account. Interest on drawings is added, interest on capital and the salary are taken off, and the shares add back to the residual. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is taking interest on drawings off. Partners pay it to the business, so it is added. Another is using the monthly salary as the yearly figure. Multiply by twelve.
-
-Your turn. Now you try. Ana and Ben share profits three to two. Read their agreement, then prepare the appropriation account. Pause here and work it out.
-
-Answer. Interest on drawings is five hundred and four hundred: nine hundred to add. Interest on capital is five thousand and three thousand. Ben's salary is twelve thousand. The residual is forty thousand nine hundred. Ana gets three fifths: twenty-four thousand five hundred and forty. Ben gets two fifths: sixteen thousand three hundred and sixty. Together that is forty thousand nine hundred. Remember: start with profit, add interest on drawings, take off interest on capital and salaries, then share the rest and check. Now try the practice questions.
+Two cousins sell lemonade all summer. At the end there is a box of money. Who gets what? One bought the lemons. One sold all day.
+They share it using their rules. The page that does the sharing has a name. In the exam, you write: Appropriation account. Appropriation means sharing out. You write one for every year of the business.
+Start with the money left after all costs: the Profit for the year.
+Partners pay interest on money they took out, so add it. Interest is a small extra charge.
+Then take away what partners are owed first: interest on the money they put in, and salaries.
+What is left is shared. In the exam, you write: Share of profit.
+One thing stays out. Interest on a partner's loan is a cost of the business. It goes in the income statement, and into the partner's current account. So take it away before you even find the profit.
+Money put in is capital. Money or goods taken for yourself are drawings. Taking a packet of biscuits home from your own shop counts too.
+Step one. Profit for the year. Step two. Add interest on drawings for each partner.
+Step three. Take off interest on capital and salaries. A monthly salary is times twelve.
+Step four. Share what is left in the agreed ratio, and check the shares add back. A ratio of three to two means five equal parts, three for one partner.
+Exam trap! A salary of two thousand a month is not two thousand. Multiply by twelve.
+And interest on drawings is added, not taken away.
+A real exam question, from June twenty twenty-three, Paper two R. Belen and Charo are partners. Prepare the appropriation account. Eight marks.
+Drawings interest at eight percent. Capital interest at five percent. Charo's drawings include the goods, thirty-eight thousand. Eight percent means eight out of every hundred.
+Profit, sixty-six thousand two hundred. Add the drawings interest. Take off capital interest and the salary. Write every name. Each partner's line can earn a mark.
+Thirty-eight thousand three hundred and forty is left. Halve it: nineteen thousand one hundred and seventy each.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper two. Can you share the profit between Muneeb and Javeed? Two to one means three parts. Muneeb gets two.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Profit, seventy-eight thousand. Capital interest, ten thousand and five thousand. Salary, twelve thousand.
+That leaves fifty-one thousand. Two parts to Muneeb, one part to Javeed. Three parts of seventeen thousand each.
+Remember. Add drawings interest, take away capital interest and salaries. Then share what is left. Always check your shares add back up.

@@ -1,11 +1,23 @@
-Idea۔ ایسی دکان تصور کریں جو stock سے بھری ہے، مگر cash تقریباً نہیں، اور اس ہفتے کے bills واجب ہیں۔ ہو سکتا ہے وہ profitable بھی ہو، پھر بھی ادائیگی نہ کر سکے۔ Liquidity، business کی وہ صلاحیت ہے کہ اپنے short-term debts وقت پر ادا کر سکے۔ Working capital، current assets minus current liabilities ہے۔ Liquidity کو دو ratios ناپتے ہیں۔ تقریباً دو to one کا current ratio، اور تقریباً ایک to one کا liquid ratio، عام benchmarks ہیں۔
-
-Method۔ دونوں ratios اور ان میں تبدیلی quote کریں۔ ہر ایک کا اس کے benchmark سے موازنہ کریں، اور بتائیں کہ short-term debts کی ادائیگی کے لیے اس کا کیا مطلب ہے۔ پھر کوئی اضافی حصہ ہو، جیسے suppliers پر اثر، تو اس کا جواب دیں، اور judgement دیں۔ Benchmark سے بہت نیچے ratio کا مطلب ہے کہ business کو suppliers کو ادائیگی میں مشکل ہو سکتی ہے۔ اس سے بہت اوپر ratio بھی ہمیشہ اچھا نہیں: رقم inventory یا cash میں بیکار پڑی ہو سکتی ہے۔ دونوں ratios میں بڑا فرق ہو تو بہت زیادہ inventory ہے۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ Louise کی liquidity میں دو سال کی تبدیلی، اور اس کے credit suppliers پر اس کے اثرات کو evaluate کریں۔ پانچ marks۔ یہ وہ table ہے جو Louise نے دیا۔ Current ratio دو ہزار بائیس میں دو اعشاریہ آٹھ to one تھا، اور دو ہزار تئیس میں ایک اعشاریہ دو to one۔ Quick ratio، جسے acid test بھی کہتے ہیں، ایک اعشاریہ چھ to one تھا، پھر صفر اعشاریہ آٹھ to one۔ Current ratio دو اعشاریہ آٹھ to one سے گھٹ کر ایک اعشاریہ دو to one ہو گیا۔ یہ اب بھی ایک سے اوپر ہے، یعنی current assets بس current liabilities کے لیے کافی ہیں، مگر عام دو to one سے بہت نیچے۔ Quick ratio ایک اعشاریہ چھ to one سے گھٹ کر صفر اعشاریہ آٹھ to one ہو گیا۔ یہ ایک to one سے نیچے ہے۔ Inventory بیچے بغیر Louise اپنے short-term واجبات ادا نہیں کر سکتی۔ Credit suppliers کے لیے، Louise دیر سے payment کر سکتی ہے، یا بالکل ادا نہ کر پائے۔ اس لیے suppliers مزید credit دینے سے انکار کر سکتے ہیں، یا مزید goods دینے سے پہلے payment مانگ سکتے ہیں۔ مجموعی طور پر Louise کی liquidity بدتر ہوئی ہے، کیونکہ دونوں ratios گھٹے ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی numbers بیان کرنا ہے مگر یہ نہ بتانا کہ ان کا مطلب کیا ہے۔ Benchmark سے موازنہ کریں اور اسے debts کی ادائیگی سے جوڑیں۔ ایک اور غلطی یہ کہنا ہے کہ بہت زیادہ ratio ہمیشہ اچھا ہے۔ اس کا مطلب ہو سکتا ہے کہ رقم بغیر کام کے پھنسی ہے۔
-
-Your Turn۔ اب آپ کریں۔ Kemi کے ratios دیکھیں، اس کی liquidity میں تبدیلی کو evaluate کریں، اور اسے مزید بہتر کرنے کا ایک طریقہ بتائیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Current ratio ایک اعشاریہ آٹھ سے بڑھ کر دو اعشاریہ ایک to one ہو گیا، جو اب عام سطح سے ذرا اوپر ہے۔ Liquid ratio صفر اعشاریہ چھ سے بڑھ کر صفر اعشاریہ نو ہو گیا: بہتر، مگر اب بھی ایک to one سے نیچے۔ مجموعی طور پر liquidity بہتر ہوئی ہے۔ مزید بہتری کے لیے Kemi اپنی رقم capital کے طور پر business میں لگا سکتی ہے۔ Cash بڑھتی ہے، مگر current liabilities وہی رہتی ہیں، اس لیے liquid ratio ایک to one کی طرف بڑھتا ہے۔ یاد رکھیں: ہر ratio اور اس کی تبدیلی quote کریں، benchmarks سے موازنہ کریں، بتائیں کہ اس کا کیا مطلب ہے، پھر judge کریں۔ اب practice questions کریں۔
+Milkman دروازے پر آتا ہے اور آج ہی پیسے مانگتا ہے۔ کیا گھر میں کافی cash ہے؟ شاید ابو کو salary اگلے week ملے۔ لیکن milkman کو ابھی چاہیے۔
+Business کی بھی یہی فکر ہے۔ کیا وہ جلد والے bills pay کر سکتا ہے؟ Exam میں آپ لکھیں: liquidity۔
+ہم اسے two ratios سے ناپتے ہیں۔ Current ratio ہر وہ چیز گنتا ہے جو جلد cash بنے، اس کے مقابلے میں جو ہمیں جلد owe کرنا ہے۔ Current assets ہیں cash، سامان اور customers کا ادھار۔ Current liabilities جلد والے bills ہیں۔
+Benchmark ایک healthy level ہے، جیسے pass mark۔ Current ratio کے لیے یہ two to one ہے۔ یعنی ہر one rupee ادھار کے لیے two rupees تیار۔
+Liquid ratio زیادہ سخت ہے۔ یہ نہ بکا سامان چھوڑ دیتا ہے، کیونکہ وہ شاید جلدی نہ بکے۔ اس کا pass mark one to one ہے۔
+جو suppliers ادھار سامان دیتے ہیں، یعنی pay بعد میں، وہ بہت خیال رکھتے ہیں۔ اگر money کم ہو، تو وہ سامان بھیجنا stop کر سکتے ہیں۔ Supplier وہ ہے جس سے آپ سامان خریدتے ہیں۔
+صحت بہتر کرنے کے دو طریقے۔ Suppliers سے pay کرنے کا زیادہ time مانگیں۔ یا owner اور پیسہ لگائے۔ دونوں سے bill آنے پر shop میں زیادہ cash ہوتا ہے۔
+Step one۔ بتائیں ہر ratio کس طرف گیا۔ Step two۔ اسے اس کے benchmark سے compare کریں۔
+Step three۔ بتائیں کہ debts pay کرنے کے لیے اس کا کیا مطلب ہے۔ Step four۔ اپنا judgement دیں۔ اگر سوال میں کسی کا نام ہو، جیسے suppliers، تو ان کے لیے مطلب بھی بتائیں۔
+Exam trap! Liquidity profit نہیں ہے۔ Shop profit کمائے، پھر بھی cash نہ ہو۔ Profit شاید ان customers کے پاس پڑا ہو جنہوں نے pay نہیں کیا۔
+اور بہت بڑا ratio ہمیشہ اچھا نہیں۔ مطلب ہو سکتا ہے پیسہ فارغ پڑا ہے، کچھ نہیں کر رہا۔
+ایک real exam question، June twenty twenty-four، Paper two سے۔ Evaluate the change in the liquidity of Louise's business, and what it means for credit suppliers. Five marks.
+Current ratio گر کر one point two ہو گیا۔ وہ بس مشکل سے pay کر سکتی ہے۔ Quick ratio one to one سے below گر گیا۔ پچھلے سال یہ one point six تھا۔
+اس کے suppliers کے لیے، وہ pay کرنے میں struggle کر سکتی ہے، تو وہ سامان بھیجنا stop کر سکتے ہیں۔ سوچیں آپ supplier ہیں۔ اور سامان بھیجیں گے؟ پہلے اپنے پیسوں کا wait کریں گے۔
+Judge کریں۔ Liquidity worsened ہوئی ہے، کیونکہ دونوں ratios نیچے گئے۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-one، Paper two۔ Thomas says his liquidity is better. Is he right? ہر ratio دیکھیں، پھر pass mark۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Current ratio improve ہو کر two to one سے اوپر ہے۔ تو وہ اپنے short term debts وقت پر pay کر سکتا ہے۔
+Liquid ratio بھی improve ہو کر one to one سے اوپر ہے۔ وہ without سامان بیچے pay کر سکتا ہے۔ پہلے one سے نیچے تھا۔ اب اوپر ہے۔
+تو، yes۔ Thomas صحیح ہے۔
+یاد رکھیں۔ Change، benchmark، مطلب۔ پھر آپ کا judgement۔

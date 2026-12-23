@@ -1,11 +1,22 @@
-Idea۔ آپ نے دوست سے لیے ہوئے دس dollars واپس کیے۔ آپ کی cash کم ہو گئی، لیکن کیا آپ غریب ہو گئے؟ نہیں۔ آپ کا قرض بھی دس dollars کم ہو گیا۔ Profit بھی ایسے ہی کام کرتا ہے: یہ صرف تب بدلتا ہے جب income یا کوئی expense بدلے۔ زیادہ income یا کم expense سے profit بڑھتا ہے۔ زیادہ expense یا کم income سے profit گھٹتا ہے۔ Capital، drawings، non-current asset خریدنا، یا debt ادا کرنا، صرف assets، liabilities اور capital کو بدلتے ہیں، اس لیے profit وہی رہتا ہے۔
-
-Method۔ پہلے double entry لکھیں۔ اگر دونوں میں سے کوئی account بھی income یا expense نہیں ہے، تو کوئی effect نہیں۔ Income بڑھے یا expense گھٹے تو profit increase ہوتا ہے۔ اس کا الٹ ہو تو profit decrease ہوتا ہے۔ Error کی صورت میں، profit کا موجودہ figure اس صحیح figure سے compare کریں جو ہونا چاہیے۔ کوئی expense رہ جائے، جیسے rent owing، تو profit بہت زیادہ آتا ہے: overstated۔ Prepayment نظرانداز ہو جائے تو expense زیادہ لگتا ہے، اس لیے profit understated ہوتا ہے۔ Working capital، current assets minus current liabilities ہے۔ یہ تب ہی بدلتا ہے جب ان میں سے کسی ایک کا total بدلے۔ Cash کو bank میں جمع کرانے سے دو current assets آپس میں بدلتے ہیں، اس لیے کوئی effect نہیں۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا real question ہے۔ کون سا transaction کسی business کے profit پر اثر ڈالے گا؟ ایک mark۔ ہر option کی double entry لکھیں۔ Option A: ایک asset کو اس کی book value پر بیچنا۔ Bank debit، asset credit، اتنی ہی amount۔ نہ gain ہے نہ loss، اس لیے profit پر کوئی effect نہیں۔ Option B: supplier کو payment کرنا اور discount ملنا۔ Supplier کو پورے debt کے برابر debit کریں۔ Bank کو ادا کی گئی amount کے برابر، اور discount received کو باقی کے برابر credit کریں۔ Discount received income ہے، اس لیے profit increase ہوتا ہے۔ Option C: پورا debt ادا کرنا۔ Supplier debit، bank credit۔ ایک liability اور ایک asset دونوں کم ہوتے ہیں۔ Option D: cash کو bank میں جمع کرانا۔ Bank debit، cash credit۔ دو assets آپس میں بدلتے ہیں۔ ان دونوں سے profit نہیں بدلتا۔ تو answer B ہے۔ یہی اکیلا option ہے جو کسی income account کو چھوتا ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ سوچنا ہے کہ جو بھی cash باہر جائے، وہ profit کم کرتی ہے۔ Drawings مالک کا capital کم کرتی ہیں، profit نہیں۔ ایک اور غلطی omissions کو الٹا سمجھنا ہے۔ اگر کوئی expense رہ گیا تھا، تو profit بہت زیادہ ہے، یعنی overstated۔
-
-Your Turn۔ اب آپ کریں۔ ہر item کے لیے طے کریں کہ سال کے profit پر کیا اثر پڑتا ہے۔ یہاں رک کر فیصلہ کریں۔
-
-Answer۔ Capital اور van صرف assets اور capital کو بدلتے ہیں، اس لیے کوئی effect نہیں۔ Interest received income ہے: increase۔ Electricity expense ہے: decrease۔ Depreciation رہ جائے تو profit بہت زیادہ آتا ہے: overstated۔ یاد رکھیں: double entry لکھیں، دیکھیں کہ income یا expense ہے یا نہیں، پھر direction طے کریں۔ اب practice questions کریں۔
+tuck shop والا لڑکا sales سے money کماتا ہے، اور bills دیتا ہے۔ جو اس کے پاس بچے، وہ profit۔ اگر کچھ ہو جائے... تو profit اوپر، نیچے، یا same؟ بغیر بڑے sums کے پہچاننا سیکھتے ہیں۔
+Exam میں آپ لکھیں: Increase, Decrease, or No effect۔
+Profit تب ہی ہلتا ہے جب پیسہ کمایا جائے، یعنی income، یا bill use ہو، یعنی expense۔ expense زیادہ، profit down۔ income زیادہ، profit up۔ seesaw سوچیں۔
+Abbu گھر کے لیے cash لے لیں۔ یا shop نیا table خریدے جو رکھنا ہے۔ نہ bill، نہ sale۔ تو profit change نہیں ہوتا۔ Owner جو پیسہ گھر لے جائے وہ drawings۔ سالوں رکھنے والی بڑی چیز non-current asset۔
+اور کوئی figure زیادہ بڑا دکھے، تو Overstated۔ زیادہ چھوٹا ہو تو Understated۔
+ایک اور word۔ Working capital وہ جو ابھی کے لیے ہے، minus جو جلد دینا ہے۔ Current assets less current liabilities۔
+یہ لکھ لیں۔ بھولا ہوا expense profit کو overstated کرتا ہے۔ غلط extra expense profit کو understated۔ one چھوڑا، تو کم minus کیا۔ extra ڈالا، تو زیادہ minus کیا۔
+Step one۔ پوچھیں records کے کون سے two pages بدلتے ہیں۔ ہر page account کہلاتا ہے۔ پیسے کا ہر کام two کو چھوتا ہے۔
+Step two۔ ان میں کوئی income یا expense ہے؟ نہیں، تو No effect tick کریں۔
+Step three۔ ہاں، تو decide کریں۔ Expense up، Decrease۔ Expense down، Increase۔ ہر row میں صرف one box tick کریں۔
+Exam trap! یہ سوچنا کہ ہر جاتا پیسہ profit lowers کرتا ہے۔ گھر لے جایا پیسہ drawings ہے۔ profit کو touch نہیں کرتا۔
+دوسرا trap۔ missing expense کو backwards لینا۔ bill بھول جائیں، تو profit اصل سے bigger دکھتا ہے۔
+ایک real question، November twenty twenty-three، Paper one۔ Jones کو three غلطیاں ملیں۔ Tick the effect on profit for the year after each one is corrected. Three marks. وہ sole trader ہے، one owner۔
+Mistake one۔ گھر لیا cash لکھا نہیں۔ اب لکھیں تو drawings ہے، bill نہیں۔ تو No effect۔
+Mistake two۔ Fuel یا repair bill car کے page پر ڈال دیا، جیسے car کا حصہ ہو۔ اسے move کریں تو expense بڑھتا ہے۔ تو Decrease۔
+Mistake three۔ Sixty-five کو fifty-six لکھا۔ Nine dollars کا expense غائب۔ add کریں... profit down۔ Decrease۔
+اور یہ رہی mark scheme۔ ہر صحیح tick کا one mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper one۔ Omitting یعنی چھوڑ دینا۔ کون سا letter ہے؟ two چیزیں سوچیں۔ پرانی چیزوں کی value، اور profit۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer A۔ Depreciation وہ value ہے جو چیز عمر کے ساتھ کھوتی ہے۔ اسے چھوڑیں، تو چیز بہت قیمتی لگتی ہے، اور profit بہت بڑا۔
+یاد رکھیں۔ نہ income نہ expense، تو No effect۔ بھولا ہوا expense یعنی profit overstated۔ شاباش!

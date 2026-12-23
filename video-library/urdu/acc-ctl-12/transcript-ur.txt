@@ -1,11 +1,23 @@
-Idea۔ آپ اپنا pocket money notebook میں لکھتے ہیں۔ پھر آپ کی bank app ایک fee دکھاتی ہے جس کا آپ کو پتا نہیں تھا۔ آپ وہ fee notebook میں لکھ لیتے ہیں، تاکہ آپ کا balance درست ہو۔ جو items صرف bank statement پر ہیں وہ cash book میں جاتی ہیں۔ جو items صرف cash book میں ہیں، یعنی unpresented cheques اور outstanding lodgements، وہ نہیں جاتیں۔ وہ reconciliation میں جاتی ہیں۔
-
-Method۔ Opening balance سے شروع کریں۔ Debit کا مطلب bank میں پیسے ہیں۔ Credit کا مطلب overdraft ہے۔ آنے والی رقم، جیسے credit transfers اور interest received، debit side پر جاتی ہے۔ جانے والی رقم، جیسے standing orders، direct debits، bank charges اور dishonoured cheques، credit side پر جاتی ہے۔ Dishonoured cheque credit ہے، کیونکہ جو رقم ہم نے received لکھی تھی وہ کبھی پہنچی ہی نہیں۔ Cash book کی errors صرف فرق سے correct کریں۔ پھر balance کریں اور brought down کریں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا اصل question ہے۔ Nabil کی cash book میں ایک ہزار چار سو دس کا debit balance ہے۔ Updated cash book تیار کریں اور balance brought down کریں۔ سات marks۔ پانچ items صرف bank statement پر آئیں: یہ cash book میں جاتی ہیں۔ دو صرف cash book میں تھیں: Fatima کا cheque اور banked کی گئی cash sales۔ انہیں چھوڑ دیں۔ ایک ہزار چار سو دس کے debit balance سے شروع کریں۔ اٹھائیس کا bank interest اور Bob کی طرف سے پچاسی کا transfer آنے والی رقم ہیں، اس لیے debits۔ Standing order سے rent، تین سو پچاس۔ Petra کا dishonoured cheque، ایک سو دس۔ Bank charges، پینتیس۔ سب جانے والی رقم ہیں، اس لیے credits۔ Debits کا total ایک ہزار پانچ سو تئیس ہے۔ Credits چار سو پچانوے ہیں۔ Balance carried down ایک ہزار اٹھائیس ہے۔ ایک ہزار اٹھائیس کو یکم مئی کو debit side پر brought down کریں۔ Nabil کے bank میں اتنے پیسے ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی unpresented cheques یا outstanding lodgements کو cash book میں enter کرنا ہے۔ وہ پہلے سے وہاں ہیں۔ ایک اور غلطی، dishonoured cheque کو debit کرنا ہے۔ پیسے کبھی پہنچے ہی نہیں، اس لیے یہ bank balance سے نکلتا ہے: credit۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Omar کی cash book update کریں اور balance کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Sam کا cheque چھوڑ دیں۔ Debits: چھ سو بیس plus ایک سو چالیس، سات سو ساٹھ۔ Credits: نوے plus پندرہ، ایک سو پانچ۔ Balance چھ سو پچپن ہے، جو debit side پر brought down ہوتا ہے۔ یاد رکھیں: opening balance، صرف bank کی items enter کریں، آنے والی رقم debit side پر، جانے والی credit side پر، پھر balance کریں۔ اب practice questions کریں۔
+آپ اپنی pocket money ایک چھوٹی book میں لکھتے ہیں۔ پھر bank اپنی list بھیجتا ہے۔ اس میں وہ چیزیں ہیں جو آپ نے لکھی ہی نہیں! آپ کی money book، cash book ہے۔ Bank کی list، bank statement ہے۔
+شاید bank نے fee کاٹی، یا interest دیا، یعنی آپ کا money رکھنے کا extra پیسہ۔ تو پہلے انہیں اپنی book میں ڈالیں۔ Exam میں آپ لکھیں: Cash Book, Bank Column۔
+Money in آئے تو left پر، اسے debit کہتے ہیں۔ Money out جائے تو right پر، اسے credit کہتے ہیں۔
+یہ لکھ لیں۔ Left side: money in، جیسے customers کے transfers اور bank interest۔
+Right side: money out۔ جو بھی account سے نکلے۔ Standing orders، direct debits، bank charges، یعنی bank کی fees، اور dishonoured cheque، جسے bank نے pay کرنے سے انکار کیا۔
+پھر دیکھیں کیا بچا۔ یہ balance ہے، carried down اور brought down۔
+Step one۔ پرانا balance ڈالیں۔ Money ہو تو debit، bank کو دینا ہو تو credit۔ Bank کا قرض overdraft کہلاتا ہے۔
+Step two۔ صرف وہ add کریں جو bank statement پر ہے اور آپ کی book میں نہیں۔
+Step three۔ اپنی book کی غلطی ٹھیک کریں، صرف difference سے۔
+Step four۔ Balance c/d، two equal totals، پھر Balance b/d۔
+Exam trap! آپ کا لکھا cheque، جو bank نے ابھی pay نہیں کیا، پہلے ہی book میں ہے۔ اسے دوبارہ مت لکھیں۔
+یہی بات اس money کی ہے جو آپ نے جمع کرایا مگر bank نے add نہیں کیا۔ اور refused cheque right پر جاتا ہے، left پر نہیں۔
+ایک real exam question، June twenty twenty-four، Paper one۔ Nabil کی cash book میں one thousand four hundred and ten dollars ہیں۔ Prepare the updated cash book. Seven marks. صرف bank statement والی items نئی ہیں۔
+Money ہاتھ میں ہے، تو left سے شروع۔ پھر interest، اور Bob کا money، دونوں left۔
+اب money out، right پر۔ Rent three hundred and fifty، Petra کا refused cheque one hundred and ten، charges thirty-five۔
+جو left بچا، وہ one thousand and twenty-eight ہے۔ دونوں totals، one thousand five hundred and twenty-three۔ پھر first May کو bring down کریں۔ Fatima کا cheque اور bank کرائی cash sales صرف اس کی book میں ہیں، تو باہر رہیں گے۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! January twenty twenty-three، Paper one۔ کیا آپ Sam کا updated balance نکال سکتے ہیں؟
+اپنا جواب بولیں۔ جب ready ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Start کریں two thousand six hundred and forty سے۔ Direct debit زیادہ لکھا گیا تھا، تو thirty-six واپس دیں۔ One hundred and eighty-four minus one hundred and forty-eight، thirty-six ہے۔
+Bank charges نکالیں، one hundred and eighty-two۔ Answer ہے two thousand four hundred and ninety-four dollars۔ جو cheques ابھی process نہیں ہوئے، وہ باہر۔
+یاد رکھیں۔ صرف وہ Add کریں جو bank کو پہلے پتا تھا۔ صرف آپ کی book والی items reconciliation کا wait کریں۔

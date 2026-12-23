@@ -1,11 +1,24 @@
-Idea۔ کھیل تبھی منصفانہ ہے جب سب ایک ہی rules پر کھیلیں۔ Accountants بھی rules کی پیروی کرتے ہیں، جنہیں accounting concepts کہتے ہیں۔ جب question کوئی treatment بیان کرے، تو آپ کا کام اس کے پیچھے والے rule کا نام لکھنا ہے۔ تین concepts اس بارے میں ہیں کہ books میں کیا جاتا ہے۔ مالک کی ذاتی items drawings ہیں: business entity۔ سستی items جیسے calculator، expenses ہیں، assets نہیں: materiality۔ Staff کی skills کی کوئی قابل اعتماد money value نہیں، اس لیے وہ دکھائی نہیں جاتیں: money measurement۔ مزید تین اس بارے میں ہیں کہ figures کیسے نکلتے ہیں۔ ہر سال ایک ہی method: consistency۔ Inventory کو cost اور net realisable value میں سے کم پر value کرنا، یا debt provision بنانا: prudence۔ Owing یا paid in advance رقموں کو adjust کرنا: accruals۔
-
-Method۔ طریقہ یہ ہے۔ پوچھیں کہ treatment کیا حاصل کر رہا ہے۔ ذاتی item؟ Business entity۔ سستی item؟ Materiality۔ ایک ہی method؟ Consistency۔ بڑھا کر نہ دکھانا؟ Prudence۔ Owing یا prepaid؟ Accruals۔ پھر صحیح نام لکھیں۔ Depreciation کا تعلق accruals، prudence اور consistency سے ہے۔ Irrecoverable debts اور provisions کا تعلق prudence اور accruals سے ہے۔ اگر question دو concepts مانگے، تو دو مختلف دیں۔
-
-Worked Example۔ یہ جون دو ہزار بائیس کا اصل question ہے۔ تین scenarios میں سے ہر ایک میں استعمال ہونے والا concept identify کرنا ہے۔ تین marks۔ Row ایک۔ Trader ہر سال ایک ہی depreciation method استعمال کرتا ہے۔ ہر سال ایک ہی method کا مطلب consistency ہے۔ Row دو۔ Trader پہلے سے دی گئی رقموں کو adjust کرتا ہے۔ اس سے ہر expense صحیح سال میں آتا ہے: accruals، یا matching۔ Row تین۔ Stationery کو expense کے طور پر record کیا جاتا ہے، asset نہیں، کیونکہ یہ سستی ہے۔ کم قیمت کا مطلب materiality ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی inventory کو cost اور net realisable value میں سے کم پر value کرنے کے لیے consistency چننا ہے۔ وہ prudence ہے: یہ assets کو بڑھا کر دکھانے سے روکتی ہے۔ ایک اور غلطی، staff skills کے statement of financial position سے باہر ہونے پر materiality چننا ہے۔ وجہ یہ ہے کہ skills کی قابل اعتماد money value نہیں: money measurement۔
-
-Your Turn۔ اب آپ کوشش کریں۔ ان تینوں treatments کے پیچھے concept کا نام لکھیں۔ رک کر فیصلہ کریں۔
-
-Answer۔ Chocolates ذاتی item ہیں: business entity۔ Stapler سستا ہے: materiality۔ Jackets کم رقم پر value ہوئیں، تاکہ assets بڑھا کر نہ دکھائے جائیں: prudence۔ یاد رکھیں: پوچھیں treatment کیا حاصل کرتا ہے، clue کو match کریں، اور concept کا صحیح نام لکھیں۔ اب practice questions کریں۔
+ہر game کے rules ہوتے ہیں۔ Cricket کے بھی... اور shop کی money کا record رکھنے کے بھی۔ Exam میں آپ لکھیں: the accounting concept۔
+Abbu اپنا lunch خود خریدتے ہیں۔ وہ shop کا خرچہ نہیں۔ Owner اور shop two الگ چیزیں ہیں۔ Exam میں آپ لکھیں: Business entity۔
+Ten dollar کا جھاڑو سالوں چلتا ہے، لیکن اتنا cheap ہے کہ ہم اسے بس expense کہہ دیتے ہیں۔ Exam میں آپ لکھیں: Materiality۔
+کیا آپ ہر match میں runs ایک ہی طریقے سے گنتے ہیں؟ Trader کو بھی یہی کرنا ہے۔ ہر سال same method۔ Exam میں آپ لکھیں: Consistency۔
+جتنے امیر ہیں، اس سے زیادہ کبھی مت دکھائیں۔ Exam میں آپ لکھیں: Prudence۔
+اس سال کے costs اسی سال میں، چاہے pay کسی اور وقت ہوں۔ Exam میں آپ لکھیں: Accruals, or Matching۔
+آپ کے تیز دماغ پر کوئی price tag نہیں۔ جس کی money value نہ ہو، اسے ہم چھوڑ دیتے ہیں۔ Exam میں آپ لکھیں: Money measurement۔
+یہ pairs لکھ لیں۔ Private item, Business entity۔ Cheap item, Materiality۔ Same method, Consistency۔
+زیادہ high نہ ہو، Prudence۔ Right year, Accruals۔ No money value, Money measurement۔
+Step one۔ پڑھیں trader نے کیا کیا۔ Step two۔ پوچھیں کیوں۔ کیا private ہے؟ Cheap ہے؟ ہر سال same ہے؟
+Step three۔ Concept کا نام لکھیں، اور کچھ extra نہیں۔ Two پوچھیں، تو two different دیں۔
+Exam trap! Shelf پر پڑے goods کی value lower of cost or net realisable value ہوتی ہے۔ یعنی خرید price اور selling value میں سے جو کم ہو۔ Students لکھتے ہیں Consistency۔ جواب ہے Prudence۔ سوچیں trader نے ایسا کیوں کیا۔
+Second trap۔ Cheap calculator کا owner سے کوئی تعلق نہیں۔ یہ Materiality ہے، Business entity نہیں۔
+ایک real question، June twenty twenty-two، Paper one R۔ Identify which accounting concept is being applied in each scenario. Three marks.
+Row one۔ Depreciation یعنی asset پرانا ہو کر value کھوتا ہے۔ ہر سال same method... یہ Consistency ہے۔
+Row two۔ Paid in advance یعنی پہلے ہی pay کر دیا، اگلے سال کے لیے۔ ہم اسے صحیح سال میں لے جاتے ہیں۔ یہ Accruals ہے۔
+Row three۔ Stationery یعنی pen اور paper۔ سستی چیزیں... یہ Materiality ہے۔
+یہ رہی mark scheme۔ ہر صحیح concept کا one mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one۔ ہر case میں کون سا concept apply نہیں ہوا؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Private lunch Jonny کا ہے، اس کے business کا نہیں۔ تو Business entity apply نہیں ہوا۔
+Ten dollar کا brush اتنا چھوٹا ہے کہ non-current asset، یعنی سالوں رکھنے والی بڑی چیز، نہیں ہو سکتا۔ تو Materiality apply نہیں ہوا۔
+یاد رکھیں۔ Owner کی private چیزیں، Business entity۔ چھوٹی cheap چیزیں، Materiality۔ شاباش!

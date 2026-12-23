@@ -1,11 +1,27 @@
-Idea۔ آپ کے savings jar میں سال کے شروع میں پچاس dollars ہیں۔ آپ سالگرہ کے بیس dollars ڈالتے ہیں، گھر کے کام سے تیس کماتے ہیں، اور اپنے اوپر پندرہ خرچ کرتے ہیں۔ آخر میں آپ کے پاس پچاسی dollars ہیں۔ Trader کی equity بھی اسی طرح بدلتی ہے۔ Closing equity ہے opening equity، plus additional capital، plus profit، minus drawings۔ یہ statement of financial position کا equity section ہے۔
-
-Method۔ پہلے opening equity نکالیں: opening assets minus opening liabilities۔ پھر non-current assets کو carrying amount پر دکھائیں، اس سال کی depreciation کے بعد، اور اس سال شامل ہونے والا کوئی بھی asset بھی۔ ہر loan کو اس کی repayment date سے classify کریں۔ بارہ مہینوں کے اندر واجب ہو: current liability۔ بعد میں ہو: non-current۔ Overdraft ہمیشہ current ہوتا ہے۔ Profit نہ دیا گیا ہو تو وہ figure ہے جو statement کو balance کرے۔ Total equity، total assets minus total liabilities ہے۔ پھر پیچھے کی طرف چل کر profit نکالیں۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ اکتیس دسمبر دو ہزار تئیس کو Thelma کی statement of financial position تیار کریں۔ پندرہ marks۔ یہ سال کے آخر میں Thelma کے balances ہیں: bank overdraft، cash in hand، inventory، receivables اور payables۔ پڑھیں کہ سال کے دوران کیا ہوا۔ Thelma نے اپنے پیسوں سے دوسری vehicle خریدی۔ ہر vehicle پر بیس per cent، straight line depreciation لگتی ہے۔ ایک نیا loan جون دو ہزار چوبیس میں واجب ہے۔ اور اس نے cash اور goods نکالے۔ Opening equity part (a)(i) سے آتی ہے: بارہ ہزار dollars۔ Vehicles کی cost اب بارہ ہزار plus دس ہزار ہے: بائیس ہزار۔ بیس per cent straight-line depreciation چار ہزار چار سو ہے، تو سترہ ہزار چھ سو بچتے ہیں۔ Current assets سترہ ہزار آٹھ سو پچیس ہیں۔ Total assets پینتیس ہزار چار سو پچیس ہیں۔ دو ہزار اٹھائیس میں واپس ہونے والا loan non-current ہے: پانچ ہزار۔ جون دو ہزار چوبیس میں واجب loan current ہے، overdraft اور payables کے ساتھ: آٹھ ہزار نوے۔ Total liabilities تیرہ ہزار نوے ہیں۔ Total equity پینتیس ہزار چار سو پچیس minus تیرہ ہزار نوے ہونی چاہیے: بائیس ہزار تین سو پینتیس۔ Drawings چار ہزار cash plus آٹھ سو کا مال ہیں۔ پیچھے چل کر profit پانچ ہزار ایک سو پینتیس ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی own use کے لیے لیا گیا مال بھول جانا ہے۔ یہ بھی drawings ہیں۔ ایک اور غلطی ایک سال کے اندر واجب loan کو non-current liabilities میں رکھنا ہے۔ Date دیکھیں۔
-
-Your Turn۔ اب آپ کریں۔ Ravi کی total equity اور اس کا profit نکالیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Equipment سولہ ہزار minus چار ہزار ہے: بارہ ہزار۔ Assets کا total اکیس ہزار ہے۔ Liabilities آٹھ ہزار آٹھ سو ہیں۔ Total equity بارہ ہزار دو سو ہے۔ پیچھے چلتے ہوئے: بارہ ہزار دو سو، minus دس ہزار، minus چار ہزار، plus سات ہزار پانچ سو۔ Profit پانچ ہزار سات سو dollars ہے۔ یاد رکھیں: opening equity، assets carrying amount پر، loans date کے مطابق، پھر equity، اور ضرورت ہو تو profit کو balancing figure لیں۔ اب practice questions کریں۔
+Hamza cycles repair کرتا ہے۔ New Year پر پوچھتا ہے: میری shop میں کیا ہے، اور اس میں سے اصل میں میرا کتنا ہے؟
+اس نے پوری books نہیں رکھیں۔ تو پہلے missing numbers ڈھونڈتے ہیں، پھر picture جوڑتے ہیں۔ جیسے سال کے last day پر پورے business کی ایک family photo۔
+Exam میں آپ لکھیں: Statement of financial position۔ یہ business کو ایک date پر دکھاتا ہے۔
+Business کے پاس جو ہے وہ Assets ہیں۔ Owner کا حصہ Equity ہے۔ جو دینا ہے وہ liabilities۔ دونوں بڑے totals same ہوں، کیونکہ business کی ہر چیز یا owner سے آئی، یا جس کے پیسے دینے ہیں اس سے۔
+Equity section لکھ لیں۔ Start کریں شروع کی equity سے۔
+Owner نے جو نیا ڈالا، وہ add کریں۔ Exam میں آپ لکھیں: Additional equity۔
+Profit for the year add کریں۔ Drawings نکالیں، یعنی جو owner گھر لے گیا۔ Result ہے Total equity۔ ایک گلک سوچیں۔ Pocket money اور کمائی ڈالتے ہیں، اور اپنے خرچ کے لیے نکالتے ہیں۔
+Step one۔ Opening equity نکالیں: opening assets minus opening debts۔ کبھی سوال کے پچھلے part میں یہ پہلے ہی ہو چکا ہوتا ہے، تو وہی figure لیں۔
+Step two۔ Assets لکھیں: پہلے سالوں رکھنے والی چیزیں، پھر جلدی بدلنے والی۔
+Step three۔ Debts الگ کریں۔ one سال کے اندر دینے ہوں تو current۔ بعد میں، تو non-current۔ اگلے مہینے واپس ہونے والا loan current ہے۔ Five years میں ہونے والا non-current۔
+Step four۔ Equity section بنائیں۔ Step five۔ Check کریں دونوں بڑے totals match ہوں۔
+Exam trap! Drawings یعنی owner نے جو cash اور goods لیے۔ Only cash مت گنیں۔ جو shopkeeper گھر biscuits لے جائے، اس نے بھی پیسے ہی نکالے، بس دوسری شکل میں۔
+اور overdraft یعنی آپ bank کے پیسے دینے ہیں۔ یہ current liability ہے، asset نہیں۔ Overdraft یعنی account میں جتنا تھا، اس سے زیادہ خرچ کر دیا۔
+ایک real exam question، January twenty twenty، Paper two سے۔ پھر Mia۔ Show the equity section only. Five marks. Part a سے شروع کی equity پتا ہے۔ اب بس سال کی تبدیلیاں چاہییں۔
+Start کریں sixty-eight thousand, four hundred سے۔
+اس نے اپنی car business میں ڈال دی۔ یہ profit نہیں، اس کا extra پیسہ ہے: ten thousand۔
+Profit add کریں، twenty-one thousand۔ Profit owner کا ہے، تو اس کا حصہ بڑھتا ہے۔
+Drawings: three thousand goods میں، plus fifteen thousand, one hundred and fifty cash میں۔ یہ eighteen thousand, one hundred and fifty ہوئے، minus۔
+Total equity: eighty-one thousand, two hundred and fifty۔ سال کے end پر اصل میں Mia کا اتنا ہے۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-two، Paper two۔ Sajjan نے اسی سال business start کیا۔ اس کی total equity کیا ہے؟ تو کوئی پرانی equity نہیں۔ اس کا پہلا پیسہ وہ جگہ لیتا ہے۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ اس کا پہلا پیسہ capital introduced ہے، seventy-five thousand۔ Capital introduced یعنی start کرنے کو owner نے جو پیسہ ڈالا۔
+Profit add کریں، thirty-three thousand, four hundred and forty۔ Drawings نکالیں، thirty-one thousand, seven hundred and fifty۔
+Total equity seventy-six thousand, six hundred and ninety ہے۔ شاباش!
+یاد رکھیں۔ Profit اور owner کا نیا پیسہ add کریں۔ Drawings نکالیں۔

@@ -1,49 +1,94 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.867
-Idea. A shop that sells on credit may make dozens of sales a day. Instead of opening the ledger every time, it lists them in a day book, and posts the total once.
+00:00:01.200 --> 00:00:08.267
+A shopkeeper writes a list. Every time he buys goods and will pay later, one new line goes on the list.
 
-00:00:11.450 --> 00:00:24.814
-There are four books: sales, purchases, sales returns, and purchases returns. They list only goods bought or sold on credit, and returns of them. Cash sales and cash purchases go in the cash book.
+00:00:08.867 --> 00:00:15.475
+In the exam, you write: a day book. Goods bought on credit go in the Purchases Day Book.
 
-00:00:25.950 --> 00:00:36.113
-Method. Step one: pick out the credit items for each book. Step two: work out the list price less trade discount. Only the net amount is entered.
+00:00:16.425 --> 00:00:24.428
+If he sends some goods back, that goes in a different list. In the exam, you write: the Purchases Returns Day Book.
 
-00:00:36.700 --> 00:00:47.066
-For a return, use the trade discount of the original batch. Write the date, the name and the net amount on each line. At the month end, total the book with a date.
+00:00:25.028 --> 00:00:31.661
+When he sells on credit, it is the Sales Day Book. When goods come back to him, it is the Sales Returns Day Book.
 
-00:00:48.200 --> 00:01:03.271
-Worked example. Here is a real question from June 2024. George buys goods from three suppliers and returns some to White. We must prepare the purchases day book and the purchases returns day book. Five marks.
+00:00:32.261 --> 00:00:43.660
+Credit means take now, pay later. Trade discount is money off the list price, given to another trader. The day book writes the price after that money is taken off.
 
-00:01:03.850 --> 00:01:13.651
-Read the data carefully. White and Green give trade discount, but Black does not. The return on the twenty-eighth is from White's batch of April the tenth.
+00:00:46.060 --> 00:00:51.566
+Copy these into your notes. Each line has a date, a name, and an amount.
 
-00:01:14.250 --> 00:01:22.578
-April the tenth, White: one thousand dollars less twenty per cent. That is one thousand minus two hundred, eight hundred dollars.
+00:00:52.166 --> 00:00:59.847
+The amount is the list price take away the trade discount. That discount is money off for buying as a trader.
 
-00:01:23.150 --> 00:01:34.483
-April the seventeenth, Black: seven hundred and fifty, with no trade discount. April the twenty-second, Green: three thousand less ten per cent, two thousand seven hundred.
+00:01:00.447 --> 00:01:03.009
+At the bottom, write the total for the month.
 
-00:01:35.050 --> 00:01:43.583
-Total for the month: eight hundred, plus seven hundred and fifty, plus two thousand seven hundred, is four thousand two hundred and fifty.
+00:01:03.609 --> 00:01:14.633
+A supplier is the person we buy from. A customer is the person who buys from us. Purchases use the supplier's name, and sales use the customer's name.
 
-00:01:44.150 --> 00:02:00.213
-The return on the twenty-eighth came from the April tenth batch, so it gets twenty per cent off too. Two hundred less forty is one hundred and sixty, which is also the total. This explanation is by olevels dot com, not an official mark scheme.
+00:01:17.033 --> 00:01:21.224
+Step one. Pick only the credit lines that belong in this book.
 
-00:02:01.350 --> 00:02:09.924
-Common mistake. A common mistake is entering a return at list price. Take off the same trade discount as the original goods.
+00:01:21.824 --> 00:01:24.817
+Step two. Take off trade discount.
 
-00:02:10.500 --> 00:02:16.110
-Another is putting cash sales or cash purchases in a day book. They go in the cash book.
+00:01:25.417 --> 00:01:30.416
+Step three. A return gets the same discount as the goods had when they were bought.
 
-00:02:17.250 --> 00:02:27.431
-Your turn. Now you try. Read Lola's transactions for May, then prepare the sales day book and the sales returns day book. Pause here and work it out.
+00:01:31.016 --> 00:01:35.396
+Step four. Add up each book and write the total with its date.
 
-00:02:28.550 --> 00:02:39.865
-Answer. The cash sale stays out. Pak: six hundred less twenty-five per cent is four hundred and fifty. Rui: four hundred. The total is eight hundred and fifty.
+00:01:35.996 --> 00:01:44.567
+For twenty percent, find one fifth of the price and take it away. For ten percent, find one tenth and take it away.
 
-00:02:40.450 --> 00:02:47.330
-Pak's return gets the same twenty-five per cent off. Eighty less twenty is sixty, which is also the total.
+00:01:46.967 --> 00:01:54.661
+Exam trap! Goods sold for cash do not go in the Sales Day Book. Cash goes in the cash book.
 
-00:02:47.900 --> 00:02:56.453
-Remember: credit items only, net of trade discount, then date, name, amount, and a total. Now try the practice questions.
+00:01:55.261 --> 00:02:02.738
+And never put the list price when there is a discount. One thousand is wrong. Eight hundred is right.
+
+00:02:03.338 --> 00:02:10.325
+And do not take any cash discount in a day book. Nothing has been paid yet, so there is nothing to reward.
+
+00:02:12.725 --> 00:02:23.751
+A real exam question, June twenty twenty-four, Paper one R. George sells computer equipment. Prepare his purchases day book and returns day book.
+
+00:02:24.701 --> 00:02:32.949
+White: one thousand less twenty percent is eight hundred. Black has no discount, so seven hundred and fifty.
+
+00:02:33.549 --> 00:02:42.085
+Green: three thousand less ten percent, two thousand seven hundred. Total, four thousand two hundred and fifty.
+
+00:02:42.685 --> 00:02:48.723
+The return uses White's twenty percent. Two hundred less forty is one hundred and sixty.
+
+00:02:49.673 --> 00:02:54.526
+That is the mark scheme. Each line needs date, name and amount.
+
+00:02:55.126 --> 00:02:57.911
+Take a moment... and read the mark scheme.
+
+00:03:06.511 --> 00:03:12.829
+Notice the returned goods came from the April tenth batch. So they get the same twenty percent as that batch.
+
+00:03:15.229 --> 00:03:24.164
+Your turn! June twenty twenty-three, Paper one R. Now it is selling. Can you complete Mitch's two sales books?
+
+00:03:24.764 --> 00:03:29.011
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:34.411 --> 00:03:41.675
+Answer. In the Sales Day Book, Jay five hundred and seventy, Mateta three hundred and sixteen.
+
+00:03:42.275 --> 00:03:46.306
+Total four thousand and eighty. The cash sale stays out.
+
+00:03:46.906 --> 00:03:53.019
+Returns: twenty-eight, then Jay eighty-five, total one hundred and thirteen.
+
+00:03:53.619 --> 00:03:59.727
+Remember. Credit only, after trade discount. Then total each book.
+
+00:04:00.327 --> 00:04:08.881
+Each line earns its mark only when the date, the name, and the amount are right together. So write all three, every time.

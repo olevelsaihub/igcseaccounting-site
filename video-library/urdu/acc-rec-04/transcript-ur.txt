@@ -1,11 +1,27 @@
-Idea۔ جب آپ دو dollars کی تین notebooks خریدتے ہیں، تو bill چھ dollars کا بنتا ہے۔ Business invoice بھی اسی طرح کام کرتا ہے، ایک ایک line کر کے۔ Invoice میں seller، customer، date اور invoice number ہوتا ہے۔ پھر line totals، ایک subtotal، trade discount، اور وہ total آتا ہے جو customer پر واجب ہے۔
-
-Method۔ پہلا step: ہر line total، quantity ضرب unit price ہے۔ دوسرا step: subtotal کے لیے lines جمع کریں۔ تیسرا step: trade discount، subtotal کا percentage ہے۔ چوتھا step: total کے لیے اسے منہا کریں۔ Cash discount صرف ایک term ہے، جیسے تیس دن کے اندر payment پر پانچ per cent۔ اسے منہا نہ کریں، کیونکہ customer نے ابھی جلدی payment نہیں کی۔ Credit note بھی اسی انداز میں بنتا ہے۔ یہ sale والی ہی trade discount استعمال کرتا ہے، اس لیے customer کو net amount credit ہوتی ہے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا real question ہے۔ ہمیں invoice وہاں مکمل کرنا ہے جہاں دکھایا گیا ہے۔ پانچ marks۔ Novura Trading، All Media کو دو قسم کی cable بیچتی ہے۔ ہمیں ایک سے پانچ تک خالی جگہیں بھرنی ہیں: دو line totals، subtotal، trade discount، اور total۔ نیچے دی گئی terms نوٹ کریں۔ Line ایک: three core cable کی ایک سو پچاس، پانچ dollars کے حساب سے، سات سو پچاس dollars۔ Line دو: چار سو، دو dollars بیس cents کے حساب سے، آٹھ سو اسی۔ Lines جمع کریں۔ سات سو پچاس plus آٹھ سو اسی، ایک ہزار چھ سو تیس: یہ subtotal ہے۔ Trade discount، subtotal کا بیس per cent ہے: تین سو چھبیس۔ اسے منہا کریں: total ایک ہزار تین سو چار dollars ہے۔ تیس دن کے لیے پانچ per cent cash discount کی term ہے، اس لیے اسے منہا نہیں کیا جاتا۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی cash discount بھی منہا کر دینا ہے۔ Total ایک ہزار تین سو چار ہی رہتا ہے۔ ایک اور غلطی trade discount صرف ایک line پر نکالنا ہے۔ Subtotal استعمال کریں۔
-
-Your Turn۔ اب آپ کریں۔ Hill Stationers، Kemi Limited کو pens اور paper بیچتا ہے۔ ہر line total، subtotal، trade discount اور total نکالیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ چالیس ضرب چھ dollars پچاس cents، دو سو ساٹھ۔ پچیس ضرب چار، ایک سو۔ Subtotal تین سو ساٹھ ہے۔ دس per cent چھتیس ہیں، اس لیے total تین سو چوبیس dollars ہے۔ دو per cent ایک term ہی رہتا ہے۔ یاد رکھیں: line totals، subtotal، trade discount منہا، پھر total۔ Cash discount term ہی رہتی ہے۔ اب practice questions کریں۔
+Canteen سے آپ تین samosas اور دو juice لیتے ہیں۔ وہ آدمی ایک چھوٹا سا bill لکھتا ہے۔ کتنے، ضرب price، پھر سب add۔ Twenty rupees والے تین samosas، sixty rupees۔
+جب business credit پر بیچتا ہے، یعنی پیسے بعد میں، تو bill بھیجتا ہے۔ Exam میں آپ لکھیں: Invoice۔ Exam میں یہ paper خالی boxes کے ساتھ ملتا ہے، آپ انہیں بھرتے ہیں۔
+اور اگر goods واپس آئیں، تو seller ویسا ہی ایک paper بھیجتا ہے۔ Exam میں آپ لکھیں: Credit note۔ یہ buyer کو بتاتا ہے: ہم نے یہ آپ کے قرض سے نکال دیا ہے۔
+یہ اپنے notes میں لکھ لیں۔ ہر line میں: چیزوں کا number، ضرب ایک کی price۔ Quantity یعنی کتنے۔ Unit cost یعنی ایک کی price۔
+Lines کو add کریں۔ یہ ہوا Subtotal۔ Sub یعنی نیچے، یعنی ایسا total جو ابھی پورا نہیں ہوا۔
+پھر trade buyers کے لیے پیسوں کی چھوٹ، Trade discount۔ Twenty percent یعنی ہر سو میں سے twenty۔ Trade buyers دوسرے businesses ہیں، یا وہ لوگ جو بہت زیادہ خریدتے ہیں۔
+کبھی جلدی pay کرنے پر اور چھوٹ کا promise ہوتا ہے۔ وہ صرف Terms میں لکھا ہوتا ہے۔
+Step one۔ ہر line میں quantity ضرب unit cost کریں۔ Calculator use کریں، اور ہر line دو بار check کریں۔
+Step two۔ Lines add کر کے subtotal نکالیں۔
+Step three۔ Subtotal پر trade discount نکالیں۔ Step four۔ اسے minus کر کے total نکالیں۔ Twenty-five percent کے لیے four پر divide کریں۔ Ten percent کے لیے ten پر۔
+Step five۔ اگر name یا date کی جگہ خالی ہو، تو وہ بھی بھریں۔
+Exam trap! Invoice پر cash discount مت نکالیں۔ ابھی کسی نے جلدی pay نہیں کیا۔
+اور trade discount پورے subtotal سے نکالیں، صرف ایک line سے نہیں۔ سب lines پر same percentage ہے، تو آخر میں ایک ہی بار نکالیں۔
+ایک real exam question، November twenty twenty-one، Paper one سے۔ D H Trading، Myhill Company کو بیچتی ہے۔ Complete the document. Five marks. D H Trading seller ہے۔ Myhill Company وہ customer ہے جو pay کرے گا۔
+One hundred and fifty cases، six dollars eighty والے: one thousand and twenty۔
+Forty-eight rolls، two dollars fifty والے: one hundred and twenty۔
+انہیں add کریں: subtotal، one thousand one hundred and forty۔ یہ پوری price ہے، چھوٹ سے پہلے۔
+Twenty-five percent یعنی one quarter۔ اس کا quarter ہوا two hundred and eighty-five۔
+اسے minus کریں۔ Total، eight hundred and fifty-five۔ Myhill Company نے اصل میں اتنے دینے ہیں۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-one، Paper one۔ Leon phones اور cables بیچتا ہے۔ Can you find all five figures? ایک ایک line کریں، پھر subtotal، discount اور total۔ ہر ایک اپنے paper پر لکھیں۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Phones: five hundred and thirteen۔ Cables: seventy-nine dollars twenty۔
+Subtotal، five hundred and ninety-two dollars twenty۔ Point کے بعد والے دونوں numbers رکھیں، کیونکہ وہ cents ہیں۔
+اس کا quarter ہے one hundred and forty-eight dollars and five cents۔ Total، four hundred and forty-four dollars fifteen۔ شاباش!
+یاد رکھیں۔ Lines، subtotal، trade discount، total۔ اور cash discount کو ہاتھ نہ لگائیں۔

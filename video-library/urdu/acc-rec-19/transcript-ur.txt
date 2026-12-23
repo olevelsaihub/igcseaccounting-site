@@ -1,11 +1,20 @@
-Idea۔ school کی tuck shop کا تصور کریں۔ اس کا fridge، stock اور cash وہ چیزیں ہیں جو اس کے پاس ہیں۔ school سے لیا گیا loan وہ ہے جو اس پر واجب ہے۔ جو چیزیں business کے پاس ہوں، ان کا balance عام طور پر debit ہوتا ہے۔ جو اس پر واجب ہوں، ان کا balance عام طور پر credit۔ Debit balance والے accounts یہ ہیں: assets، expenses، drawings اور returns inwards۔ Credit balance والے accounts یہ ہیں: liabilities، equity، income، returns outwards، اور وہ provisions جیسے provision for depreciation۔ Bank account کسی بھی side پر ہو سکتا ہے۔ Debit balance کا مطلب bank میں رقم ہے۔ Credit balance کا مطلب overdraft ہے: bank کو دینا ہے۔ Cash کا صرف debit balance ہو سکتا ہے، کیونکہ آپ کے پاس صفر سے کم cash نہیں ہو سکتی۔
-
-Method۔ پہلے account کو classify کریں: asset، liability، equity، income، expense، drawings، return، یا provision۔ پھر rule لگائیں، اور بالکل ایک column پر tick کریں۔ پھر جال دیکھیں۔ Carriage inwards اور carriage outwards دونوں expenses ہیں، اس لیے دونوں debits۔ Discount allowed ایک expense ہے، debit۔ Discount received income ہے، credit۔ Provision، asset سے متعلق ہونے کے باوجود، credit ہے۔
-
-Worked Example۔ یہ نومبر دو ہزار تئیس کا real question ہے۔ پانچ accounts میں سے ہر ایک کے لیے trial balance کی side پر tick کریں۔ پانچ marks، ہر row کا ایک۔ Carriage inwards، goods اندر لانے کا خرچ ہے۔ Carriage outwards، customers تک goods پہنچانے کا خرچ ہے۔ دونوں expenses ہیں، اس لیے دونوں debits۔ Equity وہ ہے جو business، owner کی مقروض ہے، اس لیے یہ credit ہے۔ Other receivables، جیسے پیشگی ادا کیا گیا rent، business کو واجب الوصول ہیں: asset، اس لیے debit۔ Other payables، جیسے ابھی باقی wages، business پر واجب ہیں: liability، اس لیے credit۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ carriage outwards کو credit side پر لکھ دیں کیونکہ اس میں out ہے۔ یہ پھر بھی expense ہے، اس لیے debit۔ ایک اور غلطی: credit bank balance کو bank میں رقم سمجھنا۔ Credit bank balance overdraft ہے۔
-
-Your Turn۔ اب آپ کریں۔ Jamal phone repair shop چلاتا ہے۔ طے کریں کہ اس کے پانچوں balances میں سے ہر ایک debit ہے یا credit۔ رک کر طے کریں۔
-
-Answer۔ Returns outwards وہ goods ہیں جو suppliers کو واپس بھیجے گئے: credit۔ Bank overdraft ایک liability ہے: credit۔ Drawings: debit۔ Provision for depreciation: credit۔ Rent received income ہے: credit۔ یاد رکھیں: account کو classify کریں، rule لگائیں، اور جال دیکھیں: carriages، discounts، provisions اور bank۔ اب practice questions کریں۔
+آپ کے house میں، dinner پر ہر ایک کی اپنی seat ہوتی ہے۔ Accounts بھی ایسے ہی ہیں۔ ہر قسم کے account کی اپنی side ہوتی ہے! Seat پتا ہو، تو فوراً مل جاتے ہیں۔
+Balance وہ ہے جو page کا جوڑ ختم ہونے پر بچے۔ وہ left پر ہوتا ہے یا right پر۔ Exam میں آپ لکھیں: debit balance left کے لیے، اور credit balance right کے لیے۔ Debit بس left ہے۔ Credit بس right۔
+جو چیزیں business کے پاس ہیں، جیسے van یا cash، وہ assets ہیں۔ جو پیسہ خرچ ہو گیا، جیسے rent، وہ expenses ہیں۔ آپ لکھیں: Assets and expenses، debit balance۔ Drawings، جو owner گھر لے جائے، وہ بھی debit side پر۔
+جو پیسہ business نے دینا ہے، اور جو کماتا ہے، وہ دوسری side پر۔ آپ لکھیں: Liabilities and income، credit balance۔ Owner کی equity بھی وہیں۔ Liability وہ bill ہے جو ابھی دینا ہے۔ Income وہ پیسہ ہے جو business کماتا ہے۔
+یہ pairs لکھ لیں۔ Discount allowed وہ پیسہ ہے جو ہم customer کو رکھنے دیتے ہیں۔ یہ expense ہے، debit۔ Discount received وہ پیسہ ہے جو supplier ہمیں رکھنے دیتا ہے۔ یہ income ہے، credit۔
+Carriage یعنی سامان لانے لے جانے کا خرچہ۔ Carriage inwards اور carriage outwards دونوں expenses ہیں، دونوں debit۔ Returns inwards debit ہے۔ Returns outwards credit۔ Returns inwards یعنی سامان ہمارے پاس واپس آئے۔ Returns outwards یعنی ہم سامان واپس بھیجیں۔
+Step one۔ پوچھیں کہ یہ کس قسم کا account ہے۔ کوئی چیز جو ہمارے پاس ہے، جو دینی ہے، جو خرچ کی، یا جو کمائی؟
+Step two۔ Asset، expense یا drawings، debit۔ Liability، income یا equity، credit۔
+Step three۔ Bank balance کا مطلب بتائیں۔ Debit یعنی bank میں پیسہ ہے۔ Credit یعنی جتنا تھا اس سے زیادہ نکال لیا۔
+Exam trap! Carriage outwards میں out ہے، تو students اسے right پر ڈال دیتے ہیں۔ غلط۔ یہ ہمارا خرچہ ہے، تو debit۔ بس ایک سوال پوچھیں۔ کیا ہم نے اس کے پیسے دیے؟ تو یہ expense ہے۔
+اور bank میں credit balance اچھی خبر نہیں ہے۔ وہ overdraft ہے۔ Business نے bank کے پیسے دینے ہیں۔
+ایک real exam question، November twenty twenty-four، Paper one سے۔ Identify which of the following pairs of accounts would always have debit balances.
+Pair کے دونوں words debit ہونے چاہئیں۔ B میں equity ہے، جو credit ہے۔ C میں income ہے، credit۔ D میں دونوں credit side پر۔ ایک word بھی غلط ہو، تو پورا option غلط۔
+یہ رہی mark scheme۔ A۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper one R۔ Bank کا page credit balance سے شروع ہوتا ہے۔ اس سے کیا پتا چلتا ہے؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ A، the business has an overdraft of one thousand five hundred dollars۔ Opening یعنی شروع میں۔
+اگر debit balance ہوتا، تو جواب ہوتا bank میں پیسہ۔ Bank کا page owner کی equity کے بارے میں نہیں، تو C اور D باہر۔ تو پہلے سوال میں debit یا credit کا word ڈھونڈیں، اور underline کریں۔
+یاد رکھیں۔ Assets and expenses، debit۔ Liabilities and income، credit۔ شاباش!

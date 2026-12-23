@@ -1,11 +1,25 @@
-Idea۔ Provision for irrecoverable debts، ان debts کا estimate ہے جو شاید کبھی ادا نہ ہوں۔ یہ اپنے الگ ledger account میں رکھی جاتی ہے۔ چونکہ یہ ایک asset، یعنی trade receivables، کو کم کرتی ہے، اس لیے عموماً اس کا credit balance ہوتا ہے۔ ہر سال provision adjust ہوتی ہے، اور صرف تبدیلی income statement میں جاتی ہے۔ Increase کو credit کرتے ہیں۔ یہ expense ہے۔ Decrease کو debit کرتے ہیں۔ یہ profit میں جمع ہوتا ہے۔ دونوں صورتوں میں detail income statement ہے۔
-
-Method۔ طریقہ یہ ہے۔ Opening balance کو credit کریں۔ نئی provision نکالیں: rate ضرب write-offs کے بعد کے trade receivables۔ تبدیلی income statement کو post کریں۔ پھر نئی provision debit side پر carry down کریں، دونوں sides کا total نکالیں، اور credit side پر bring down کریں۔
-
-Worked Example۔ یہ جون دو ہزار تئیس کا real question ہے۔ ہمیں تیس اپریل دو ہزار تئیس کو ختم ہونے والے سال کے لیے Xi کا provision for irrecoverable debts account بنانا ہے، balance کرنا ہے، اور balance down لانا ہے۔ چار marks۔ یکم مئی دو ہزار بائیس کو provision سات سو چوالیس dollars تھی، اور receivables اٹھارہ ہزار چھ سو۔ تیس اپریل دو ہزار تئیس کو receivables اکیس ہزار پانچ سو ہیں، اور سات سو پچاس کا ایک debt write off ہوا ہے۔ سات سو چوالیس کو اٹھارہ ہزار چھ سو سے divide کریں تو چار per cent آتا ہے۔ Write-off کے بعد receivables بیس ہزار سات سو پچاس ہیں۔ اس کا چار per cent، آٹھ سو تیس ہے۔ یعنی چھیاسی کا اضافہ۔ Account کھولیں۔ پچھلے سال کی provision، سات سو چوالیس، credit side پر balance brought down کے طور پر جاتی ہے، یکم مئی دو ہزار بائیس کو۔ Provision چھیاسی بڑھی ہے، اس لیے تیس اپریل دو ہزار تئیس کو چھیاسی credit کریں، detail income statement کے ساتھ۔ Increase ایک expense ہے۔ نئی provision، آٹھ سو تیس، debit side پر carried down ہوتی ہے۔ اب دونوں sides کا total آٹھ سو تیس ہے۔ اسے یکم مئی دو ہزار تئیس کو credit side پر bring down کریں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی پوری نئی provision کو income statement میں بھیج دینا ہے۔ صرف تبدیلی وہاں جاتی ہے۔ ایک اور غلطی: decrease کو credit side پر لکھنا۔ Decrease debit ہوتا ہے۔ اور write off ہونے والا debt کبھی اس account میں post نہ کریں۔
-
-Your Turn۔ اب آپ کریں۔ Ben کی provision، trade receivables کا تین per cent ہے۔ دو ہزار پچیس کے لیے اس کا provision account بنائیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ پچیس ہزار پانچ سو minus پانچ سو، پچیس ہزار۔ اس کا تین per cent، سات سو پچاس ہے۔ یہ نو سو سے چھوٹا ہے، اس لیے اس بار ایک سو پچاس کا decrease ہے۔ Opening نو سو credit کریں۔ ایک سو پچاس کا decrease income statement کو debit کریں، اور سات سو پچاس کی نئی provision balance carried down کے طور پر۔ دونوں sides کا total نو سو ہے۔ سات سو پچاس credit side پر bring down کریں۔ یاد رکھیں: opening balance credit side پر، صرف تبدیلی income statement کو، پھر نئی provision carried down اور brought down۔ اب practice questions کریں۔
+ایک shopkeeper بہت سے people کو ادھار سامان دیتا ہے، وہ بعد میں pay کرتے ہیں۔ اسے پتا ہے کہ کچھ لوگ شاید کبھی pay نہ کریں۔
+تو وہ تھوڑی سی رقم الگ رکھ لیتا ہے، احتیاطاً۔ Exam میں آپ لکھیں: Provision for Irrecoverable Debts۔ Irrecoverable یعنی جو پیسہ واپس نہیں مل سکتا۔
+پچھلے year کی رقم account کی right طرف ہوتی ہے، credit side پر۔ اگر اس سال زیادہ چاہیے، تو صرف extra ڈالتے ہیں، وہ بھی right پر۔
+Exam میں آپ لکھیں: Income statement، extra کے ساتھ۔ یہ وہ page ہے جو profit دکھاتا ہے۔
+یہ اپنے notes میں لکھ لیں۔ Old amount Balance b/d ہے، credit side پر۔ Increase credit ہوتی ہے۔ Decrease debit ہوتی ہے۔
+New amount debit side پر Balance c/d لکھی جاتی ہے، carried down۔ پھر اسے credit side پر نیچے bring کریں، Balance b/d کے طور پر۔
+Step one۔ پچھلے سال کی رقم credit side پر لکھیں۔
+Step two۔ New amount نکالیں۔ پہلے write off ہونے والا debt نکالیں، پھر percentage لیں۔
+Step three۔ صرف change لکھیں، Income statement کے ساتھ۔ بڑھے تو credit، گھٹے تو debit۔
+Step four۔ Balance c/d، دو برابر totals، پھر Balance b/d۔
+Exam trap! Whole نئی رقم income statement میں مت بھیجیں۔ وہاں صرف change جاتی ہے۔
+جب رقم کم ہو جائے، تو وہ debit side پر جاتی ہے۔ ایک سال وہ nine hundred and sixty-five سے گر کر nine hundred and thirty-eight ہوئی۔ Change، twenty-seven، debit ہوتی ہے۔
+اور جو debt written off ہو رہا ہو، وہ اس account میں نہیں جاتا۔ اس کا اپنا account ہوتا ہے۔
+ایک real exam question، June twenty nineteen، Paper one سے۔ Neha trade receivables کے ten percent کی provision رکھتی ہے۔ Prepare the account, balance it, and bring the balance down. Four marks.
+پچھلا year: twelve thousand five hundred کا ten percent، one thousand two hundred and fifty۔ یہ credit side پر جاتا ہے۔
+اس سال: پہلے five hundred and fifty نکالیں۔ Fifteen thousand کا ten percent، one thousand five hundred۔ Change two hundred and fifty زیادہ ہے۔
+Carry down کریں one thousand five hundred، left پر۔ دونوں totals برابر۔ پھر right پر نیچے bring کریں۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-two، Paper one R۔ کیا آپ اس trader کا account بنا سکتے ہیں؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Old nine hundred and fifty credit side پر ہے۔ نئی رقم twenty-three thousand seven hundred and forty کا five percent ہے، یعنی one thousand one hundred and eighty-seven۔
+Extra two hundred and thirty-seven credit ہوتے ہیں۔
+Carry down کریں، دونوں sides total کریں، اور نیچے bring کریں۔ شاباش!
+یاد رکھیں۔ Provision credit side پر رہتی ہے۔ Income statement میں صرف change جاتی ہے۔

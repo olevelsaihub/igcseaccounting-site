@@ -1,11 +1,29 @@
-Idea. Before you copy notes into your best book, you jot them down first. Businesses do the same. Every transaction is first written in a book of original entry, then posted to the ledger. There are four day books, for goods bought and sold on credit, and for returns of those goods. The cash book is for all money in and out of the bank or cash. The petty cash book is for small cash payments. The journal is for everything else.
-
-Method. Ask three questions in order. First: does money move now, through the bank or in cash? Then it goes in the cash book, or the petty cash book for a small cash expense. If no money moves, is it goods for resale bought or sold on credit, or returns of them? Then a day book. If neither, use the journal. Always write the full name of the book.
-
-Worked example. Here is a real question from January 2023. There are five transactions, and we must write the book of original entry for each. Five marks. A non-current asset bought on credit: no money moves, and it is not goods for resale, so the journal. A receipt by credit transfer: money arrives in the bank, so the cash book. A return to a credit supplier: the purchases returns day book. A sale on credit: the sales day book. A small cash payment to a window cleaner: the petty cash book. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is putting a non-current asset bought on credit in the purchases day book. It is not goods for resale, so it goes in the journal. Another is putting a cash sale in the sales day book. Money moved, so it goes in the cash book.
-
-Your turn. Now you try. Name the book of original entry for each of the four transactions. Pause here and work it out.
-
-Answer. One: money moves now, so the cash book. Two: a return of goods sold on credit, so the sales returns day book. Three: a van on credit is not goods for resale, so the journal. Four: a small cash payment from the float, so the petty cash book. Remember: does money move? Then the cash book. Goods on credit? A day book. Neither? The journal. Now try the practice questions.
+At school, your name goes in the register first, before any report card. A business also has a first place to write things down.
+In the exam, you write: a book of original entry. It is the first book where something is written.
+There are several of these books, and each has its own job. Ask first: does money move now?
+Money in or out of the bank or cash goes in the Cash book. Small cash, like stamps, goes in the Petty cash book.
+Think of school again. Marks go in one register, fees go in another, and library books in a third. Nobody mixes them up, because each one has its own place.
+Copy these into your notes. Goods bought to sell, on credit, which means pay later, go in the Purchases day book. Goods sold on credit go in the Sales day book.
+Goods we send back go in Purchases returns day book. Goods sent back to us go in Sales returns day book.
+And anything else, goes in the Journal. Like a van bought on credit, or a debt that will never be paid.
+A day book is simply a list, written day by day. And a credit note is the paper a seller gives when goods come back to him.
+Step one. Does money move now? Then it is the Cash book, or the Petty cash book if it is small.
+Step two. No money yet? Are they goods bought to sell, or sold, or sent back? Then use a day book.
+Step three. Anything else is the Journal.
+Step four. Write the full name of the book.
+Three questions, in the same order, every time. Money? Goods on credit? Something else? That is all you need to get the mark.
+Exam trap! A van on credit is not in the Purchases day book. The van is for using, not for selling.
+It goes in the Journal. The Purchases day book is only for goods we will sell.
+Also, watch whose books the question means. The same credit note is a sales return for the seller, but a purchases return for the buyer.
+A real exam question, June twenty nineteen, Paper one R. Where would the purchase of a motor vehicle on credit be recorded?
+Does money move now? No, it is on credit. So the Cash book and the Petty cash book are out.
+Is a motor vehicle goods for selling? No. So not the Purchases day book either. Only the Journal is left.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+On credit means the business has the van today, and will pay the money later. That small phrase decides the whole answer.
+Your turn! June twenty twenty-one, Paper one. A credit note is the paper that comes with returned goods. Which book does the customer use?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The customer bought the goods, and now sends some back. He receives the credit note.
+His purchases are coming back, so the answer is B, Purchases returns.
+Remember. Money moving: Cash book or Petty cash book. Goods on credit: a day book. Everything else: the Journal.
+If the question had asked about the seller's books instead, it would be Sales returns. So always read whose books they are.

@@ -1,11 +1,27 @@
-Idea۔ ایک cake بیچنے والی خاتون صرف اپنے bank statements رکھتی ہیں۔ Cash کا آنا جانا profit کے برابر نہیں ہوتا۔ ان کا profit جاننے کے لیے ہم پہلے ان کی sales اور costs دوبارہ بناتے ہیں، پھر income statement تیار کرتے ہیں۔ Income statement کی شکل وہی ہے جو ہمیشہ ہوتی ہے۔ Revenue minus cost of sales، gross profit ہے۔ Other income جمع کریں اور expenses منہا کریں تو profit for the year ملتا ہے۔
-
-Method۔ پہلا step: revenue اور purchases derive کریں۔ Cash figure لیں، opening balance منہا کریں، اور closing balance جمع کریں۔ دوسرا step: cost of sales کے لیے opening inventory لیں، purchases جمع کریں، اور closing inventory منہا کریں۔ تیسرا step: ہر expense کو adjust کریں۔ سال کے آخر کے owing amounts جمع کریں۔ سال کے آخر کے prepaid amounts منہا کریں۔ اور depreciation کو expense کے طور پر calculate کریں۔
-
-Worked Example۔ یہ جنوری دو ہزار تئیس کا real question ہے۔ تیس ستمبر دو ہزار بائیس کو ختم ہونے والے سال کے لیے Yamini کا income statement تیار کریں۔ بارہ marks۔ پہلے وہ balances جو Yamini نے دیے، سال کے شروع اور آخر کے۔ آخر کی provision for depreciation ابھی calculate کرنی ہے۔ یہ اس کی bank summary ہے۔ Customers سے receipts، interest received، اور drawings، office expenses، suppliers اور wages کی payments۔ Revenue ایک لاکھ اٹھہتر ہزار سات سو پچاس ہے۔ Purchases ہیں بیانوے ہزار سات سو پچاس، minus پندرہ ہزار پانچ سو، plus بارہ ہزار سات سو پچاس: نوے ہزار dollars۔ Cost of sales ہے پچیس ہزار سات سو پچاس، plus نوے ہزار، minus ستائیس ہزار چار سو ساٹھ: اٹھاسی ہزار دو سو نوے۔ Gross profit نوے ہزار چار سو ساٹھ ہے۔ Depreciation چالیس ہزار کے carrying amount کا بیس per cent ہے: آٹھ ہزار۔ Office expenses چھبیس ہزار سات سو پچاس ہیں، minus چار سو prepaid۔ Wages تینتیس ہزار ہیں، plus پانچ سو owing۔ ایک سو دس کا interest received جمع کریں۔ Expenses کا total سڑسٹھ ہزار آٹھ سو پچاس ہے۔ Profit for the year بائیس ہزار سات سو بیس ہے۔ Drawings شامل نہیں کیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی suppliers کو دی گئی cash کو purchases سمجھنا ہے۔ اسے opening اور closing payables کے مطابق adjust کریں۔ ایک اور غلطی drawings کو expenses میں رکھنا ہے۔ Drawings مالک کا پیسے نکالنا ہے۔ یہ کبھی expense نہیں ہوتیں۔
-
-Your Turn۔ اب آپ کریں۔ Hana کا income statement تیار کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Revenue ہے چونسٹھ ہزار، minus پانچ ہزار، plus چھ ہزار: پینسٹھ ہزار۔ Purchases انتالیس ہزار ہیں۔ Rent چھ ہزار چھ سو ہے، minus چھ سو prepaid: چھ ہزار۔ Cost of sales ہے سات ہزار، plus انتالیس ہزار، minus آٹھ ہزار: اڑتیس ہزار۔ Gross profit ستائیس ہزار ہے۔ Rent منہا کریں۔ Profit for the year اکیس ہزار dollars ہے۔ یاد رکھیں: revenue اور purchases دوبارہ بنائیں، cost of sales نکالیں، ہر expense کو adjust کریں، اور drawings کو چھوڑ دیں۔ اب practice questions کریں۔
+Nadia lemonade بیچتی ہے۔ وہ lemons اور sugar خریدتی ہے، پھر drinks بیچتی ہے۔ کیا اس نے money کمائی؟
+اس نے پوری books نہیں، بس scraps of paper رکھے۔ تو پہلے missing numbers نکالیں گے، پھر report بنائیں گے۔ جیسے jigsaw: پہلے pieces ڈھونڈیں، پھر picture بنائیں۔
+Exam میں آپ لکھیں: Income statement۔ یہ دکھاتا ہے کہ کیا کمایا اور کتنی cost آئی۔
+بیچنے سے آیا پیسہ Revenue ہے۔ بکے ہوئے goods کی ہمیں جو قیمت پڑی، وہ Cost of sales ہے۔ جو بچا، وہ Gross profit ہے۔ Gross مطلب rent اور بجلی جیسے باقی bills دینے سے پہلے۔
+یہ اپنے notes میں لکھ لیں۔ Inventory مطلب goods جو ابھی shelf پر ہیں۔ Opening inventory سے start کریں۔ Purchases add کریں۔ Closing inventory نکال دیں۔
+اگر owner goods گھر لے جائے، تو وہ بھی نکالیں۔ Exam میں آپ لکھیں: Goods for own use۔
+پورے statement کے لیے Expenses، یعنی running costs، minus کریں، تو ملے گا Profit for the year۔ Trading section مطلب صرف اوپر والا حصہ، gross profit تک۔
+Step one۔ Money records سے sales اور purchases نکالیں۔
+Step two۔ Cost of sales بنائیں۔ Step three۔ اسے revenue سے minus کریں۔
+Step four۔ ہر expense fix کریں۔ جو ابھی دینا باقی ہے، add کریں۔ جو early دیا، وہ نکالیں۔ اس سال کا rent pay نہیں ہوا، تو بھی اسی سال کا ہے۔ Next year کا rent پہلے دے دیا، تو اس سال کا نہیں۔
+Step five۔ Expenses minus کریں۔ یہ profit for the year دے گا۔ Labels ہمیشہ لکھیں، کیونکہ ان کا mark ہے۔
+Exam trap! Suppliers کو paid money اور purchases ایک چیز نہیں۔ Start اور end پر جو دینا باقی تھا، اس کا حساب allow کریں۔ کچھ پیسہ last year کے goods کا تھا، اور اس سال کے کچھ goods ابھی pay نہیں ہوئے۔
+اور drawings، جو owner گھر کے لیے لیتا ہے، expense کبھی نہیں ہوتا۔
+ایک real exam question، June twenty nineteen، Paper two R سے۔ Abel پورے records نہیں رکھتا۔ Show the trading section only. یعنی gross profit پر رک جائیں۔ Six marks. Sales اور purchases part b میں نکل چکے ہیں، تو بس وہی use کریں۔
+پہلے Title۔ پھر revenue: fifty-three thousand, eight hundred۔ Owner کا نام، پھر statement کا نام، پھر کون سا year۔
+Cost of sales۔ Start کے goods، eight thousand, six hundred۔ Purchases add کریں، thirty-seven thousand, nine hundred۔
+یہ بنے forty-six thousand, five hundred۔ اب آخر میں بچے goods نکالیں، nine thousand۔
+Cost of sales ہے thirty-seven thousand, five hundred۔ جو goods واقعی بیچے، وہ ہمیں اتنے کے پڑے۔
+Revenue میں سے یہ نکالیں: gross profit، sixteen thousand, three hundred۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper two۔ Mia۔ Can you find her gross profit? یاد رکھیں، وہ کچھ goods گھر لے گئی تھی۔ Paper پر اسی order میں لکھیں: revenue، cost of sales، gross profit۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Revenue، two hundred and ten thousand۔
+Opening inventory، plus purchases، minus goods for own use، minus closing inventory۔ وہ goods جو گھر لے گئی، بکے نہیں، تو cost of sales میں نہیں آ سکتے۔
+Cost of sales ہے one hundred and forty-seven thousand۔ Gross profit، sixty-three thousand۔ شاباش!
+یاد رکھیں۔ Owner کے use والے goods نکال دیں۔ اور ہر label ضرور لکھیں۔

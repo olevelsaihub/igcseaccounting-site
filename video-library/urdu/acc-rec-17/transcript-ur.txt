@@ -1,11 +1,20 @@
-Idea۔ جب آپ cash سے drink خریدتے ہیں تو دو چیزیں ہوتی ہیں: آپ کو drink ملتی ہے، اور آپ کی cash کم ہوتی ہے۔ ہر business transaction ایسی ہی ہے۔ یہ دو بار record ہوتی ہے، ایک بار debit اور ایک بار credit، برابر amount کے ساتھ۔ جو account value وصول کرے اسے debit کریں: بڑھنے والا asset، expense، یا drawings۔ جو account value دے اسے credit کریں: کم ہونے والا asset، income، بڑھنے والی liability، یا بڑھنے والی equity۔ فرض کریں shop بیچنے کے لیے تین سو dollars کے goods bank سے payment کر کے خریدتی ہے۔ Purchases کو goods ملتے ہیں، اس لیے purchases debit۔ Bank رقم دیتا ہے، اس لیے bank credit۔
-
-Method۔ پہلے وہ دو accounts بتائیں جو transaction سے متاثر ہوتے ہیں۔ پھر پوچھیں کون value وصول کرتا ہے: اسے debit کریں۔ اور کون value دیتا ہے: اسے credit کریں۔ پھر check کریں کہ رقم کہاں سے آئی: business کی cash، business کا bank، یا owner کی اپنی جیب۔ اگر owner کسی business خرچ کو ذاتی رقم سے ادا کرے تو equity credit کریں، کیونکہ owner نے مزید لگایا ہے۔ آخر میں وہ option چنیں جس میں آپ کا debit اور credit صحیح columns میں ہوں۔ بہت سے غلط options میں یہی دو accounts الٹے ہوتے ہیں۔
-
-Worked Example۔ یہ جون دو ہزار بائیس کا real question ہے۔ ایک trader business سے ذاتی استعمال کے لیے goods لیتا ہے۔ کون سا account debit ہوگا اور کون سا credit؟ Owner ذاتی استعمال کے لیے business سے value نکال رہا ہے۔ یہ drawings ہے، اس لیے drawings debit۔ Goods پہلے خریدے گئے تھے اور purchases میں record ہوئے۔ اب وہ بیچے نہیں جائیں گے، اس لیے purchases کو credit کر کے کم کریں۔ sales کو credit نہ کریں: کچھ بیچا نہیں گیا، اور کوئی income نہیں ہوئی۔ تو جواب A ہے: drawings debit، purchases credit۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ owner کے لیے goods پر sales کو credit کر دیں۔ کوئی sale نہیں ہوئی۔ ایک اور غلطی: جب owner نے ذاتی رقم سے payment کی ہو تو bank کو credit کرنا۔ Owner نے مزید لگایا ہے، اس لیے equity credit کریں۔
-
-Your Turn۔ اب آپ کریں۔ Nadia پھولوں کی shop چلاتی ہے۔ تینوں transactions میں سے ہر ایک کے لیے طے کریں کہ کون سا account debit ہوگا اور کون سا credit۔ رک کر طے کریں۔
-
-Answer۔ Van ایک asset ہے جو business وصول کرتی ہے: motor vehicles debit، اور bank دیتا ہے، اس لیے bank credit۔ Owner کی نکالی ہوئی cash: drawings debit، cash credit۔ Electricity expense ہے: electricity debit، cash credit۔ یاد رکھیں: دو accounts کے نام لیں، وصول کرنے والے کو debit کریں، دینے والے کو credit کریں، اور check کریں کہ رقم کہاں سے آئی۔ اب practice questions کریں۔
+Bazaar میں آپ پیسے دیتے ہیں، اور goods کا bag لیتے ہیں۔ two کام ایک ساتھ ہوتے ہیں۔ کچھ اندر آتا ہے، اور کچھ باہر جاتا ہے! اکیلا کچھ نہیں ہلتا۔ ہر deal کی two sides ہیں۔
+تو ہم ہر deal two بار لکھتے ہیں۔ جو چیز اندر آئے، وہ left پر۔ Exam میں آپ لکھیں: debit۔ جو چیز باہر جائے، وہ right پر۔ آپ لکھیں: credit۔ Debit بس left side ہے۔ Credit بس right side۔ یہ اچھے یا بُرے words نہیں۔
+آپ بیچنے کے لیے goods خریدتے ہیں، اور cash دیتے ہیں۔ بیچنے کے لیے خریدے goods کو Purchases لکھتے ہیں۔ Purchases is debited۔ Cash is credited۔ Account ایک چیز کا ایک page ہے۔
+یہ لکھ لیں۔ جب owner اپنے لیے bank سے پیسے نکالے، تو debit side پر Drawings، اور credit side پر Bank۔ Drawings یعنی owner جو کچھ بھی اپنے لیے business سے نکالے۔
+جب owner business کا خرچہ اپنے پیسے سے دے، تو وہ business میں اور ڈال رہا ہے۔ وہ Equity ہے، credit side پر۔ Equity owner کا حصہ ہے، جو پیسہ اس نے business میں لگایا۔
+Step one۔ کہانی میں two accounts ڈھونڈیں۔
+Step two۔ جو اندر آئے، یا جس پر خرچ کریں، وہ debit۔ Step three۔ جو دیتا ہے، وہ credit۔ بچے کی طرح پوچھیں: ملا کیا، اور دیا کیا؟
+Step four۔ Check کریں پیسہ کہاں سے آیا۔ cash box سے، bank سے، یا owner کی اپنی pocket سے؟
+Exam trap! اگر owner goods گھر لے جائے، تو Sales مت لکھیں۔ کچھ بکا نہیں۔ We credit Purchases۔ Sales یعنی customer کو پیسوں کے بدلے بیچا مال۔ اپنی دکان کی sweets گھر لے جانا sale نہیں۔
+اور columns check کریں۔ کئی wrong options میں دونوں نام صحیح ہوتے ہیں، مگر الٹے way میں۔ تو چننے سے پہلے بول کر دیکھیں: debit this، credit that۔
+ایک real exam question، June twenty twenty-two، Paper one سے۔ Identify the double entry to record goods taken for personal use by a trader. Trader وہ بندہ جو چیزیں خریدتا اور بیچتا ہے۔
+Owner اپنے لیے goods لیتا ہے۔ یہ drawings ہے، تو drawings debit ہو گا۔ C اور D اسے غلط side پر رکھتے ہیں۔ B بھی drawings کو left پر رکھتا ہے، تو اب right column دیکھیں۔
+یہ goods اب بک نہیں سکتے۔ تو purchases کم ہو گا، credit side پر۔ Sales نہیں۔ تو صرف A ہی fit بیٹھتا ہے۔
+یہ رہی mark scheme۔ Answer A۔ One letter، one mark۔ چننے سے پہلے ہر option پڑھیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one۔ Soha buys paper and pens for her business with her own money. Which entry is right?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ D۔ Stationery is debited، کیونکہ business کو paper اور pens ملے۔ Stationery یعنی paper، pens اور staplers جیسی چیزیں۔
+Equity is credited، کیونکہ Soha نے اپنی pocket سے دیا۔ Business کا cash box ہلا ہی نہیں، تو cash نہیں۔
+یاد رکھیں۔ جو اندر آئے وہ debit، جو دے وہ credit۔ Owner کا اپنا پیسہ یعنی equity۔ شاباش!

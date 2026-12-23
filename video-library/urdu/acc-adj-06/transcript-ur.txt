@@ -1,11 +1,25 @@
-Idea۔ ایک business اپنی پرانی van بیچتی ہے۔ اسے شاذ و نادر ہی ٹھیک van کی carrying value ملتی ہے، یعنی books میں باقی value۔ فرق، disposal پر profit یا loss ہے۔ فرض کریں van کی cost دس ہزار dollars تھی، اور اب تک چھ ہزار dollars کی depreciation charge ہو چکی ہے۔ اس کی carrying value چار ہزار ہے۔ اگر وہ پانچ ہزار میں بکے، تو ایک ہزار dollars کا profit ہے۔ ledger میں ہم disposal account استعمال کرتے ہیں۔ van کی cost debit side پر جاتی ہے۔ اس کی depreciation اور ملنے والی رقم credit side پر۔ فرق profit یا loss ہے۔
-
-Method۔ پہلے cost، dates اور proceeds معلوم کریں۔ پھر بکنے تک اس asset کی depreciation نکالیں، time policy کے مطابق۔ Disposal account کو balance کریں۔ اگر credits بڑے ہوں تو فرق debit side پر جاتا ہے: profit۔ اگر debits بڑے ہوں تو credit side پر: loss۔ دونوں صورتوں میں detail income statement ہے۔
-
-Worked Example۔ یہ نومبر دو ہزار تئیس کا real question ہے۔ دو ہزار بیس میں اٹھارہ ہزار dollars کی خریدی گئی vehicle، مارچ دو ہزار بائیس میں بارہ ہزار میں بیچی جاتی ہے۔ نئی vehicle اکیس ہزار پانچ سو کی ہے۔ Depreciation پچیس per cent reducing balance ہے: خریداری کے سال میں پورا سال، disposal کے سال میں کوئی نہیں۔ ہمیں دو ہزار بائیس کے لیے motor vehicles cost account اور disposal account بنانے ہیں۔ نو marks۔ دو ہزار بیس میں، اٹھارہ ہزار کا پچیس per cent، چار ہزار پانچ سو ہے۔ دو ہزار اکیس میں، تیرہ ہزار پانچ سو کا پچیس per cent، تین ہزار تین سو پچھتر ہے۔ دو ہزار بائیس میں، کوئی نہیں۔ اب تک کل سات ہزار آٹھ سو پچھتر ہوئے۔ تو carrying value دس ہزار ایک سو پچیس ہے۔ بارہ ہزار minus یہ، ایک ہزار آٹھ سو پچھتر کا profit ہے۔ اب cost account۔ Opening balance اور نئی vehicle debits ہیں۔ بیچی گئی vehicle کی cost، اٹھارہ ہزار، credit side سے disposal میں جاتی ہے۔ Debits کا کل اٹھانوے ہزار ایک سو ہے۔ اس میں سے اٹھارہ ہزار نکالیں: balance اسی ہزار ایک سو ہے، جو یکم جنوری دو ہزار تئیس کو brought down ہوتا ہے۔ Disposal account میں، اٹھارہ ہزار کی cost debit ہے۔ Depreciation اور bank سے ملنے والے بارہ ہزار credits ہیں۔ Credits بڑے ہیں، اس لیے فرق، ایک ہزار آٹھ سو پچھتر، profit ہے، debit side پر۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ profit کو credit side پر لکھ دیا جائے۔ Disposal account میں profit، debit کی طرف balancing figure ہوتا ہے۔ ایک اور غلطی: carrying value کو ایک ہی figure کے طور پر لکھنا۔ cost اور depreciation الگ الگ لکھیں۔
-
-Your Turn۔ اب آپ کریں۔ machine والا question پڑھیں، اور disposal account بنائیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Depreciation آٹھ ہزار سالانہ ہے، صرف دو ہزار چوبیس اور دو ہزار پچیس کے لیے: سولہ ہزار۔ Carrying value چوبیس ہزار ہے۔ machine اکیس ہزار میں بکی، اس لیے تین ہزار کا loss ہے۔ Cost debit side پر۔ Depreciation اور bank credit side پر، سینتیس ہزار۔ Debit side بڑی ہے، اس لیے تین ہزار کا loss credit side پر جاتا ہے، income statement کو۔ یاد رکھیں: cost debit side پر، depreciation اور proceeds credit side پر، اور فرق profit یا loss ہے۔ اب اس type کے practice questions کریں۔
+آپ کی family ایک پرانی motorbike بیچتی ہے۔ آپ کو یاد ہے کتنے میں لی تھی، اس کی value کتنی کم ہوئی، اور اب buyer کیا دے رہا ہے۔ بس یہی three numbers چاہئیں۔
+Business کی استعمال والی چیز بیچنے کو disposal کہتے ہیں۔ Exam میں آپ لکھیں: a Disposal Account۔ صرف اسی sale کا ایک page۔
+یہ ایک big letter T ہے۔ Left پر، debit: cost۔ Right پر، credit: depreciation، اور جو money ملی۔ جیسے ترازو کے two پلڑے ہوں۔
+اگر right side بڑی ہو، تو فائدہ ہوا۔ یہ profit ہے، اور gap بھرنے کے لیے left پر لکھتے ہیں۔ اگر left بڑی ہو، تو نقصان ہوا۔
+یہ لکھ لیں۔ Debit side: asset کی cost۔ Credit side: provision for depreciation، پھر Cash book, Bank۔
+Balancing figure کو Income statement لکھتے ہیں۔ Debit side پر ہو تو profit، credit side پر ہو تو loss۔
+Step one۔ Cost، dates اور sale کی money ڈھونڈیں۔
+Step two۔ Sale تک کی depreciation نکالیں۔ Year of sale والا rule مانیں۔ اگر rule کہے کہ sale والے year میں کچھ نہیں، تو one year پہلے رک جائیں۔
+Step three۔ Cost left پر۔ Depreciation اور money right پر۔
+Step four۔ Gap کو Income statement سے بھریں۔ اگر cost account بھی مانگیں، تو اس کی credit side سے بکی ہوئی cost remove کریں۔
+Exam trap! Carrying value مت لکھیں۔ Carrying value مطلب cost minus depreciation۔ دونوں کو separately لکھیں۔ Examiner ہر ایک کا mark دیتا ہے۔
+اور profit جلدی سے check کریں: جو money ملی، minus carrying value۔
+ایک real exam question، June twenty nineteen، Paper one R سے۔ Ehab نے machinery sixteen thousand dollars میں بیچی۔ Prepare the disposal account. Five marks.
+پہلے depreciation۔ Year one: twenty-four thousand کا twenty percent، four thousand eight hundred۔ Ehab نے November میں خریدی، اور خریدنے والے سال میں پورے سال کی لگتی ہے۔
+Year two: باقی nineteen thousand two hundred کا twenty percent، three thousand eight hundred and forty۔ Sale والے سال میں کچھ نہیں۔
+اب account۔ Cost left پر۔ Depreciation اور money right پر۔
+Right side six hundred and forty سے بڑی ہے، تو یہ profit ہے۔ یہ left پر جائے گا۔ دونوں totals: twenty-four thousand six hundred and forty۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty، Paper one۔ Lewin نے ایک motor vehicle بیچی۔ Can you prepare the disposal account?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Depreciation ہے cost minus carrying value: four thousand۔
+Cheque، sixteen thousand four hundred، right پر جائے گا۔
+Sixteen thousand four hundred، carrying value سے four hundred زیادہ ہے۔ Profit four hundred، left پر۔ Totals، twenty thousand four hundred۔ شاباش!
+یاد رکھیں۔ Cost left پر، depreciation اور money right پر۔ جو gap ہے، وہی profit یا loss ہے۔

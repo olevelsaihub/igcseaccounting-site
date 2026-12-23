@@ -1,11 +1,22 @@
-Idea۔ ایک delivery business van خریدتی ہے۔ وہ اسے کئی سال استعمال کرے گی۔ ہر ہفتے وہ fuel اور driver کی wages بھی دیتی ہے، اور وہ فوراً ختم ہو جاتی ہیں۔ یہ دو بہت مختلف قسم کے خرچ ہیں۔ Capital expenditure وہ رقم ہے جو ان non-current assets کی خرید یا بہتری پر خرچ ہو جنہیں business ایک سال سے زیادہ استعمال کرے گی۔ یہ statement of financial position میں دکھائی جاتی ہے۔ Revenue expenditure وہ رقم ہے جو business کے روزمرہ چلانے پر خرچ ہو۔ اس کا فائدہ موجودہ سال کے اندر ختم ہو جاتا ہے، اس لیے یہ income statement میں expense ہے۔
-
-Method۔ کسی بھی term کی definition دینے کے لیے پہلے بتائیں کہ رقم کس پر خرچ ہوتی ہے۔ پھر develop کریں: فائدہ کتنی دیر رہتا ہے، یا کون سا financial statement اسے دکھاتا ہے۔ difference کے سوال میں دونوں حصے ایک ہی جملے میں whereas سے جوڑ کر لکھیں۔ ہر حصے کا ایک mark ہے۔ اگر example مانگا جائے تو ہر ایک کے لیے مخصوص item دیں۔ Capital کے لیے van یا machine۔ Revenue کے لیے wages، fuel یا repairs۔
-
-Worked Example۔ یہ نومبر دو ہزار پچیس کا real question ہے۔ Explain کریں کہ revenue expenditure کا کیا مطلب ہے۔ دو marks۔ پہلے point۔ Revenue expenditure وہ رقم ہے جو business کے روزمرہ running costs پر خرچ ہو، جیسے wages، fuel اور repairs۔ پھر develop کریں۔ اس کا فائدہ موجودہ سال کے اندر ختم ہو جاتا ہے، اس لیے یہ اسی سال کے income statement میں expense کے طور پر record ہوتی ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ capital expenditure کی definition وہ رقم بنا دیں جو owner business میں لگاتا ہے۔ وہ capital ہے، جو بالکل الگ چیز ہے۔ ایک اور غلطی: یہ کہنا کہ revenue expenditure کمائی ہوئی رقم ہے۔ Expenditure کا مطلب ہمیشہ خرچ کی گئی رقم ہے۔
-
-Your Turn۔ اب آپ کریں۔ Kemi کی bakery ہے۔ اس کے خرچ کے بارے میں دونوں parts حل کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Part a۔ Capital expenditure وہ رقم ہے جو non-current assets کی خرید یا بہتری پر خرچ ہو۔ فائدہ ایک سال سے زیادہ رہتا ہے، اس لیے یہ statement of financial position میں دکھائی جاتی ہے۔ Part b۔ نیا oven capital expenditure ہے۔ Bakers کی wages، یا oven کی repairs، revenue expenditure ہیں۔ یاد رکھیں: بتائیں رقم کس پر خرچ ہوتی ہے، پھر فائدہ کتنی دیر رہتا ہے، یا یہ کہاں دکھائی جاتی ہے۔ اب practice questions کریں۔
+ایک tailor aunty sewing machine خریدتی ہیں۔ وہ سالوں کام آئے گی۔ وہ thread اور oil بھی لیتی ہیں، جو جلدی ختم ہو جاتے ہیں۔ دونوں پر پیسہ لگا، لیکن spending ایک جیسی نہیں۔
+Machine کے لیے، exam میں آپ لکھیں: Capital expenditure۔ Thread اور oil کے لیے: Revenue expenditure۔ Expenditure یعنی پیسہ خرچ کرنا۔ Capital لمبا چلنے والا۔ Revenue روز والا۔
+بڑی چیز جو business رکھتا ہے اور لمبے time use کرتا ہے، non-current asset ہے۔ تو capital spending اسے خریدتی ہے، یا بہتر کرتی ہے۔ Exam میں آپ لکھیں: purchase or improvement of non-current assets۔ Asset وہ جو business کی ہو اور وہ use کرے۔
+Revenue spending روز shop چلاتی ہے۔ Exam میں آپ لکھیں: day to day running of a business۔ Wages، fuel اور repairs اچھی examples ہیں۔
+یہ two sentences لکھ لیں۔ Capital expenditure is money spent on buying or improving non-current assets, for long term use۔
+Revenue expenditure is spending on the day to day running of a business, which benefits it in the short term۔
+Examples سے help ملتی ہے۔ Motor vehicle capital ہے۔ Maintenance، یعنی اس کا خیال رکھنا، revenue ہے۔
+Step one۔ بتائیں پیسہ کس پر لگا۔
+Step two۔ دوسرا part add کریں: کتنی دیر فائدہ دیتا ہے۔ one سال سے زیادہ، یا کم۔
+یا بتائیں یہ کہاں دکھتا ہے۔ Capital جاتا ہے statement of financial position میں، جو business کے پاس ہے اور جو دینا ہے اس کی list۔ Revenue جاتا ہے income statement میں، profit والا حساب۔
+Step three۔ Difference کے لیے both sides دیں، whereas سے جوڑ کر۔ Whereas یعنی جبکہ دوسری طرف۔
+Exam trap! Capital expenditure وہ پیسہ نہیں جو owner ڈالتا ہے۔ یہ وہ پیسہ ہے جو business spends کرتا ہے۔
+اور صرف one side والا difference one mark کھو دیتا ہے۔ ہمیشہ بتائیں other والا کیا ہے۔
+ایک real exam question، June twenty twenty-four، Paper one R۔ Define each of the following terms. Four marks.
+Four marks، two words سمجھانے ہیں۔ تو ہر ایک کے two points۔ کس پر خرچ ہوا، اور پھر کتنی دیر۔ ہر ایک کا صرف ایک point ہو تو half marks۔
+Capital کے لیے: non-current assets خریدنے یا بہتر کرنے پر خرچ، long term use کے لیے۔ Revenue کے لیے: day to day running، short term میں فائدہ۔ ہر line پڑھیں، دیکھیں mark کہاں ملا۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one۔ کیا آپ دونوں میں ایک difference explain کر سکتے ہیں؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Capital expenditure gives benefit for longer than one year, whereas revenue expenditure gives benefit for shorter than one year۔
+یا یوں کہیں۔ Capital is shown in the statement of financial position, whereas revenue is shown in the income statement۔
+یاد رکھیں۔ کیا چیز پر spent ہوا، پھر کتنی دیر۔ Difference کے لیے whereas۔ شاباش!

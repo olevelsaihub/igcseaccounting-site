@@ -1,11 +1,23 @@
-Idea۔ Partner سال بھر business سے کماتا ہے: interest، شاید salary، اور profit کا حصہ۔ Partner رقم نکالتا بھی ہے: drawings۔ Current account دونوں کا حساب رکھتا ہے۔ ہر partner کے دو accounts ہوتے ہیں۔ Capital account میں لگائی ہوئی رقم ہوتی ہے، اور یہ عموماً وہی رہتا ہے۔ Current account میں partner کی کمائی اور نکالی ہوئی رقم لکھی جاتی ہے، اور یہ ہر سال بدلتا ہے۔
-
-Method۔ Partner کی کمائی credit side پر جاتی ہے: interest on capital، salary، profit کا حصہ، اور loan interest۔ Partner جو نکالتا ہے وہ debit side پر جاتا ہے: drawings اور interest on drawings۔ Figures appropriation account سے لیں۔ ہر ایک کو اس کی side پر post کریں۔ پھر balance کریں: balance carried down چھوٹی side پر جاتا ہے، اور دوسری side پر اگلے دن brought down ہوتا ہے۔
-
-Worked Example۔ یہ جون دو ہزار بائیس کا real question ہے۔ اکتیس مارچ دو ہزار بائیس کو ختم ہونے والے سال کے لیے Ming کا current account تیار کریں، اسے balance کریں، اور balance کو bring down کریں۔ آٹھ marks۔ Ming کا capital پچاس ہزار ہے، current account نو سو credit سے شروع ہوتا ہے، اور drawings چھبیس ہزار تھیں۔ Interest on capital آٹھ per cent ہے، interest on drawings نو per cent، اور Ming کی salary اٹھارہ ہزار ہے۔ Interest on drawings چھبیس ہزار کا نو per cent ہے: دو ہزار تین سو چالیس۔ Interest on capital پچاس ہزار کا آٹھ per cent ہے: چار ہزار۔ Corrected profit سے Ming کا profit کا حصہ آٹھ ہزار چار سو پینتالیس ہے۔ Credit side: نو سو کا opening balance، پھر interest on capital، salary اور profit کا حصہ۔ یہ وہ ہے جو Ming نے کمایا۔ Debit side: چھبیس ہزار کی drawings، اور دو ہزار تین سو چالیس کا interest on drawings۔ یہ وہ ہے جو Ming نے نکالا۔ Credits کا total اکتیس ہزار تین سو پینتالیس ہے۔ Debits اٹھائیس ہزار تین سو چالیس ہیں۔ فرق، تین ہزار پانچ، balance carried down ہے، جو debit side پر ہے۔ اسے یکم اپریل دو ہزار بائیس کو credit side پر bring down کریں۔ Business پر Ming کے تین ہزار پانچ dollars واجب ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی drawings کو credit side پر رکھنا ہے۔ Partner انہیں نکالتا ہے، اس لیے یہ debit ہیں۔ ایک اور غلطی debit balance کو غلط پڑھنا ہے۔ اس کا مطلب profit نہیں۔ اس کا مطلب ہے کہ partner نے کمائی سے زیادہ نکالا۔
-
-Your Turn۔ اب آپ کریں۔ Priya کے figures پڑھیں، پھر اس کا current account تیار کریں اور balance کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Credits کا total انتیس ہزار دو سو ہے۔ Debits کا total اکتیس ہزار پانچ سو ہے۔ تو balance carried down، دو ہزار تین سو، credit side پر جاتا ہے، اور debit کے طور پر brought down ہوتا ہے۔ Debit balance کا مطلب ہے کہ Priya نے اس سال کمائی سے زیادہ نکالا۔ یاد رکھیں: کمائی credit side پر، drawings debit side پر، پھر balance کریں اور bring down کریں۔ اب practice questions کریں۔
+Tuck shop والے uncle ایک notebook میں ہر boy کا حساب رکھتے ہیں: اسے کیا دینا ہے، اور اس نے کیا لیا۔ Partners کا بھی ایسا ہی page ہوتا ہے۔ ہر بندے کا اپنا page، تو کوئی لڑائی نہیں۔
+شروع میں ڈالا money Capital Account میں۔ روز کا آنا جانا Current Account میں۔ Capital بہت کم بدلتا ہے۔ Current ہر سال بدلتا ہے۔
+اس کی shape بڑے letter T جیسی ہے۔ Left ہے debit۔ Right ہے credit۔
+Partner جو کماتا ہے، وہ right پر: interest on capital، salary، اور share of profit۔ Right side وہ money ہے جو business نے اسے دینا ہے۔
+Partner جو لیتا ہے، وہ left پر: drawings، یعنی اپنے لیے نکالا money، اور interest on drawings۔
+Right پر balance مطلب business نے partner کو دینا ہے۔ Exam میں آپ لکھیں: The amount owed by the partnership to the partner۔
+Left پر balance مطلب اس نے زیادہ لے لیا۔ Exam میں آپ لکھیں: taken more money than allowed۔
+Step one۔ Opening balance اس کی side پر رکھیں۔ Step two۔ Earnings right پر۔ Takings left پر۔ C r یعنی credit۔ D r یعنی debit۔
+Step three۔ Balance c/d چھوٹی side بھرتا ہے۔ دونوں کا total کریں۔ Step four۔ Balance دوسری side پر bring down کریں، اگلے دن کی date کے ساتھ۔ C d یعنی carried down، اور b d یعنی brought down۔
+Exam trap! D r والا opening balance debit ہے۔ وہ left پر جاتا ہے۔
+اور ہر mark کے لیے صحیح detail، صحیح amount اور صحیح side چاہیے۔
+ایک real exam question، November twenty twenty، Paper two سے۔ Prepare the current account of Muneeb, balance it and bring the balance down. Six marks.
+Old balance debit ہے، تو left پر شروع۔ Drawings بھی left پر۔ مطلب Muneeb نے business کو پہلے ہی دینا تھا۔
+اس کی کمائی right پر: ten thousand interest، twelve thousand salary، thirty-four thousand profit۔
+Right side بڑی ہے: fifty-six thousand۔ تو left کو seven thousand seven hundred and fifty چاہیے، یعنی needs۔ پھر right پر bring down کریں۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! November twenty twenty-one، Paper two۔ کیا آپ Beena کا current account بنا سکتے ہیں؟ پہلے بڑا T بنائیں، پھر ایک ایک line لکھیں۔
+اپنا جواب بولیں۔ جب ready ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Old balance، drawings، اور interest on drawings left پر۔
+Interest on capital، salary اور profit share right پر۔ یہ سب Beena نے کمایا۔
+اس بار left بڑی ہے۔ تو balance right بھرتا ہے: one thousand six hundred۔ Totals، fourteen thousand three hundred۔ Bring down کریں left پر۔
+یاد رکھیں۔ Earnings right، takings left۔ Beena کا debit balance ہے: اس نے کمائی سے زیادہ لیا، یعنی took۔

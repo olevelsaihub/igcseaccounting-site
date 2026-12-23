@@ -1,11 +1,22 @@
-Idea۔ فرض کریں آپ دو سو dollars کی bike خریدتے ہیں۔ ایک سو پچاس اپنی بچت سے دیتے ہیں اور پچاس اپنی بہن سے ادھار لیتے ہیں۔ Bike کی value، آپ کے ادھار اور آپ کی لگائی رقم کے برابر ہے۔ Business بھی ایسی ہی ہے۔ جو اس کی ملکیت ہے وہ assets ہیں۔ جو اس پر واجب ہے وہ liabilities ہیں۔ جو owner نے لگایا وہ equity ہے، جسے capital بھی کہتے ہیں۔ تو assets برابر liabilities plus equity۔
-
-Method۔ پہلے equation لکھیں۔ کوئی figure غائب ہو تو equation کو rearrange کریں تاکہ unknown اکیلا ہو۔ Liabilities برابر assets minus equity۔ Equity برابر assets minus liabilities۔ مگر equity minus liabilities کبھی assets کے برابر نہیں ہوتا۔ پھر معلوم دونوں figures ڈالیں اور calculate کریں۔ ہمیشہ check کریں کہ equation اب بھی balance ہے۔ ہر transaction کا dual effect ہوتا ہے: دو items بدلتی ہیں، اور equation پھر بھی balance رہتی ہے۔ پانچ ہزار dollars کی machine credit پر خریدیں۔ Assets پانچ ہزار بڑھتے ہیں، اور liabilities پانچ ہزار بڑھتی ہیں۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا real question ہے۔ Table مکمل کریں: ہر row میں ایک figure غائب ہے۔ تین marks۔ یہ table ہے، dollars میں، اور جہاں figure غائب ہے وہاں سوالیہ نشان ہے۔ Row ایک میں liabilities بیس ہزار اور equity ساٹھ ہزار ہے۔ Assets برابر liabilities plus equity: اسی ہزار dollars۔ Row دو میں assets ایک لاکھ پچاس ہزار اور equity پچانوے ہزار ہے۔ Liabilities برابر assets minus equity: پچپن ہزار dollars۔ Row تین میں assets اسی ہزار اور liabilities اٹھارہ ہزار ہے۔ Equity برابر assets minus liabilities: باسٹھ ہزار dollars۔ ہر row check کریں: ہر بار assets، liabilities plus equity کے برابر ہیں۔ ہر غائب figure پر ایک mark ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ جہاں minus کرنا ہو وہاں جمع کر دیں۔ Liabilities نکالنے کے لیے assets میں سے equity minus کریں۔ ایک اور غلطی: transaction کا صرف ایک effect دینا۔ ہمیشہ دو items بدلتی ہیں۔
-
-Your Turn۔ اب آپ کریں۔ Tariq کی business کے assets چونسٹھ ہزار dollars اور liabilities بائیس ہزار ہیں۔ اس کی equity نکالیں، پھر supplier کو payment کا effect۔ یہاں رک کر حل کریں۔
-
-Answer۔ Equity برابر assets minus liabilities: چونسٹھ ہزار minus بائیس ہزار، بیالیس ہزار dollars۔ Supplier کو payment سے bank، جو asset ہے، تین ہزار کم ہوتا ہے۔ trade payables، جو liability ہے، بھی تین ہزار کم ہوتی ہیں۔ اکسٹھ ہزار برابر انیس ہزار plus بیالیس ہزار۔ یاد رکھیں: equation لکھیں، unknown کے لیے rearrange کریں، اور transaction کے لیے دو effects بتائیں اور check کریں کہ equation اب بھی balance ہے۔ اب practice questions کریں۔
+آپ cricket kit خریدتے ہیں۔ کچھ پیسے آپ کی pocket money کے ہیں۔ کچھ cousin سے ادھار۔ Kit دونوں کے برابر ہے! نہ کچھ گم، نہ جادو۔ Kit کا ہر rupee کہیں سے آیا ہے۔
+Business بھی ایسا ہے۔ جو اس کے پاس ہے، وہ assets۔ جو دوسروں کو دینا ہے، وہ liabilities۔ جو owner کا ہے، وہ capital، یا equity۔ Owner وہ جس نے shop شروع کی۔
+Exam میں آپ لکھیں: Assets equals Capital plus Liabilities۔ اسے accounting equation کہتے ہیں۔
+بازار کے ترازو کی طرح، دونوں sides برابر رہیں۔ اسے گھما سکتے ہیں۔ Assets minus liabilities equals capital۔ یا liabilities equals assets minus capital۔ وہی three words، بس جگہ بدلی۔
+یہ copy کریں۔ Assets جیسے premises، inventory اور cash۔ Inventory بکنے والا goods ہے۔ Premises یعنی building۔ Trade receivables وہ پیسہ جو customers نے ہمیں دینا ہے۔
+Trade payables وہ پیسہ جو ہم نے suppliers کو دینا ہے۔ یہ liability ہے، asset نہیں۔ بعد میں pay کرنا ہو تو liability۔ ملنا ہو تو asset۔
+Step one۔ سب سے اوپر equation لکھیں۔
+Step two۔ Number missing ہو، تو assets کے لیے add کریں۔ باقی two میں سے کوئی ہو تو take away۔ پھر line check کریں۔ دونوں sides برابر ہوں۔
+Step three۔ Transaction میں بدلنے والی two چیزوں کا name لیں، اور up یا down بتائیں۔
+Exam trap! Capital minus liabilities سے assets نہیں ملتے۔ Exam اکثر یہ غلط والا پکڑنے کو کہتا ہے۔ Assets پورا ڈھیر ہے۔ پورا بنانے کو two حصے جمع کرتے ہیں، منفی کبھی نہیں۔
+اور ایک effect کافی نہیں۔ صرف assets increase لکھنے سے دوسری change رہ جاتی ہے۔
+ایک real exam question، November twenty twenty-four، Paper one۔ Complete the following table. Three marks. ہر row میں two numbers دیے ہیں، ایک box خالی۔
+Row one، assets missing ہیں، تو add۔ Twenty thousand plus sixty thousand equals eighty thousand۔ پہلے چھوٹا sum لکھیں، پھر جواب box میں۔
+Row two، liabilities missing، تو take away۔ One hundred and fifty thousand minus ninety-five thousand equals fifty-five thousand۔
+Row three، equity missing۔ Eighty thousand minus eighteen thousand equals sixty-two thousand۔
+یہ رہی mark scheme۔ ہر missing figure کا ایک mark۔ ایک row غلط ہو، تو باقی two score کر سکتی ہیں۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ State the effect on the accounting equation of a business when purchasing a motor vehicle on credit.
+اپنا جواب بولیں۔ Ready ہوں تو Continue to Answer دبائیں۔
+جواب۔ Assets and liabilities will both increase۔ Car ملتی ہے، اور اس کے پیسے دینے ہیں۔ Car ہمارے پاس ہے، تو assets up۔ پیسہ دینا ہے، تو liabilities بھی up۔
+Capital وہی رہتا ہے، کیونکہ owner نے کچھ extra نہیں ڈالا۔ Scale برابر رہتی ہے۔ دونوں sides برابر بڑھیں۔
+یاد رکھیں۔ Assets equals capital plus liabilities۔ ہر deal two چیزیں بدلتی ہے۔ شاباش!

@@ -1,11 +1,27 @@
-Idea. Your savings jar has fifty dollars at the start of the year. You add twenty of birthday money, earn thirty from chores, and spend fifteen on yourself. At the end you have eighty-five dollars. A trader's equity changes the same way. Closing equity is opening equity, plus additional capital, plus profit, minus drawings. This is the equity section of the statement of financial position.
-
-Method. First, find opening equity: opening assets minus opening liabilities. Then show non-current assets at carrying amount, after this year's depreciation, including any asset added this year. Classify each loan by its repayment date. Due within twelve months: a current liability. Due later: non-current. An overdraft is always current. If profit is not given, it is the figure that makes the statement balance. Total equity is total assets minus total liabilities. Then work back to profit.
-
-Worked example. Here is a real question from June 2024. Prepare Thelma's statement of financial position at thirty-first December 2023. Fifteen marks. Here are Thelma's balances at the end of the year: the bank overdraft, cash in hand, inventory, receivables and payables. Read what happened during the year. Thelma paid for a second vehicle with her own money. Every vehicle is depreciated at twenty per cent, straight line. A new loan is due in June 2024. And she took out cash and goods. Opening equity comes from part (a)(i): twelve thousand dollars. Vehicles now cost twelve thousand plus ten thousand: twenty-two thousand. Straight-line depreciation at twenty per cent is four thousand four hundred, leaving seventeen thousand six hundred. Current assets are seventeen thousand eight hundred and twenty-five. Total assets are thirty-five thousand four hundred and twenty-five. The loan repayable in 2028 is non-current: five thousand. The loan due in June 2024 is current, with the overdraft and payables: eight thousand and ninety. Total liabilities are thirteen thousand and ninety. Total equity must be thirty-five thousand four hundred and twenty-five minus thirteen thousand and ninety: twenty-two thousand three hundred and thirty-five. Drawings are four thousand cash plus eight hundred of goods. Working back, profit is five thousand one hundred and thirty-five. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is forgetting goods taken for own use. They are drawings too. Another is putting a loan due within a year under non-current liabilities. Check the date.
-
-Your turn. Now you try. Find Ravi's total equity and his profit. Pause here and work it out.
-
-Answer. Equipment is sixteen thousand minus four thousand: twelve thousand. Assets total twenty-one thousand. Liabilities are eight thousand eight hundred. Total equity is twelve thousand two hundred. Working back: twelve thousand two hundred, minus ten thousand, minus four thousand, plus seven thousand five hundred. Profit is five thousand seven hundred dollars. Remember: opening equity, assets at carrying amount, loans by date, then equity, with profit as the balancing figure if needed. Now try the practice questions.
+Hamza repairs bicycles. At New Year he asks: what is in my shop, and how much of it is truly mine?
+He did not keep full books. So we find the missing numbers first, then put the picture together. It is like taking one family photo of the whole business on the last day of the year.
+In the exam, you write: Statement of financial position. It shows the business on one date.
+What the business has are Assets. The owner's share is Equity. What it owes are liabilities. Both big totals must be the same, because everything the business has came from the owner or from someone it owes.
+Copy the equity section into your notes. Start with equity at the beginning.
+Add anything new the owner put in. In the exam, you write: Additional equity.
+Add Profit for the year. Take away Drawings, which is what the owner took home. The result is Total equity. Think of a money box. You drop in your pocket money and what you earn, and you take out what you spend on yourself.
+Step one. Find the opening equity: opening assets minus opening debts. Sometimes an earlier part of the question has already done this for you, so use that figure.
+Step two. List the assets: things kept for years, then things that change quickly.
+Step three. Sort the debts. Due within a year means current. Later means non-current. A loan to be paid back next month is current. A loan to be paid back in five years is non-current.
+Step four. Build the equity section. Step five. Check that both big totals match.
+Exam trap! Drawings means cash and goods the owner took. Do not count only the cash. A shopkeeper who takes biscuits home has taken money out, just in another shape.
+And an overdraft means you owe the bank. It is a current liability, not an asset. Overdraft means you spent more than you had in the account.
+A real exam question, from January twenty twenty, Paper two. Mia again. Show the equity section only. Five marks. Part a told us her equity at the start. Now we only need what changed during the year.
+Start with sixty-eight thousand, four hundred.
+She put her own car into the business. That is not profit, it is extra money from her: ten thousand.
+Add the profit, twenty-one thousand. Profit belongs to the owner, so it makes her share bigger.
+Drawings: three thousand in goods, plus fifteen thousand, one hundred and fifty in cash. That is eighteen thousand, one hundred and fifty, taken away.
+Total equity: eighty-one thousand, two hundred and fifty. That is what truly belongs to Mia at the end of the year.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-two, Paper two. Sajjan started her business this year. What is her total equity? So there is no old equity. Her first money takes that place.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Her first money is capital introduced, seventy-five thousand. Capital introduced means the money the owner put in to start.
+Add profit, thirty-three thousand, four hundred and forty. Take away drawings, thirty-one thousand, seven hundred and fifty.
+Total equity is seventy-six thousand, six hundred and ninety. Well done!
+Remember. Add profit and new money from the owner. Take away drawings.

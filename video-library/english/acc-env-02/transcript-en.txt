@@ -1,11 +1,20 @@
-Idea. Think about a local café. The owner, the staff, the bank that lent it money, and the supplier who delivers the milk all care how the café is doing. Anyone with an interest in how a business is doing is a stakeholder. Internal stakeholders are inside it: the owner, managers and employees. External stakeholders are outside it, such as customers, suppliers and banks.
-
-Method. Each stakeholder reads the accounts to make a decision. So ask: what does this group need to know? The owner: is it making a profit? A supplier: will we be paid? A bank: can the loan be repaid? An employee asks: is my job safe? A customer asks: will supplies continue? The government asks: how much tax is due on the profit? Be specific. To see how the business is doing is too vague to score. And use a different stakeholder for each point.
-
-Worked example. Here is a real question from June 2019. It asks for two stakeholders and their interests. Employees are already given as the example. Four marks. We must not repeat employees. Choose a supplier. It sells goods to the business on credit, so it wants to know whether the business can pay what it owes. Next, a bank that has lent money. It wants to know whether the business can repay the loan and the interest on time. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is repeating the example already in the question. Employees were given, so they earn nothing. Another is a vague interest, such as to see how the business is doing. Say exactly what they want to know.
-
-Your turn. Now you try. Zara owns a gym. State two external stakeholders and the interest of each in the gym's financial statements. Pause here and work it out.
-
-Answer. External means outside the business. The bank that lent Zara money wants to know if the loan and interest can be repaid. The supplier of the equipment wants to know if it will be paid. Customers, asking whether the gym will stay open, would also be a good answer. Remember: name a stakeholder, think about the decision it makes, and give a specific interest. Now try the practice questions.
+Your family's tuck shop writes how much money it made. Who wants to peek? Lots of people! Your uncle who lent money. The man who brings the drinks. The children who buy them. Each one has a reason.
+Everyone who cares how the business is doing has a name. In the exam, you write: stakeholders. The papers that show the money are the financial statements. They show the profit, and what the business owns and owes.
+Some are inside, like the owner, the manager and the workers. Some are outside, like the bank and the government. Inside people are part of the business. Outside people only deal with it.
+Each has a reason. Suppliers sell us goods and wait for money. They want payment of outstanding amounts. Outstanding means still owed.
+Customers want to check the continuity of supply. That means, will you still be here to sell to them?
+Providers of external finance, like a bank, want repayments made. Government wants profit for tax purposes.
+Investors, who put money in, want their investment safe. And employees want to know their jobs are secure. The owner wants to know if the business makes profits.
+Step one. Pick a stakeholder. Step two. Ask, what do they need to decide? A bank decides whether to lend. A supplier decides whether to sell on credit.
+Step three. Write an interest that fits that person, such as payment, profit or tax.
+Step four. Never use the same group twice.
+Exam trap! Do not write, to see how it is doing. It is too vague. Name what they look for. Profit, cash, or money owed.
+And if the question gives an example, like employees, do not use it again. The examiner will give nothing for copying it.
+A real exam question, June twenty nineteen, Paper two R. State two stakeholders and their interests. Four marks. That is one mark for each name, and one for each interest.
+Employees is taken. Pick suppliers: will they get paid? Then pick the government: how much profit to tax? Each name must have its own reason beside it. Write them in two neat columns, like the table in the paper.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-two, Paper one. Can you identify three stakeholders? Identify means just name them. One mark each.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any three of these: suppliers, customers, banks, government, employees, or owners. Trade payables is the accounting name for suppliers we still owe. Trade receivables is for customers who still owe us.
+Remember. Name the stakeholder. Then say what they want to know. Inside or outside, everyone has a question for the accounts.

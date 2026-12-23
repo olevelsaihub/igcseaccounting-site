@@ -1,11 +1,22 @@
-Idea. Your class counts the money for a school trip and it is ten dollars short. Until you find out why, you write the ten dollars on a note marked unexplained. A suspense account is that note. When a trial balance does not agree, the difference goes into a suspense account. It goes on the side that is short. Here the debit total is two hundred short, so suspense is a debit of two hundred.
-
-Method. Step one: find the difference between the two totals, and enter it on the smaller side as balance brought down. Step two: ignore errors that did not affect the trial balance, such as omission, commission and principle. They never touch suspense. Step three: write the correcting journal and take its suspense leg. If the journal credits suspense, the entry goes on the credit side, with the other account's name as the detail. Step four: total both sides. When every error is corrected, the totals agree and nothing is left.
-
-Worked example. Here is a real question from June 2019. Yasin's trial balance does not balance. We must prepare the suspense account. Six marks. The totals are debit forty-one thousand nine hundred and seventy, and credit forty-two thousand five hundred and fifty. Six errors were found. Debit is short by five hundred and eighty, so suspense opens with a debit balance of five hundred and eighty. Error one: the sales day book was overcast by two hundred, so the journal debits sales and credits suspense. Error three: a payment to Raul was not posted to his account. Debit Raul, credit suspense, four hundred and fifty. Error four: discount received of eighty was debited to discount allowed. Both accounts need a credit of eighty, so suspense gets two debits of eighty. Error six: rent of four hundred and thirty was posted as three hundred and forty. Rent needs ninety more: debit rent, credit suspense ninety. Both sides now total seven hundred and forty. The account has cleared. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is opening suspense on the larger side. It always goes on the side that is short. Another is putting in errors that did not affect the trial balance, such as the motor repairs principle error.
-
-Your turn. Now you try. Open the suspense account, post the corrections, and check that it clears. Pause here and work it out.
-
-Answer. Credit is short by three hundred, so suspense opens as a credit. Sales needs a credit of two hundred, so suspense is debited. Lina's account needs a credit of one hundred, so suspense is debited again. Error three is principle: no suspense. Both sides total three hundred. Remember: open on the short side, post only the suspense legs, and check that the totals agree. Now try the practice questions.
+You count your family's monthly money. Money out should equal what is written down. But some rupees are missing from the list!
+So you write the missing amount on a separate slip, until you find the mistake. The word suspense means waiting, not knowing yet. In the exam, you write: Suspense.
+In a business, the two totals of the list of accounts must match. In the exam, you write: the trial balance does not balance. Then, and only then, suspense is opened. It holds the gap so the totals agree while you hunt for the mistakes.
+Why open it? Two reasons. In the exam, you write: To balance the trial balance.
+And: To help in the correction of errors.
+Step one. Find the gap between the two totals. Put it on the smaller side.
+Step two. Ask of each mistake: did it break the totals? If not, leave it out.
+Step three. For each one, write the date, the other account's name, and the amount.
+Step four. Total both sides. They should be equal, with nothing left over.
+Exam trap! Something never written at all, or written in the wrong kind of account, does not go here. The totals still matched. For example, a sale nobody wrote down, or a motorbike written as petrol.
+And do not put the opening gap on the bigger side. It goes on the side that is short.
+A real exam question, June twenty nineteen, Paper one R. Yasin's totals did not match. Prepare the suspense account. Six marks.
+Debit is smaller by five hundred and eighty, so that starts on the left.
+The sales total was two hundred too big. Sales goes on the right. Raul's four hundred and fifty was never posted, so that goes right too.
+In the paper, discount received of eighty was put on the wrong discount page. So both discounts, eighty each, go on the left. Eighty went on the left of discount allowed by mistake. It had to be taken away there, and also written on the right of discount received.
+Rent of four hundred and thirty was written as three hundred and forty. The missing ninety goes right. Both sides now total seven hundred and forty. Two errors in the paper, motor repairs in the wrong account and cash sales not written, never touch this account.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper one. Can you state two purposes of a suspense account?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One, to balance the trial balance. Two, to help in the correction of errors. Short answers are enough. One mark for each purpose.
+Remember. Suspense is a waiting place for the gap. Fix every mistake that caused it, and it empties to nothing.

@@ -1,11 +1,28 @@
-Idea. When a business buys or sells on credit, the money is paid later. So it keeps an account for every credit customer and every credit supplier, to know who owes what. Every ledger account has two sides. Debit on the left, credit on the right. Each side has a date, the details, and the amount. A customer owes us, so their balance and sales go on the debit side. Money received, discount allowed and returns reduce it, so they go on the credit side. A supplier's account is the mirror image.
-
-Method. First, decide: customer or supplier? Then enter the opening balance as balance brought down: debit for a customer, credit for a supplier. Next, work out the amounts. Trade discount comes off the list price before anything is recorded, and off returns too. Cash discount is only given for paying in time. Post each transaction in date order. In the details, write the other account or book, such as bank, or purchases day book. Then balance it. Put the difference on the smaller side as balance carried down, write equal totals, and bring the balance down on the opposite side, next day.
-
-Worked example. Here is a real question from November 2025. Sean owes his supplier Sui one thousand five hundred and forty dollars. Sui gives fifteen per cent trade discount on purchases over five hundred dollars, and five per cent cash discount for paying within ten days. We must prepare Sui's account, balance it, and bring the balance down. Eight marks. Sean owes Sui, so the opening balance goes on the credit side. On the fourth, six hundred and twenty is over five hundred, so trade discount applies: six hundred and twenty times zero point eight five is five hundred and twenty-seven. On the eighth, Sean pays the opening balance within ten days, so he takes five per cent cash discount, seventy-seven dollars, and pays one thousand four hundred and sixty-three. Both go on the debit side. On the tenth, he returns goods listed at eighty dollars. They had trade discount, so the return is sixty-eight dollars. On the twenty-fifth, he pays the rest: five hundred and twenty-seven minus sixty-eight, four hundred and fifty-nine. That is too late for cash discount. On the twenty-ninth, he buys goods for three hundred and forty. That is not over five hundred, so no trade discount. Now balance. The credit side totals two thousand four hundred and seven. The debit side has two thousand and sixty-seven. The difference, three hundred and forty, is the balance carried down, on the debit side. Bring it down on the credit side on the first of August. Sean still owes Sui three hundred and forty dollars. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is recording the list price. Take the trade discount off first, for returns too. Another is bringing the balance down on the same side. It always crosses to the other side.
-
-Your turn. Now you try. Maya is a credit customer of Kofi. Read the transactions, then prepare Maya's account in Kofi's books. Pause here and work it out.
-
-Answer. First the amounts. The sale is four hundred dollars after trade discount, and the return is forty. Maya paid in time, so discount allowed is forty-five, and the bank payment is eight hundred and fifty-five. Maya is a customer, so her balance and the sale are debits, one thousand three hundred in total. Bank, discount and returns are credits. The balance, three hundred and sixty dollars, is brought down on the debit side on 1 June. Remember: customer or supplier, net amounts, post each line, then balance and bring it down. Now try the practice questions.
+A shopkeeper in your street has a notebook. Aunty takes sugar today... and pays later. He writes it down, so nobody forgets!
+In the exam, you write: a credit customer. That means someone who buys now, and pays later.
+Each customer gets one page, shaped like a big letter T. The left side is debit. The right side is credit.
+On the first of March, Delia already owes one thousand two hundred and twenty dollars. In the exam, you write: Balance b/d, on the debit side. It means brought down, from last month.
+She takes more goods: four hundred and sixty dollars. More owing, so it goes left. In the exam, you write: Sales, day book. That is the list of goods sold on credit.
+She sends some back: one hundred and seventy. Less owing, so it goes right. In the exam, you write: Sales returns.
+Then she pays her old bill. In the exam, you write: Cash book, Bank. That is the money record. For paying quickly, sixty-one dollars is taken off. In the exam, you write: discount allowed.
+What is still owing goes on the smaller side. In the exam, you write: Balance c/d, two hundred and ninety. Carried down.
+Now both sides add up to the same total. Then bring it down on the left, on the first of April.
+Copy these into your notes. For a customer: Sales goes left. Returns, Bank and discount allowed go right.
+A supplier is the shop we buy from. We owe them, so the sides swap. In the exam, you write: Purchases on the right. Purchases returns, Bank and discount received on the left.
+Step one. Ask: customer or supplier? Step two. Put the opening balance first. Customer left, supplier right.
+Step three. For every line, write the date, the details and the amount.
+Step four. Balance c/d, two equal totals, then Balance b/d on the other side.
+Exam trap! Do not write the person's own name in the details. Write where the line came from, like Sales day book.
+And a number alone is not enough. Each mark needs the date, the details and the amount, together.
+A real exam question, from June twenty nineteen, Paper one R. Shazia is a credit customer of Bert. Prepare her account, balance it, and bring the balance down. Five marks.
+A customer, so what she owes starts on the left: two hundred and forty. The new sale goes left too: four hundred and eighty-six.
+Goods returned go right: seventy-two. Her payment goes right: two hundred and forty.
+Balance it: four hundred and fourteen. Totals, seven hundred and twenty-six. Then bring it down on the first of May.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty-three, Paper one. Reece is a supplier. Can you prepare the Reece account for September?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Omar owes Reece, so the old balance is on the right. Purchases go right too.
+The returns and our payment go on the left.
+Balance, four hundred and fifty. Totals, one thousand four hundred and eighty. Bring it down on the right. Well done!
+Remember. A customer's balance starts on the left. A supplier's balance starts on the right.

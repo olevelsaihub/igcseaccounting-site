@@ -1,11 +1,21 @@
-Idea۔ ایک نئے phone کا سوچیں۔ دو سال بعد battery کمزور ہے اور screen پر scratches ہیں۔ نئے models بھی آ چکے ہیں، اس لیے یہ پرانا لگتا ہے۔ اس کی قیمت، آپ کی ادا کی ہوئی قیمت سے بہت کم ہے۔ business assets بھی ایسے ہی ہیں۔ Depreciation، non-current asset کی value میں کمی ہے، جیسے machinery، motor vehicles یا equipment، اس کی useful life کے دوران۔ چار causes ہیں۔ Wear and tear، یعنی asset کے استعمال سے گھسنا۔ Passage of time، جیسے lease ختم ہو جائے۔ Obsolescence، جب asset پرانا ہو کر out of date ہو جائے۔ اور depletion، جب کوئی natural resource ختم ہو جائے۔
-
-Method۔ دیکھیں کہ question کتنے causes مانگتا ہے۔ چاروں میں سے اتنے ہی چنیں، اور ہر ایک کو چند الفاظ میں، الگ numbered line پر لکھیں۔ ہر cause کو ایک example سے جوڑیں۔ van کے tyres گھس جاتے ہیں: wear and tear۔ دس سال کی lease ختم ہو جاتی ہے: passage of time۔ پرانا computer: obsolescence۔ خالی ہوتی ہوئی quarry: depletion۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا real question ہے۔ State کریں کہ non-current assets کی depreciation کیوں ہوتی ہے، دو reasons۔ دو marks ہیں، اس لیے دو مختلف causes چاہییں۔ فیکٹری کی ایک machine کا سوچیں۔ جتنی زیادہ استعمال ہو، اتنی زیادہ گھستی ہے۔ یہ پہلا cause ہے: wear and tear۔ اب ایک computer کا سوچیں۔ نئے models اسے out of date کر دیتے ہیں، چاہے وہ ابھی چل رہا ہو۔ یہ دوسرا cause ہے: obsolescence۔ ہر ایک کو الگ line پر لکھیں۔ Passage of time یا depletion بھی درست ہوتے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ cause کی جگہ depreciation کا purpose لکھ دیا جائے، یعنی cost کو spread کرنا۔ question پوچھتا ہے کہ value کیوں گرتی ہے۔ ایک اور غلطی: ایک ہی cause کو مختلف الفاظ میں دو بار لکھنا۔ Usage اور wear and tear ایک ہی idea ہیں، اس لیے ان کا صرف ایک mark ملے گا۔
-
-Your Turn۔ اب آپ کریں۔ taxi company کے بارے میں پڑھیں، اور depreciation کے تین مختلف causes دیں، ہر ایک کے ساتھ business سے ایک example۔ یہاں رک کر حل کریں۔
-
-Answer۔ Wear and tear: cars روز چلتی ہیں، اس لیے گھس جاتی ہیں۔ Obsolescence: نیا software آنے پر booking system out of date ہو جاتا ہے۔ Passage of time: پانچ سال کی lease ختم ہو جاتی ہے۔ یاد رکھیں: چار causes، wear and tear، passage of time، obsolescence اور depletion۔ مختلف ideas دیں، ہر line پر ایک۔ اب practice questions کریں۔
+آپ کے uncle ایک brand new motorbike خریدتے ہیں۔ کچھ سال بعد، کیا کوئی اس کے اتنے ہی پیسے دے گا؟ بالکل نہیں! وہ چل چکی ہے، اس پر scratches ہیں، اور پرانی ہو گئی ہے۔ تو پہلے دن سے اس کی value کم ہے۔ آج سیکھیں گے کیوں۔
+Exam میں آپ لکھیں: Depreciation۔ It is the loss in value of a non-current asset۔ یعنی بڑی چیز جو business سالوں تک رکھتا اور use کرتا ہے۔ دکان کی table، van، computer۔ ان سب کی value آہستہ آہستہ گرتی ہے۔
+Value گرتی کیوں ہے؟ ایک shop کی delivery van سوچیں۔ جتنی زیادہ چلے گی، اتنے tyres اور engine گھسیں گے۔
+Exam میں آپ لکھیں: Wear and tear۔ اور پرانے computer کی value اس لیے گرتی ہے کہ نئے والے بہتر ہیں۔ آپ لکھیں: Obsolescence۔ یعنی out of date۔ پرانا button والا phone سوچیں۔ چلتا ہے، مگر سب کو نیا چاہیے۔
+کچھ چیزوں کی value بس سال گزرنے سے گر جاتی ہے۔ آپ لکھیں: Passage of time۔ اور پتھر کی quarry کھودتے کھودتے خالی ہو جاتی ہے۔ آپ لکھیں: Depletion۔ یعنی ختم ہو گیا۔
+یہ four causes اپنے notes میں لکھ لیں۔ Wear and tear۔ Passage of time۔ ان وجہوں سے value نیچے جاتی ہے۔
+Obsolescence۔ Depletion۔ Mark scheme یہ بھی مانتی ہے: Usage، Technological change اور Economic factors۔ Usage یعنی use کرنا۔ Technological change یعنی نئی machines آ گئیں۔
+Step one۔ گنیں کہ کتنے causes مانگے ہیں۔ ہر ایک کا one mark۔
+Step two۔ اپنے چار میں سے اتنے different causes چنیں۔ چار pictures سوچیں: پھٹا tyre، calendar، پرانا phone اور خالی quarry۔
+Step three۔ ہر cause الگ line پر، تھوڑے words میں لکھیں۔ State یعنی لمبی کہانی نہیں۔
+Exam trap! usage اور wear and tear لکھنا، ایک ہی بات two بار ہے۔ صرف one mark ملتا ہے۔ جیسے اپنا نام two بار بولیں۔ نام تو one ہی ہے۔
+اور کوئی method مت لکھیں، جیسے straight line۔ Method سے ہم loss گنتے ہیں۔ Loss کیوں ہوا، یہ نہیں بتاتا۔ تو causes، factors یا reasons والا word پڑھیں۔ سب پوچھتے ہیں why؟
+ایک real exam question، June twenty nineteen، Paper one سے۔ State three factors that may cause a non-current asset to depreciate. Three marks.
+Three factors، تو three الگ lines۔ Wear and tear۔ Obsolescence۔ Passage of time۔ چھوٹے words کافی ہیں، کیونکہ سوال صرف state کہتا ہے۔
+یہ رہی mark scheme۔ ان میں سے کوئی بھی three۔ ہر صحیح cause کا one mark، اور زیادہ سے زیادہ three۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one R۔ Can you state two reasons why non-current assets depreciate?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ کوئی بھی two different reasons۔ One: wear and tear، یا usage۔ Two: passage of time۔
+Obsolescence یا depletion پر بھی mark ملے گا۔ شاباش! یہاں صرف two marks ہیں، تو two اچھے causes کافی ہیں۔
+یاد رکھیں۔ Worn out، out of date، time گزرنا، used up۔ ہر cause different idea ہو۔

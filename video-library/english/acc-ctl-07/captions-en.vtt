@@ -1,52 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.292
-Idea. When you check a shopping receipt, the total can be right even if one item is wrong. You paid for apples, but the till typed pears at the same price.
+00:00:01.200 --> 00:00:09.452
+A shopkeeper writes every sale in his notebook. But he is human. Sometimes he forgets, or writes it in the wrong place.
 
-00:00:10.850 --> 00:00:23.147
-In bookkeeping, the trial balance lists every balance. If total debits equal total credits, it agrees. But some errors keep both sides equal, so the trial balance cannot show them.
+00:00:10.052 --> 00:00:22.499
+At the end, he adds up all the left sides, called debit, and all the right sides, called credit. The two totals should match. In the exam, you write: trial balance.
 
-00:00:23.700 --> 00:00:37.896
-Omission, commission, principle, original entry, complete reversal and compensating errors are all hidden. Errors such as posting only one side, or adding up an account wrongly, make the totals differ.
+00:00:23.449 --> 00:00:40.651
+Here is the surprise. Can the totals match, and still be wrong? Yes! If both sides are wrong in the same way, the totals still agree. Like two children sharing the same wrong answer. They match, but both are wrong.
 
-00:00:39.000 --> 00:00:48.717
-Method. Ask questions in order. First: was the transaction recorded at all? If there is no debit and no credit, it is an error of omission.
+00:00:41.251 --> 00:00:47.135
+In the exam, you write: these errors do not affect the balancing of the trial balance.
 
-00:00:49.300 --> 00:00:57.959
-Second: was the wrong amount written in the day book? Then both sides carry the same wrong figure. That is an error of original entry.
+00:00:49.535 --> 00:01:01.504
+Six names to learn. Omission: you forgot to write it at all. Commission: right kind of account, wrong name, like Ali's page instead of Ahmed's.
 
-00:00:58.550 --> 00:01:04.501
-Third: are the right accounts used, but the debit and credit swapped? That is a complete reversal.
+00:01:02.104 --> 00:01:10.145
+Principle: wrong kind of account altogether. Original entry: wrong number from the very start.
 
-00:01:05.100 --> 00:01:16.230
-Fourth: was the wrong account used? If it is the same kind of account, it is commission. If it is a different kind, such as an asset recorded as an expense, it is principle.
+00:01:10.745 --> 00:01:18.360
+Complete reversal: left and right swapped. Compensating: two mistakes that cancel each other.
 
-00:01:16.800 --> 00:01:23.134
-Last: two separate mistakes of the same amount that cancel each other out are compensating errors.
+00:01:18.960 --> 00:01:28.644
+One more word the scheme accepts. Transposition means digits swapped, like fifty four written as forty five, on both sides.
 
-00:01:24.250 --> 00:01:33.495
-Worked example. Here is a real question from June 2023. Name the type of error in each of five scenarios. Five marks.
+00:01:31.044 --> 00:01:36.013
+Step one. Was it written at all? If not, it is omission.
 
-00:01:34.050 --> 00:01:45.396
-A purchase invoice was not entered at all: omission. A cash purchase was debited to cash and credited to purchases. The right accounts, but swapped: complete reversal.
+00:01:36.613 --> 00:01:41.614
+Step two. Is the number wrong from the start? Original entry.
 
-00:01:45.950 --> 00:01:59.250
-Goods from Tessa were posted to Nessa's account. Both are suppliers, the same kind: commission. A motor vehicle was entered in motor expenses. An asset treated as an expense: principle.
+00:01:42.214 --> 00:01:47.608
+Step three. Are left and right swapped? Complete reversal.
 
-00:01:59.800 --> 00:02:12.631
-A sales invoice total was entered wrongly in the day book, so the wrong amount went to both sides: original entry. This explanation is by olevels dot com, not an official mark scheme.
+00:01:48.208 --> 00:01:55.274
+Step four. Wrong account? Same kind means commission. Different kind means principle.
 
-00:02:13.750 --> 00:02:25.333
-Common mistake. A common mistake is calling a vehicle put in motor expenses an error of commission. An asset became an expense, a different class, so it is principle.
+00:01:57.674 --> 00:02:10.519
+Exam trap! A motorbike you keep is a thing you own. Petrol is a running cost. Those are different kinds, so mixing them is principle, not commission.
 
-00:02:25.900 --> 00:02:33.760
-Another is thinking the trial balance reveals an omission. Nothing was recorded on either side, so the totals still agree.
+00:02:11.119 --> 00:02:18.295
+And a forgotten entry does not show up. Nothing was written on either side, so the totals still agree.
 
-00:02:34.900 --> 00:02:43.122
-Your turn. Now you try. Name the error in each case, and say whether the trial balance still agrees. Pause and decide.
+00:02:20.695 --> 00:02:29.972
+A real exam question, November twenty twenty-one, Paper one. Identify the type of error in each scenario. Three marks.
 
-00:02:44.250 --> 00:03:00.529
-Answer. Repairs are an expense, but went to an asset account: principle. Ali and Ahmed are both customers: commission. Right accounts, swapped sides: complete reversal. None of these upsets the totals, so the trial balance still agrees.
+00:02:30.572 --> 00:02:39.887
+First. General expenses went into drawings. Drawings is money the owner takes home. A different kind of account, so it is principle.
 
-00:03:01.100 --> 00:03:10.677
-Remember: recorded at all, wrong figure from the start, sides swapped, then same or different kind of account. Now try the practice questions.
+00:02:40.487 --> 00:02:47.761
+Second. Stationery went into rent. Both are costs of the shop, the same kind. So it is commission.
+
+00:02:48.361 --> 00:03:04.435
+Third. Three hundred and twenty was written as two hundred and thirty, in the day book, where it is first written. So it is original entry. Original means first. The very first writing was wrong, so every copy after it is wrong too.
+
+00:03:05.385 --> 00:03:07.044
+That is the mark scheme.
+
+00:03:07.644 --> 00:03:10.429
+Take a moment... and read the mark scheme.
+
+00:03:20.829 --> 00:03:31.068
+Your turn! January twenty twenty-three, Paper one. Which error would be disclosed, which means shown up, by the trial balance?
+
+00:03:31.668 --> 00:03:35.915
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:41.315 --> 00:03:51.406
+Answer. B. Discount allowed belongs on the left, but it was put on the right. Only one side is wrong, so the totals do not match.
+
+00:03:52.006 --> 00:04:04.930
+A is wrong on both sides, C cancels itself, and D was never written. All three still balance. So the trial balance cannot catch them, and you must know their names.
+
+00:04:05.530 --> 00:04:13.856
+Remember. One side wrong, the trial balance shows it. Both sides wrong together, it stays hidden.

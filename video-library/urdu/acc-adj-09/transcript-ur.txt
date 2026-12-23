@@ -1,11 +1,21 @@
-Idea۔ ایک customer کے business کے چار سو پچاس dollars باقی ہیں، پھر وہ بند ہو جاتا ہے۔ یہ رقم کبھی نہیں آئے گی۔ business کو اسے اپنے واجب الادا کے طور پر دکھانا بند کرنا ہوگا۔ اسے debt write off کرنا کہتے ہیں۔ ہر entry میں ایک debit اور ایک credit ہوتا ہے۔ Debt write off کرنے کے لیے irrecoverable debts account کو debit کریں، جو ایک expense ہے۔ Customer کے account کو credit کریں، کیونکہ اب وہ ہمارا مقروض شمار نہیں ہوتا۔ Provision مختلف ہے۔ اسے بنانے یا بڑھانے کے لیے income statement کو debit اور provision account کو credit کریں۔ کم کرنے کے لیے اس کا الٹ کریں۔
-
-Method۔ Journal entry میں پہلے date ہوتی ہے، پھر پہلے وہ account جو debit ہو، اس کی amount debit column میں۔ Credit والا account اگلی line پر، تھوڑا دائیں طرف ہٹا کر، اس کی amount credit column میں۔ تو: فیصلہ کریں کہ یہ write-off ہے یا provision میں تبدیلی۔ پہلے debit account لکھیں، پھر credit account۔ Amount دونوں columns میں لکھیں۔ Narrative صرف تب لکھیں جب question مانگے۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ Shahid کے trade receivables میں چار سو پچاس dollars کا ایک debt irrecoverable ہے۔ ہمیں اسے write off کرنے کی journal entry بنانی ہے۔ Narrative کی ضرورت نہیں۔ دو marks۔ پہلے فیصلہ کریں۔ ایک customer کبھی payment نہیں کرے گا، اس لیے یہ معلوم loss ہے: write-off۔ Provision account استعمال نہیں ہوتا۔ پہلے debit: irrecoverable debts، چار سو پچاس dollars۔ یہ expense ہے، اور expenses debit ہوتے ہیں۔ پھر trade receivables ledger control account کو credit کریں، چار سو پچاس۔ Customers اب کم رقم کے مقروض ہیں۔ ہر line کا ایک mark ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی entry کو الٹ دینا ہے۔ Trade receivables کم ہوتے ہیں، اس لیے انہیں credit کیا جاتا ہے، debit نہیں۔ ایک اور غلطی: debt write off کرتے وقت provision کو credit کرنا۔ Provision صرف estimate کے لیے ہے۔ معلوم loss، irrecoverable debts account سے گزرتا ہے۔
-
-Your Turn۔ اب آپ کریں۔ Nadia ایک customer کا debt write off کرتی ہے اور اپنی provision بڑھاتی ہے۔ دونوں journal entries لکھیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Omar کا debt معلوم loss ہے۔ Irrecoverable debts کو دو سو اسی debit کریں۔ Omar کے account کو دو سو اسی credit کریں، یا trade receivables ledger control account کو۔ Provision بڑھتی ہے، اس لیے income statement کو ایک سو بیس debit کریں، اور provision for irrecoverable debts کو ایک سو بیس credit کریں۔ یاد رکھیں: فیصلہ کریں write-off یا provision، پہلے debit، نیچے credit، اور amount دونوں columns میں۔ اب practice questions کریں۔
+ایک دکان والے کی notebook میں ایک نام ہے۔ وہ بندہ کبھی پیسے نہیں دے گا۔ تو وہ رقم کاٹ دیتا ہے۔ ہمیں یہ business کی books میں لکھنا ہے۔
+Exam میں آپ لکھیں: Irrecoverable debts۔ وہ پیسے جو واپس نہیں مل سکتے۔ انہیں کاٹنا write-off کہلاتا ہے۔ یہ تبھی کرتے ہیں جب پکا یقین ہو۔
+پیسے کی ہر بات two جگہ لکھی جاتی ہے۔ یہ double entry ہے۔ ایک side debit ہے، left پر۔ دوسری credit، right پر۔ جیسے ایک سکے کی two sides۔
+Loss دکان کا خرچہ ہے، تو یہ debit side پر جاتا ہے۔ Customer پر اب کم پیسے باقی ہیں، تو وہ credit side پر۔ Trade receivables یعنی وہ پیسے جو customers نے ہمیں دینے ہیں۔
+یہ لکھ لیں۔ Write off: debit Irrecoverable debts، credit Trade receivables ledger control account۔ یہ لمبا نام سب credit customers کا ایک ہی account ہے۔
+Creating a provision، یعنی آنے والے bad debts کا سوچا سمجھا اندازہ: debit Income statement، credit Provision for irrecoverable debts۔
+Step one۔ یہ write-off ہے، یا provision؟ کسی نام والے کا debt ڈوب جائے تو write-off ہے۔
+Step two۔ Journal ایک list ہے۔ پہلے debit account لکھیں۔ Left پر date، پھر نام۔
+Step three۔ پھر credit account، تھوڑا سا right کی طرف۔ اس سے columns کے بغیر بھی پتا چلتا ہے کون سی side ہے۔
+Step four۔ دونوں columns میں same amount۔ Narrative تبھی لکھیں جب مانگیں۔ Narrative یعنی ایک چھوٹا sentence کہ کیا ہوا۔
+Exam trap! Sides کو swap مت کریں۔ Customer کو debit کیا تو مطلب وہ زیادہ دے گا۔ مگر اس customer سے تو کچھ ملنا ہی نہیں۔
+اور جب ایک known debt write off کریں، تو provision account use مت کریں۔ Provision صرف اندازے کے لیے ہے۔
+ایک real exam question، June twenty twenty-four، Paper one سے۔ Shahid کا four hundred and fifty dollars کا debt ہے جو نہیں ملے گا۔ Prepare the journal entry. Two marks.
+یہ write-off ہے۔ Debit Irrecoverable debts، four hundred and fifty۔ Credit Trade receivables ledger control account، same amount۔ یہاں narrative نہیں، کیونکہ سوال کہتا ہے not required۔
+یہ رہی mark scheme۔ ہر line کا one mark ہے، اور صرف صحیح amount کے ساتھ۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty، Paper one R۔ Juan کا ایک irrecoverable debt ہے۔ Can you prepare the journal entry, with a narrative?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Debit Irrecoverable debts، one thousand six hundred۔ Credit Trade receivables ledger control account۔
+پھر narrative: Being the write-off of an irrecoverable debt۔ اس کا الگ mark ہے۔
+یاد رکھیں۔ Debit loss کو، credit customer کو۔ Provision کے لیے، debit Income statement، credit Provision۔ شاباش!

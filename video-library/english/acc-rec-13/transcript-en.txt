@@ -1,11 +1,29 @@
-Idea. Some suppliers say: pay your bill early, and you can take a little off. That reduction is a cash discount. We give it to customers who pay us early, and suppliers give it to us when we pay them early. A three-column cash book has a discount, a cash and a bank column on each side. When Lee pays us early, the discount allowed sits on the debit side, next to the money received. When we pay Ola early, the discount received sits on the credit side. The discount columns are only a memo. They are not part of the double entry inside the cash book, so they are just totalled at the end of the period, never balanced.
-
-Method. Step one: read which side of the cash book the question names. The debit side holds discount allowed. The credit side holds discount received. Step two: post the total to the same side of the matching nominal account. The debit total is debited to discount allowed. The credit total is credited to discount received. Step three: if a figure is asked, read off the one total that matches the discount named. Never add the two totals, or take one from the other.
-
-Worked example. Here is a real question from June 2024. Where are the total discounts on the credit side of a cash book posted? One mark. The credit side is where payments are recorded. We pay suppliers, and when we pay early, they give us discount. So the credit-side column is discount received. The column is only a memo, so its total goes to the nominal ledger on the same side: the credit side. So we credit the discount received account. Option A has the right side but the wrong discount. D has the right discount but the wrong side. C is wrong on both. The answer is B. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is reversing the side: debiting discount received. The credit-side total is credited. Another is treating the discount columns as money. Discount is never added to the cash or bank balance.
-
-Your turn. Now you try. Ravi's cash book has two discount totals for May. Decide where each one is posted, and find his discount received. Pause and decide.
-
-Answer. The debit-side total, seventy-two dollars, is discount allowed: debit the discount allowed account. The credit-side total is discount received: forty-five dollars, credited to the discount received account. Do not add or subtract them. Remember: find the side, name the discount, and post the total to the same side. Now try the practice questions.
+A shopkeeper tells a customer: pay me quickly and I will take a little off. That little bit is money he gives away.
+In the exam, you write: discount allowed. We allow it to the customer.
+Now turn it round. We pay our own supplier quickly, and he takes a little off for us. In the exam, you write: discount received.
+In the cash book, money comes in on the debit side, the left. So discount allowed sits there. Money goes out on the credit side, the right. So discount received sits there.
+So there are two different discounts. One costs the shop money. The other saves the shop money. The words allowed and received tell you which is which.
+Copy these into your notes. The total on the left is posted to the debit of the discount allowed account. Posted means copied into another account.
+The total on the right is posted to the credit of the discount received account.
+These columns are only a memo. A memo is a note that helps you remember. They are never balanced.
+Allowed is an expense, which means a cost to the business. Received is income, which means money the business has gained.
+Step one. Read which side the question names: debit or credit.
+Step two. Debit means discount allowed. Credit means discount received.
+Step three. Post the total to the same side of that account.
+Step four. If they ask for a number, just read the matching total. Do not add or take away.
+A quick way to remember: customers pay us, so their discount sits with money in. We pay suppliers, so their discount sits with money out.
+Exam trap! Two choices often have the right account on the wrong side. Check both the name and the side.
+Imagine the left totals nine hundred and fifty dollars, and the right totals four hundred and twenty. Asked what we received? Just four hundred and twenty.
+Also, never add the discount column into your cash or bank balance. No money moved for that part.
+A real exam question, June twenty twenty-four, Paper one. Where would the total discounts on the credit side of a cash book be posted?
+Credit side. That is where we pay money out, to suppliers. So it is discount received. Cross out both allowed answers.
+Same side as the column, so credit. The answer is B.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Look at the choices. They mix two things, the account name and the side. You need both of them to be right for the one mark.
+Your turn! November twenty twenty, Paper one. This time it is the debit side. Which one is it?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Debit side means money in from customers, so it is discount allowed.
+Post it to the same side, the debit. So the answer is C. Well done!
+Remember. Debit side: allowed, post to debit. Credit side: received, post to credit.
+Choice A has the wrong side, and choice D has the wrong account. Only C has both the discount allowed and the debit side.

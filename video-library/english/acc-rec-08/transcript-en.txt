@@ -1,11 +1,28 @@
-Idea. Many businesses keep a little cash in a box for small payments, such as stamps or a taxi fare. Each payment has a voucher and is written in the petty cash book. The balance in the petty cash book should equal the cash counted in the box. Here the book says forty-six dollars, but the box holds only forty. Six dollars is missing. Why?
-
-Method. First, think of a recording error. A voucher was entered at the wrong amount, or not entered at all. Or a voucher was lost, so a payment was never recorded. Second, think of loss or theft. Cash may have been dropped, lost, or taken from the box. Third, think of timing. The top-up from the main cashier may be in the book but not yet in the box. Or cash was paid out before the voucher was written. Write each cause as its own clear sentence.
-
-Worked example. Here is a real question from January 2023, Paper 1. State two reasons why the balance in the petty cash book may be different to the amount in the petty cash box. Two marks. Cause one, a recording problem. A petty cash voucher has been lost, so a payment was never entered in the book. Cause two, a loss. Cash has been stolen from the petty cash box. Check: one recording cause and one loss cause, two different ideas. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is giving two versions of the same cause. An error in the book and a wrong entry in the book are one idea. Another is giving a benefit of keeping a petty cash book, or writing just a mistake. Give a cause, and say where it happened.
-
-Your turn. Now you try. Zara's petty cash book shows sixty-five dollars, but the box holds fifty-two. Work out the difference and give three different reasons. Pause here and work it out.
-
-Answer. Sixty-five minus fifty-two is thirteen. So thirteen dollars is missing from the box. Now one reason from each group. A thirteen-dollar taxi voucher was never entered. Cash was lost or stolen. Or cash was paid out before the voucher was written. Remember: when the book and the box differ, think of recording, loss and timing, and write each cause as its own sentence. Now try the practice questions.
+You have a money box for pocket money. In your copy you write every rupee that goes in and every rupee you spend.
+One day, your copy says you should have seventy. But you count only sixty-five. Where did it go?
+A business has the same problem. The notebook is the petty cash book. The money box is the petty cash box.
+The book and the box should agree. A small cash payment is written on a slip, called a voucher, then copied into the book.
+A balance just means what should be left. The book tells you what should be there. The box tells you what is really there.
+Copy these into your notes. There may be an error in the petty cash book. There may be a missing voucher.
+Some cash may have been stolen. The cash due from the main cashier has not been received.
+The main cashier is the person who looks after the big money. He gives small money to the box. Sometimes it is written in the book, but has not arrived yet.
+Step one. Think of a writing mistake. Maybe the wrong amount went into the book.
+Step two. Think of a lost slip. Money went out, but nothing was written.
+Step three. Think of a thief. Or think of top-up money that has not arrived yet.
+Step four. Write one short sentence for each mark, and make each cause different.
+That gives you a little list in your head. Wrong writing, lost paper, missing money. Three easy ideas, and you only ever need two.
+Exam trap! Writing only, a mistake, is too vague. Say where the mistake is.
+And do not give reasons for keeping the book. The question asks why the money does not match.
+Also, do not write the same cause twice. A mistake in the book, and a wrong entry in the book, are one cause, so they earn only one mark.
+A real exam question, January twenty twenty-three, Paper one. State two reasons why the balance in the book may be different to the amount in the box.
+Two marks, so two causes. First, a lost slip: the money left the box, but the book never heard about it.
+Second, a completely different kind of cause: someone took some of the money.
+The mark scheme gives these sample answers. Any two different ones.
+Take a moment... and read the mark scheme.
+Look at why these two are good. One is about paper, and one is about money. They cannot be mistaken for the same idea.
+Your turn! November twenty twenty, Paper one. Juliet has a petty cash book. Why may it be different to the cash held?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. You can write, stolen money.
+Or you can write that a voucher was not entered, or was lost. Just one is enough for one mark. Well done!
+Remember. Think of an error, a missing voucher, or stolen cash. Each mark needs a different cause.
+A voucher not entered means the slip exists, but nobody copied it into the book. So the box has less money than the book says.

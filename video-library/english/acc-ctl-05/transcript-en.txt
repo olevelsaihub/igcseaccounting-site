@@ -1,11 +1,25 @@
-Idea. If a friend borrows money from you, they owe you more when they borrow again, and less when they pay you back. A trade receivables control account tracks this for all credit customers together. Customers owe us, so anything that raises the debt is a debit, and anything that lowers it is a credit. It mirrors a customer's own account. Trade payables control is the mirror image. We owe suppliers, so anything that raises what we owe is a credit, and anything that lowers it is a debit.
-
-Method. First, which account: receivables or payables? Next, does the item involve a credit customer or supplier at all? If not, it is no entry. Then ask: does the debt go up or down? Watch for items that never go in. Cash sales and cash purchases create no debt. Provision for irrecoverable debts is not entered. And the other ledger's discounts and returns belong in the other account. Then recheck unusual items. A contra happens when a firm is both our customer and our supplier. We set the smaller amount off: a credit in receivables control and a debit in payables control.
-
-Worked example. Here is a real question from November 2025. Tick where each item goes in a trade receivables control account: debit, credit, or no entry. Five marks. Cash sales: the customer pays at once, so there is no debt. No entry. A contra with payables cancels part of what a customer owes. The debt falls, so credit. Discount allowed lets a customer pay less. The debt falls: credit. Interest charged to a customer means they owe more: debit. Returns outwards are goods we send back to suppliers, so they belong in payables. No entry. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is putting a contra on the debit side of receivables control. It lowers what the customer owes, so it is a credit. Another is treating a dishonoured cheque as a receipt. The money never arrived, so the customer owes it again. It is a debit.
-
-Your turn. Now you try. This time it is the trade payables control account. Debit, credit or no entry? Pause and decide.
-
-Answer. Credit purchases raise what we owe: credit. Discount allowed is a customer item: no entry. Payments lower what we owe: debit. Interest charged by a supplier raises it: credit. Cash purchases create no debt: no entry. Remember: which account, does it belong, and does the debt go up or down. Now try the practice questions.
+A shopkeeper has one total page for all his customers who pay later. What goes on it? Only things that change what they owe.
+In the exam, you write: the trade receivables control account. Receivables means money coming to us. Control means it checks all the single pages.
+Think of one child's page. If they owe more, it goes on the left, the debit side. If they owe less, it goes on the right, the credit side.
+For suppliers, the shops we buy from, it is the other way round. That page is the payables control account.
+Copy these into your notes, for customers. Credit sales, a returned cheque and interest charged are debits. A returned cheque is one the bank refused to pay. Interest is an extra charge for paying late.
+Money received, discount allowed, returns inwards and bad debts written off are credits. Returns inwards means goods sent back to us.
+A contra is when one firm is both our customer and our supplier, so we cancel one debt against the other.
+Cash sales never go in, because nobody owes anything.
+Step one. Which account is it: customers or suppliers?
+Step two. Is it a cash sale, or only about the other page? Then it is no entry.
+Step three. Does it make the debt bigger or smaller? Say it in your head before you tick.
+Step four. Put one tick in each row, and check the odd ones: contra, interest and cheques.
+Exam trap! A bounced cheque is not money received. The customer still owes us, so it goes back on the debit side.
+And interest charged makes the debt bigger. It does not make it smaller.
+A real exam question, from November twenty twenty-five, Paper one. Tick where each would be entered in a trade receivables control account. Five marks.
+Cash sales, nothing is owed, so no entry. The contra lowers the debt, so credit.
+Discount allowed lowers it too: credit. Interest raises it: debit.
+Returns outwards are goods we send back to our suppliers. Not customers at all. No entry. So two of the five rows have no entry at all.
+That is the mark scheme. One mark for each row.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one. Careful, this is the suppliers' account. Debit or credit for each?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Buying on credit makes our debt bigger: credit. Discount received makes it smaller: debit.
+Interest charged: credit. Goods we return: debit. The transfer, which is a contra: debit. We cancel part of what we owe against what that firm owes us. Well done!
+Remember. For customers, more owed is debit. For suppliers, more owed is credit.

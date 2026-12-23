@@ -1,11 +1,24 @@
-Idea۔ ایک van جتنے سال استعمال ہو، ہر سال value کھوتی ہے۔ Accountants اس کمی کو سالانہ depreciation charge سے ناپتے ہیں۔ دو methods ہیں: straight line اور reducing balance۔ Straight line ہر سال ایک جیسا charge دیتی ہے۔ cost لیں، اس میں سے residual value minus کریں، یعنی آخر میں جس قیمت پر بکنے کی توقع ہے، پھر useful life سے divide کریں۔ بیس ہزار dollars کی van، جو چار سال بعد چار ہزار کی رہ جائے، ہر سال چار ہزار کھوتی ہے۔ Reducing balance ہر سال کے آغاز پر carrying value کا ایک percentage لیتی ہے۔ بیس per cent پر، پہلے سال چار ہزار، دوسرے سال تین ہزار دو سو، اور charge گرتا رہتا ہے۔
-
-Method۔ پہلے ہر asset کے facts لکھیں: cost، residual value، rate یا life، اور method۔ پھر time policy پڑھیں، مثلاً خریداری کے سال میں پورے سال کا charge۔ اگلا، خریداری سے پوچھی گئی date تک کے financial years کی list بنائیں۔ اگر year تیس اپریل کو ختم ہوتا ہے، تو یکم مئی دو ہزار بیس کو خریدی گئی machine پر اپریل دو ہزار اکیس، پھر اپریل دو ہزار بائیس کے سالوں کا charge لگتا ہے۔ آخر میں charges جمع کر کے accumulated depreciation نکالیں، اور اسے cost میں سے minus کر کے carrying value نکالیں۔ reducing balance والی van کے لیے، دو سال بعد: بیس ہزار minus سات ہزار دو سو، بارہ ہزار آٹھ سو۔
-
-Worked Example۔ یہ جون دو ہزار تئیس کا real question ہے۔ Calculate کریں ہر machine کا ہر سال کا depreciation charge۔ چار marks۔ Xavier نے یکم مئی دو ہزار بیس کو دو machines خریدیں۔ Machine A کی cost اٹھائیس ہزار تھی، اور machine B کی چھتیس ہزار۔ وہ تیس per cent reducing balance استعمال کرتا ہے، اور خریداری کے سال میں پورے سال کا charge لگتا ہے۔ Machine A۔ اٹھائیس ہزار کا تیس per cent، آٹھ ہزار چار سو ہے۔ باقی انیس ہزار چھ سو بچتے ہیں۔ اس کا تیس per cent، پانچ ہزار آٹھ سو اسی ہے۔ Machine B۔ چھتیس ہزار کا تیس per cent، دس ہزار آٹھ سو ہے۔ باقی پچیس ہزار دو سو بچتے ہیں۔ اس کا تیس per cent، سات ہزار پانچ سو ساٹھ ہے۔ تو چاروں charges یہ ہیں: A کے لیے آٹھ ہزار چار سو اور پانچ ہزار آٹھ سو اسی، اور B کے لیے دس ہزار آٹھ سو اور سات ہزار پانچ سو ساٹھ۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ ہر سال cost پر ہی reducing balance کا rate لگا دیا جائے۔ وہ تو straight line ہو گئی۔ دوسرے سال کم ہوئی value استعمال ہونی چاہیے۔ ایک اور غلطی: straight line میں residual value minus کرنا بھول جانا۔
-
-Your Turn۔ اب آپ کریں۔ Mina نے equipment خریدا اور reducing balance استعمال کرتی ہے۔ دو ہزار پچیس کا charge، اور دو ہزار پچیس کے آخر میں carrying value نکالیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ دو ہزار چوبیس میں، پندرہ ہزار کا بیس per cent، تین ہزار ہے، اور بارہ ہزار بچتے ہیں۔ دو ہزار پچیس میں، بارہ ہزار کا بیس per cent، دو ہزار چار سو ہے۔ یہ part a کا جواب ہے۔ Accumulated depreciation، تین ہزار plus دو ہزار چار سو، پانچ ہزار چار سو ہے۔ پندرہ ہزار میں سے اسے minus کریں تو carrying value نو ہزار چھ سو dollars ہے۔ یاد رکھیں: facts لکھیں، سال گنیں، ہر سال صحیح method سے charge لگائیں، پھر cost میں سے accumulated depreciation minus کریں۔ اب practice questions کریں۔
+ایک rickshaw driver نیا rickshaw خریدتا ہے۔ ہر سال اس کی value تھوڑی کم ہو جاتی ہے۔ اس loss کو depreciation کہتے ہیں۔ یہاں ہم سیکھیں گے کہ کتنی value گئی، پورا حساب۔
+Books میں جو value ابھی باقی ہے، اس کا ایک نام ہے۔ Exam میں آپ لکھیں: carrying value۔ سوال میں net book value بھی لکھا ہو سکتا ہے۔ دونوں کا مطلب بالکل ایک ہی number ہے۔
+پہلا طریقہ، straight line۔ cost کا percent لیں۔ Cost یعنی وہ price جو ہم نے دی۔ ہر سال same amount۔ سو rupees کا ten percent ہے ten rupees، بار بار۔
+دوسرا طریقہ، reducing balance۔ جو باقی بچا ہے، اس کا percent لیں۔ تو پہلے پرانی depreciation نکالیں۔ اس لیے amount ہر سال چھوٹی ہوتی جاتی ہے۔
+اور carrying value ہے cost، minus اب تک کی ساری depreciation۔ اب تک یعنی آج تک کا ہر سال، ملا کر۔
+یہ three lines لکھ لیں۔ Straight line میں cost use ہوتی ہے۔
+Reducing balance میں carrying value use ہوتی ہے۔ Carrying value ہے cost less depreciation۔
+Step one۔ cost، rate، اور method ڈھونڈیں۔ سوال میں ان پر circle لگائیں۔
+Step two۔ Straight line: rate ضرب cost۔ Reducing balance: پہلے پرانی depreciation نکالیں، پھر rate لگائیں۔
+Step three۔ کئی سال ہوں تو ایک وقت میں ایک سال کریں۔ Year one پورا کریں، پھر year two شروع کریں۔
+Step four۔ اپنی working لکھیں، اور dollar کا sign۔ لمبے sums میں working سے بھی mark مل سکتا ہے۔
+Exam trap! Reducing balance میں دوبارہ پوری cost use مت کریں۔ جو باقی ہے وہ use کریں۔ eight thousand تو پہلے ہی جا چکا ہے۔
+اور غور سے پڑھیں وہ کیا مانگ رہے ہیں۔ Depreciation وہ حصہ ہے جو چلا گیا۔ Carrying value وہ حصہ ہے جو ابھی باقی ہے۔ ان دونوں کو mix کرنا بہت آسان ہے، اس لیے words کو underline کریں۔
+ایک real exam question، June twenty twenty-four، Paper one R سے۔ ایک motor vehicle کی cost twenty thousand dollars تھی، اور اب تک کی depreciation eight thousand۔ Calculate this year's charge both ways, at twenty percent.
+Straight line میں cost use ہوتی ہے۔ Twenty percent of twenty thousand ہے four thousand dollars۔ اس طریقے میں پرانے eight thousand سے کوئی فرق نہیں پڑتا۔
+Reducing balance۔ پہلے دیکھیں کیا باقی ہے: twenty thousand minus eight thousand ہوئے twelve thousand۔
+Twenty percent of twelve thousand ہے two thousand four hundred dollars۔ دیکھیں، یہ straight line والے جواب سے چھوٹا ہے۔
+اور یہ رہی mark scheme۔ ہر صحیح figure کا one mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one۔ ایک machine کی cost forty thousand dollars ہے۔ Twenty-five percent، straight line۔ What is the net book value after two years?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ One year: forty thousand کا twenty-five percent ہے ten thousand۔
+Two years کے ہوئے twenty thousand۔ Cost میں سے یہ نکالیں تو بچے twenty thousand۔ تو answer ہے B۔ Ten thousand صرف one year کا ہے، اس لیے وہ مت چنیں۔
+یاد رکھیں۔ Straight line cost سے شروع ہوتی ہے۔ Reducing balance اس سے جو باقی بچا ہے۔ شاباش!

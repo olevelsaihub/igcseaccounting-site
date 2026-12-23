@@ -1,11 +1,22 @@
-Idea. You pay your gym today for next month. The gym now has your money, but it still owes you a month of training. Who owes whom? The gym owes you. At the year end, a business has four kinds of these amounts. Expenses owing and income received in advance are other payables: current liabilities. Expenses paid in advance and income still owing to us are other receivables: current assets.
-
-Method. Here is the method. Is it an expense or income? Is it owing, or in advance? Then ask: who owes whom? If the business owes money or a service, it is an other payable. If the business is owed, it is an other receivable. You can also read a ledger balance. A debit balance brought down is an asset: a prepaid expense, or income owing. A credit balance is a liability: an expense owing, or income received in advance. For example, a rent receivable account with a credit balance brought down of seven hundred and fifty dollars means rent was received in advance. The business owes the tenant, so it is a liability.
-
-Worked example. Here is a real question from June 2025. Which is a liability? One mark. A and B are about irrecoverable debts. A debt recovered is income. A debt written off is an expense. Neither is something we owe. C: the tenant has paid rent for future months, so the business owes the tenant the use of the property. That is an other payable, a liability. D is the opposite. The business paid in advance, so it is owed. That is an asset. So the answer is C. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is calling income received in advance an asset, because the cash is in the bank. But the business still owes the service, so it is a liability. Another is a definition with no timing. Always say it is at the end of the financial year.
-
-Your turn. Now you try. Leila's year ends on 31 March 2026. Classify each item as an other receivable or an other payable. Pause and decide.
-
-Answer. The insurance is prepaid, so the insurer owes Leila cover: a receivable. The commission is owed to her: a receivable. She owes the electricity: a payable. And she owes the tenant a month's use: a payable. Remember: expense or income, owing or in advance, then who owes whom. Now try the practice questions.
+Your tuck shop man sold you a samosa and you did not pay yet. You owe him. Your friend borrowed from you. Your friend owes you. Money can be owed in two directions, and accounts keeps them apart.
+In the exam, what you owe is an Other payable. What is owed to you is an Other receivable.
+A liability is something the business owes. An asset is something the business has, or is owed. So a payable is always a liability, and a receivable is always an asset.
+Current just means within about one year. In the exam, you write it just like this. The statement of financial position is the list of what a business owns and owes on one day.
+Copy these into your notes. Other payables are expenses used but not paid at the year end.
+Other receivables are expenses paid early. For example, rent paid now for next year. The landlord owes us those months.
+Income is the other way round. Income received early is an other payable. Income still coming to us is an other receivable.
+Step one. Ask: is it a cost or an income?
+Step two. Ask: is it still owing, or paid early?
+Step three. Ask who owes whom. The business owes: payable, a current liability.
+Step four. The business is owed: receivable, a current asset.
+Exam trap! Income received early is not an asset. The tenant paid for future months, so we still owe him the use of the room.
+And a cost paid early is not something we owe. It is owed to us.
+A real exam question, from January twenty twenty-three, Paper one. How is income received in advance shown in the statement of financial position? One mark.
+It is income, and it came early. So the business still owes something. Owing means a liability, and a payable. Think of a tenant who pays you for next month today. You owe him that month.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-three, Paper one R. Which one of these is an other receivable?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. C, rental income owing. Someone still has to pay us rent. The month has passed, the tenant used the room, but the money has not arrived. So the business is owed.
+Test each one by asking who owes whom. A is only rent, a cost. B is rent we still owe, so it is a payable. D is rent paid to us early, so it is also a payable.
+Remember. Owed to the business: other receivables. Owed by the business: other payables. Well done!

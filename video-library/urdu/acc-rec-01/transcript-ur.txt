@@ -1,11 +1,25 @@
-Idea۔ Online shopping میں آپ کو order confirmation، bill اور receipt ملتی ہے۔ Credit پر trade کرنے والے businesses بھی ایک دوسرے کو ایسے documents بھیجتے ہیں۔ Document کا نام بتانے کے لیے تین سوال پوچھیں۔ اسے کون بھیجتا ہے؟ یہ کیا دکھاتا ہے؟ اور کب بھیجا جاتا ہے؟
-
-Method۔ پہلے buyer purchase order بھیجتا ہے جس میں goods مانگے جاتے ہیں۔ ابھی کچھ record نہیں ہوتا، کیونکہ کوئی sale نہیں ہوئی۔ پھر seller sales invoice بھیجتا ہے، جس میں goods، price، کوئی trade discount، اور واجب رقم ہوتی ہے۔ Goods واپس آئیں تو seller credit note بھیجتا ہے، جو customer کی واجب رقم کم کرتا ہے۔ مہینے کے آخر میں seller statement of account بھیجتا ہے: invoices، returns، payments، اور اب بھی واجب balance۔ Customer payment کے ساتھ remittance advice بھیجتا ہے، جس میں بتایا جاتا ہے کہ کن invoices کی payment ہو رہی ہے۔ Bank، bank statement بھیجتا ہے، جس میں ہر receipt اور payment لکھی ہوتی ہے، interest اور charges سمیت۔ پھر document کا standard نام لکھیں، یا ایسا ایک purpose جو صرف اسی document پر فٹ ہو۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا real question ہے۔ کون سا business document کسی مدت کی sales returns اور payments دکھاتا ہے؟ Choices ہیں: credit note، debit note، sales invoice اور statement of account۔ ایک mark۔ ہر option کو جانچیں۔ Credit note صرف ایک return دکھاتا ہے۔ Debit note buyer بناتا ہے تاکہ credit مانگے، اور اس میں payments نہیں ہوتیں۔ Sales invoice صرف ایک sale دکھاتا ہے۔ Statement of account پوری مدت کا ہوتا ہے: invoices، returns اور payments، اور آخر میں واجب balance۔ تو answer D ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی sales invoice اور statement of account کو خلط ملط کرنا ہے۔ Invoice ایک sale کے لیے ہوتا ہے۔ Statement پوری مدت کا خلاصہ ہوتا ہے۔ ایک اور غلطی یہ کہنا ہے کہ credit note customer بھیجتا ہے۔ یہ seller بھیجتا ہے۔
-
-Your Turn۔ اب آپ کریں۔ Leo اپنے supplier کو payment کرتا ہے اور ایک document بھیجتا ہے جس میں وہ invoices لکھے ہیں جن کی وہ payment کر رہا ہے۔ اس کا نام بتائیں۔ پھر اس document کا نام بتائیں جو Leo نے goods آنے سے پہلے، انہیں مانگنے کے لیے بھیجا۔ یہاں رک کر حل کریں۔
-
-Answer۔ Part a: یہ customer بھیجتا ہے، payment کے ساتھ، اور یہ دکھاتا ہے کہ کن invoices کی payment ہوئی۔ تو یہ remittance advice ہے۔ Part b: buyer، Leo، یہ sale سے پہلے بھیجتا ہے، goods مانگنے کے لیے۔ تو یہ purchase order ہے۔ Books میں ابھی کچھ نہیں لکھا جاتا، کیونکہ کوئی sale نہیں ہوئی۔ یاد رکھیں: کون بھیجتا ہے، کیا دکھاتا ہے، اور کب۔ اب practice questions کریں۔
+جب آپ کی family fridge خریدتی ہے، تو shop ایک paper دیتی ہے۔ اس پر لکھا ہوتا ہے کیا خریدا، اور کتنے کا۔ Businesses سارا دن ایسے papers use کرتے ہیں۔
+ہر paper کا اپنا نام اور اپنا کام ہے۔ جو shop دوسرے business کو credit پر بیچے، یعنی پیسے بعد میں، وہ ایک paper بھیجتی ہے۔ انہیں two دوستوں کے خط سمجھیں جو آپس میں کاروبار کرتے ہیں۔
+Credit پر sale کے لیے، exam میں آپ لکھیں: Sales invoice۔ یہ one sale دکھاتا ہے۔ Buyer کو goods، price، اور دینے والی amount بتاتا ہے۔
+اگر goods واپس آئیں، تو seller Credit note بھیجتا ہے۔ مطلب: اب آپ نے ہمیں کم دینا ہے۔
+مہینے کے آخر میں seller Statement of account بھیجتا ہے۔ اس میں سب کچھ ہوتا ہے جو ہوا، اور جو ابھی باقی ہے۔
+جب customer pay کرتا ہے، تو Remittance advice بھیجتا ہے، یہ بتانے کو کہ پیسے کس چیز کے ہیں۔
+Bank Bank statement بھیجتا ہے۔ اور خریدنے سے پہلے، business goods مانگنے کو Purchase order بھیجتا ہے۔
+یہ اپنے notes میں لکھ لیں۔ One sale، one paper۔ Return سے وہ amount کم ہوتی ہے جو دینی ہے۔
+پورا month، ایک page پر۔ Customer کی payment۔ اور وہ پیسہ جو bank میں آیا گیا، جیسے interest۔ Supplier وہ business جس سے ہم خریدتے ہیں۔ Customer وہ جو ہم سے خریدتا ہے۔
+Step one۔ پوچھیں: paper کون بھیجتا ہے، اور کس کو؟ Step two۔ پوچھیں اس میں کیا record ہے۔
+یہ sale ہے، return، پورے month کا کام، payment، یا bank کی activity؟ Step three۔ پوچھیں یہ کب بھیجا جاتا ہے۔
+Step four۔ Exact نام لکھیں۔ صرف a letter لکھنے پر کچھ نہیں ملتا۔ اگر سوال why پوچھے، تو اس paper کا کام ایک صاف line میں لکھیں۔
+Exam trap! Invoice one sale کا ہوتا ہے۔ Statement پورا month اکٹھا کرتی ہے۔
+اور credit note seller بھیجتا ہے، customer نہیں۔ Credit seller دے رہا ہے، تو note بھی seller لکھتا ہے۔
+ایک real exam question، November twenty twenty-three، Paper one سے۔ Roberto کو Williams کی طرف سے یہ document ملا۔ Name it, and state one reason why it was issued. Williams seller ہے، اور Roberto وہ customer جو اس سے credit پر خریدتا ہے۔
+دیکھیں اس میں کیا ہے: پرانا balance، sale، return، payment، discount۔ سب ایک month میں۔ Amount due یعنی جو پیسے ابھی دینے ہیں۔
+یہ سب صرف ایک paper جمع کرتا ہے: the statement of account۔ جیسے پورے month کا report card۔
+بھیجتے کیوں ہیں؟ مہینے کو sum up کرنے، یا payment یاد کرانے کے لیے۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ When would a business issue a credit note? Choose a letter.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ یہ B ہے: goods returned by a credit customer۔
+Cash customer تو پہلے ہی pay کر چکا، تو کم کرنے کو کچھ باقی نہیں۔ نئی sale کے لیے invoice چاہیے۔ تو option A اور option C cash والے ہیں، اور option D sale ہے، return نہیں۔
+یاد رکھیں۔ One sale کے لیے invoice، return کے لیے credit note۔ پورے month کے لیے Statement of account۔ شاباش!

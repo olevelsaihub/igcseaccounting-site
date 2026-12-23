@@ -1,11 +1,31 @@
-Idea۔ آپ lemonade stand شروع کرتے ہیں۔ آپ کے پاس چالیس dollars کی table ہے اور دس کے lemons۔ آپ نے اپنی ammi سے پندرہ ادھار لیے ہیں۔ stand میں آپ کا اپنا حصہ پچاس minus پندرہ ہے: پینتیس dollars۔ ایسی items پہلے general journal میں لکھی جاتی ہیں۔ اس میں وہ سب لکھا جاتا ہے جو کسی اور book میں نہیں آتا: opening balances، credit پر خریدا گیا non-current asset، یا وہ assets جو owner لاتا ہے۔ ہر line پر date، account اور amount ہوتی ہے۔
-
-Method۔ Opening journal میں ہر asset debit ہے۔ ہر liability credit ہے۔ Bank overdraft bank کو دینا ہے، اس لیے وہ بھی credit ہے۔ Equity balancing figure ہے: total assets minus total liabilities۔ یہ owner کا capital ہے، اس لیے credit ہے۔ پھر check کریں کہ debits، credits کے برابر ہیں۔ دوسری one-off entries کے لیے، جس account کی value بڑھے اسے debit کریں۔ credit پر خریدی گئی machinery: machinery debit، supplier credit۔ purchases کبھی نہیں، وہ صرف بیچنے کے goods کے لیے ہے۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا real question ہے۔ Sunal نے کبھی مکمل records نہیں رکھے۔ یکم جولائی دو ہزار تئیس کی opening journal entry تیار کریں۔ Narrative ضروری ہے۔ چار marks۔ یہ Sunal کے assets اور liabilities ہیں۔ انہیں الگ کریں۔ Bank overdraft، trade payables اور other payables، liabilities ہیں۔ باقی پانچ assets ہیں۔ Assets کا total ایک لاکھ چھ ہزار چھ سو بیالیس ہے۔ Liabilities کا total چھ ہزار چھ سو بیالیس ہے۔ تو equity ٹھیک ایک لاکھ dollars ہے۔ اب journal۔ پانچوں assets debit column میں جاتے ہیں۔ تینوں liabilities اور equity credit column میں۔ دونوں columns کا total ایک لاکھ چھ ہزار چھ سو بیالیس ہے۔ آخر میں narrative: being the assets, liabilities and equity at the first of July دو ہزار تئیس، to open the books۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ bank overdraft کو debit کر دیں، جیسے وہ bank میں پڑی رقم ہو۔ یہ bank کو دینا ہے، اس لیے credit ہے۔ ایک اور غلطی: credit پر خریدے گئے non-current asset کے لیے purchases کو debit کرنا۔ Asset account کو debit کریں۔
-
-Your Turn۔ اب آپ کریں۔ Amira کی opening journal تیار کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ Assets بارہ ہزار، تین ہزار پانچ سو، نو سو اور ایک ہزار چھ سو ہیں: اٹھارہ ہزار۔ Liabilities سات ہزار تین سو ہیں۔ Equity دس ہزار سات سو ہے۔ Assets debits ہیں۔ Payables، loan اور equity credits ہیں۔ دونوں columns کا total اٹھارہ ہزار dollars ہے۔ اس بار narrative کی ضرورت نہیں۔ یاد رکھیں: assets debits ہیں، liabilities credits ہیں، اور equity balancing credit ہے۔ اب practice questions کریں۔
+ایک آدمی shop کھولتا ہے۔ پہلے دن، اس کے پاس کچھ اپنی چیزیں ہیں، اور money جو اسے دوسروں کو دینی ہے۔
+جو چیزیں اس کی ہیں، وہ assets کہلاتی ہیں۔ جو money اسے دینی ہے، وہ liabilities ہے۔
+سب دینے کے بعد جو اس کا بچا، وہ equity ہے۔
+اس کی starting position لکھنے کے لیے ہم Journal use کرتے ہیں۔ Debit مطلب left column، credit مطلب right column۔
+جیسے van، goods کا table، اور ڈبے میں coins، یہ اس کی چیزیں ہیں۔ Bank کا loan وہ money ہے جو اسے دینی ہے۔
+یہ اپنے notes میں لکھ لیں۔ Journal میں assets debit ہوتے ہیں، اور liabilities credit۔
+Equity balancing figure ہے، اور credit side پر جاتی ہے۔
+Narrative ایک چھوٹا sentence ہے کہ کیوں، اور Being سے start ہوتا ہے۔
+Inventory مطلب بیچنے کے لیے رکھے goods۔ Trade receivables وہ customers جنہوں نے ہمیں pay کرنا ہے۔ Trade payables وہ suppliers جنہیں ہم نے دینا ہے۔ Premises مطلب building۔
+Step one۔ ہر item دیکھیں: اس کا ہے، یا دینا ہے؟
+Step two۔ Assets Debit میں لکھیں، پھر liabilities Credit میں۔
+Step three۔ Assets سے liabilities minus کریں، Equity ملے گی، اسے Credit میں لکھیں۔
+Step four۔ Check کریں دونوں sides equal ہیں، اور narrative صرف تب، جب مانگیں۔
+ہر account کے لیے question والے exact نام لکھیں۔ پھر صحیح side پر صحیح number والی ہر line، credit کما سکتی ہے۔
+Exam trap! Bank overdraft مطلب اس نے bank کے پیسے دینے ہیں۔ تو یہ bank میں پڑا پیسہ نہیں۔
+اور جب question کہے narrative required ہے، تو اسے بھولنے پر ایک mark جاتا ہے۔
+اور equity کبھی Debit میں نہیں جاتی۔ Business نے یہ owner کو واپس دینی ہے، تو یہ liabilities کے ساتھ، Credit میں۔
+ایک real exam question، November twenty twenty-four، Paper one۔ Sunal لکھتا ہے کہ اس کا کیا ہے اور کیا دینا ہے۔ Prepare an opening journal entry. A narrative is required.
+پہلے Assets، Debit میں: premises, machinery, inventory, trade receivables اور petty cash۔
+اب liabilities، Credit میں: trade payables, other payables اور overdraft۔
+Assets ہوئے one hundred and six thousand, six hundred and forty-two۔ اس میں سے six thousand six hundred and forty-two نکالیں۔ Equity ہے one hundred thousand۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اس scheme میں، ساری asset lines مل کر one mark، اور ساری liability lines ایک mark۔ تو ایک غلط line سے پورا mark جا سکتا ہے۔
+اب آپ کی باری! June twenty twenty-four، Paper one۔ Jean business start کرتی ہے۔ Can you prepare the opening journal entry?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Debit میں: bank two thousand، inventory one thousand eight hundred and ninety، motor vehicle ten thousand۔
+Credit میں: bank loan two thousand five hundred، اور trade payables six hundred۔
+Assets thirteen thousand eight hundred and ninety، minus three thousand one hundred۔ Equity ہے ten thousand seven hundred and ninety۔ Narrative نہیں!
+یاد رکھیں۔ Assets debit، liabilities credit۔ Equity وہ figure ہے جو دونوں sides equal کرتی ہے۔
+دونوں totals check کریں۔ ہر side thirteen thousand eight hundred and ninety آتی ہے۔ Match ہوں، تو آپ کا Journal balance ہے۔

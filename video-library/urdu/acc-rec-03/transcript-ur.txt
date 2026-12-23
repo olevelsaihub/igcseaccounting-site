@@ -1,11 +1,23 @@
-Idea۔ ایک café ہر ہفتے دودھ کے سو cartons خریدتا ہے۔ اس کا supplier اسے اس shopper سے کم قیمت دیتا ہے جو ایک carton خریدتا ہے، اور جلدی payment کرنے پر تھوڑی اور چھوٹ بھی۔ پہلی trade discount ہے: trade اور bulk buyers کے لیے list price پر چھوٹ۔ ایک ہزار dollars پر بیس per cent چھوٹ کا مطلب ہے کہ customer پر آٹھ سو واجب ہیں۔ Books میں صرف یہی net amount جاتی ہے۔ دوسری cash discount ہے: طے شدہ مدت کے اندر payment پر چھوٹ، جیسے تیس دن کے اندر پانچ per cent۔ اس کا نوٹوں اور سکوں میں payment سے کوئی تعلق نہیں۔
-
-Method۔ پہلا step: دیکھیں کہ question کون سی discount بتاتا ہے۔ Trade discount کا تعلق orders کے سائز اور وفاداری سے ہے۔ Cash discount کا تعلق payment کے وقت سے ہے۔ Trade discount سے بڑے orders، وفادار customers اور زیادہ sales آتی ہیں۔ Cash discount سے cash جلد آتی ہے، اور debt کے کبھی ادا نہ ہونے کا risk کم ہوتا ہے۔ ہر benefit ایک الگ مختصر point میں لکھیں۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا real question ہے۔ State کریں کہ trade discount دینے کے business کو دو benefits کیا ہیں۔ دو marks۔ Trade discount trade اور bulk buyers کے لیے ہے۔ پہلا benefit: بڑے orders پر کم قیمت customers کو زیادہ مقدار میں خریدنے پر آمادہ کرتی ہے۔ دوسرا benefit: اچھی قیمت customers کو وفادار رکھتی ہے، اس لیے وہ دوبارہ orders کے ساتھ آتے ہیں۔ یہ دو مختلف ideas ہیں، اس لیے دو marks۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی trade discount والے question میں cash discount کی reason دینا ہے۔ جلدی payment کرنا cash discount کی بات ہے۔ ایک اور غلطی یہ سمجھنا ہے کہ cash discount کا مطلب نوٹوں اور سکوں میں payment ہے۔ اس کا مطلب ہے مدت کے اندر payment کرنا۔
-
-Your Turn۔ اب آپ کریں۔ Bright Paints builders کو credit پر بیچتا ہے، اور چودہ دن کے اندر payment پر تین per cent cash discount دیتا ہے۔ State کریں کہ Bright Paints کو اس کے دو benefits کیا ہیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ یہ cash discount ہے، اس لیے وقت کے بارے میں سوچیں۔ پہلا benefit: customers جلد payment کرتے ہیں، اس لیے Bright Paints کے پاس business چلانے کے لیے زیادہ cash ہوتی ہے۔ دوسرا benefit: debts جلد clear ہو جاتے ہیں، اس لیے اس بات کا risk کم ہوتا ہے کہ کوئی customer کبھی ادا ہی نہ کرے۔ یعنی irrecoverable debts کم ہوتے ہیں۔ یاد رکھیں: دیکھیں کہ کون سی discount بتائی گئی ہے، bulk یا timing کے بارے میں سوچیں، اور ہر mark کے لیے ایک مختلف benefit دیں۔ اب practice questions کریں۔
+Bazaar میں ایک notebook لیں تو پوری price دیتے ہیں۔ لیکن teacher hundred خریدے، تو shopkeeper کہتا ہے: آپ کے لیے تھوڑا کم! Discount یعنی price میں سے پیسے کم کرنا۔
+Exam میں آپ لکھیں: Trade discount۔ List price سے پیسے کم، زیادہ خریدنے پر، یا same trade میں ہونے پر۔ List price وہ normal price ہے جو price list پر لکھی ہو۔
+ایک اور کہانی۔ آپ کا friend پیسے ادھار لیتا ہے، اور آپ کہتے ہیں: اس week واپس کرو، تو تھوڑا کم لوں گا۔
+Exam میں آپ لکھیں: Cash discount۔ جلدی pay کرنے پر پیسے کم، agreed time کے اندر۔ دیکھیں، ایک خریدنے کا ہے، دوسرا pay کرنے کا۔
+یہ اپنے notes میں لکھ لیں۔ Trade discount اس پر ہے کہ آپ کتنا خریدتے ہیں، اور آپ کو customer بنائے رکھنے پر۔ خوش customer دوبارہ آتا ہے، اور دوسری shops کو بھی بتاتا ہے۔
+Cash discount اس پر ہے کہ آپ کب pay کرتے ہیں۔ Seller کو money جلدی ملتی ہے، اور نہ ملنے کی worries کم۔ Cash flow یعنی business میں پیسے کا آنا جانا۔ جو debt کبھی pay نہ ہو، وہ irrecoverable کہلاتا ہے۔
+Step one۔ سوال میں کون سا discount ہے؟ Trade، یا cash؟ کچھ لکھنے سے پہلے وہ word underline کریں۔
+Step two۔ Trade کے لیے، order کا size اور loyal customers سوچیں۔
+Step three۔ Cash کے لیے، time سوچیں۔ جلدی pay کرنا۔ مثلاً، thirty days میں pay کریں تو تھوڑا کم۔
+Step four۔ ہر mark کے لیے ایک چھوٹی reason۔ اور دونوں reasons الگ ہوں۔
+Exam trap! Cash discount کا مطلب notes اور coins سے pay کرنا نہیں۔ Time پر دیا cheque بھی لیتا ہے۔ اور دیر سے دیے notes اور coins کو کچھ نہیں ملتا۔
+اور انہیں کبھی swap نہ کریں۔ Prompt payment، trade discount کی reason نہیں۔ Prompt یعنی فوراً، بغیر دیر کے۔ یہ صرف cash discount کی ہے۔
+ایک real exam question، November twenty twenty-four، Paper one سے۔ State one reason why a business would offer trade discount, and one for cash discount. ہر ایک کی ایک reason۔ Two marks۔
+پہلے Trade۔ Hundred notebooks والی teacher یاد کریں۔ Reason ہے: buying in bulk۔ In bulk یعنی ایک وقت میں بڑی تعداد۔
+اب cash۔ اس week واپس کرنے والا friend یاد کریں۔ Reason ہے: لوگوں سے quickly pay کروانا۔ پیسہ جتنی جلدی آئے، اتنی جلدی دوبارہ use ہوتا ہے۔
+دو short lines، two marks۔ لمبی کہانی نہیں چاہیے، کیونکہ سوال میں صرف state ہے۔ Explain ہوتا، تو because لگاتے۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one۔ Can you give two different reasons for offering a trade discount? بڑے orders، پرانے customers، اور نئے customers سوچیں۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ ان میں سے کوئی two۔ تاکہ لوگ زیادہ buy کریں۔
+بار بار آنے والے customers کو thank you کہنا۔ یا new customers لانا۔ Loyalty یعنی بار بار same shop پر آنا۔
+یاد رکھیں۔ Trade discount buying کے لیے ہے۔ Cash discount وقت پر paying کے لیے۔ شاباش!

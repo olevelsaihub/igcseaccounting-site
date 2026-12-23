@@ -1,11 +1,21 @@
-Idea. Your family probably pays a phone bill or a gym fee straight from a bank account, without handing over any cash. Banks offer several ways to pay, and each one has its own name. A standing order is set up by the payer, who tells the bank to pay a fixed amount at regular times. A direct debit is collected by the payee, the business being paid, and the amount can change. A credit transfer is money paid straight into the business's account by someone else. A dishonoured cheque is one the bank refuses to pay, for example because there is not enough money in the account. Two terms are about timing. An unpresented cheque is in the cash book, but the bank has not paid it yet. An outstanding lodgement is money paid in and recorded, but not yet on the bank statement.
-
-Method. To define a term, give its key features. For a payment method, say who starts it, and whether the amount is fixed or can vary. For a timing term, say what is in the cash book and what the bank has not done yet. A bank statement is written from the bank's side. A credit balance means the bank owes the business: there is money in the account. A debit balance means an overdraft.
-
-Worked example. Here is a real question from November 2023. State two characteristics of a direct debit. Two marks. Feature one: the amount paid can vary each time. That is the big difference from a standing order. Feature two: the payment is started by the payee, the business receiving the money, not by the payer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is describing a direct debit as a fixed amount set by the payer. That is a standing order. Another is reading a credit balance on the bank statement as an overdraft. On the statement, credit means money in the bank.
-
-Your turn. Now you try. Name the bank term in each case. Pause and decide.
-
-Answer. One: Zara starts it and the amount is fixed: a standing order. Two: the payee collects a varying amount: a direct debit. Three: recorded by Zara, not yet paid by the bank: an unpresented cheque. Remember: for each term, say who starts it, whether it is fixed, and what the bank has or has not done. Now try the practice questions.
+Abu pays the rent for his shop every month. He could walk there with cash. Or he could ask the bank to pay it for him! The bank can move money in different ways, and each way has its own name.
+If he tells the bank to pay the same amount on the same day each time, that is a standing order. In the exam, you write: Standing order, a fixed payment, started by the payer. The payer is the one paying.
+But the electricity bill changes every month. So Abu lets the electricity company take it. In the exam, you write: Direct debit, a variable payment, started by the payee. The payee is the one receiving.
+Three more words. Unpresented cheques: a cheque is a written promise to pay. You wrote it in your cash book, but it has not reached the bank for payment. Like a note from you that your friend still keeps in his bag.
+Uncredited lodgements: money you paid in, which the bank has not added yet. The question may call them outstanding lodgements. Lodgement just means money put into the bank.
+Dishonoured cheque: the bank refuses to pay it.
+Step one. Find the word being asked about. Step two. For payments, say fixed or variable.
+Step three. Say who starts it, payer or payee.
+Step four. For cheques and deposits, say what you wrote down, and what the bank has not done yet.
+Exam trap! A direct debit is not a fixed amount sent by the payer. That is the standing order.
+And the bank writes its list from its own side. A debit balance there means you owe the bank. In the exam, you write: the bank is a creditor to the business.
+A real exam question, November twenty twenty-one, Paper one. Define the following terms. Three marks. One mark for each term, so write one full sentence for each.
+Define means say exactly what it is. Unpresented cheques: in the cash book, but not yet given to the bank to pay.
+Outstanding lodgements: written in the cash book and taken to the bank, but not processed yet. Dishonoured cheque: the bank refused to pay it. Then you never really got that money.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-three, Paper one. Can you give two characteristics of a direct debit, for two marks?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One, it is a variable payment, so the amount can change. Two, it is started by the payee, the one collecting the money.
+If a question asks why a bank may refuse a cheque, say: not enough money, words and figures do not match, or signature or date missing, or the cheque is out of date.
+Remember. Standing order, fixed, started by you. Direct debit, variable, collected by the payee.

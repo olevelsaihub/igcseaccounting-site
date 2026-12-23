@@ -1,11 +1,29 @@
-Idea. Say your family gives you twenty dollars for lunches each week. By Friday you have spent fifteen, so five is left. To start next week with twenty again, they give you fifteen: exactly what you spent. Petty cash works the same way. It is called the imprest system. The petty cashier starts each period with a fixed amount, the float, or imprest. At the end, the float is restored by giving back exactly the amount spent.
-
-Method. Step one: find the amount spent. Either add up the payments, or take the cash left away from the float. That amount is the top-up. Step two: the double entry. Petty cash receives the money, so debit petty cash. The bank pays it out, so credit bank. That means the top-up is on the payments side of the main cash book. After the top-up, the petty cash is back to the full float, ready for the next period.
-
-Worked example. Here is a real question from November 2025. The float is two hundred and fifty dollars, and one hundred and eighty dollars was spent. Which amount restores the float? One mark. Here are the four options: seventy, one hundred and eighty, two hundred and fifty, and four hundred and thirty dollars. The cash left is two hundred and fifty minus one hundred and eighty: seventy. To get back to two hundred and fifty, seventy needs one hundred and eighty more. That is the amount spent. So the answer is B. Seventy is the cash left. Two hundred and fifty is the float itself. Four hundred and thirty wrongly adds the spending to the float. The double entry: one hundred and eighty is debited to petty cash, and credited to the bank column of the main cash book. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is giving the cash left as the top-up. The top-up is the amount spent, not what is left. Another is reversing the entry. Petty cash receives the money, so petty cash is debited and bank is credited.
-
-Your turn. Now you try. Hana keeps a petty cash float, and some cash is left at the end of June. Answer both parts. Pause here and work it out.
-
-Answer. Hana spent three hundred minus sixty-four: two hundred and thirty-six dollars. So the top-up is two hundred and thirty-six. Check: sixty-four plus two hundred and thirty-six is three hundred. For part b, debit petty cash two hundred and thirty-six, and credit bank two hundred and thirty-six, on the payments side of the main cash book. Remember: find the amount spent, top up by exactly that, debit petty cash and credit bank. Now try the practice questions.
+Every Monday, Abbu makes sure you have exactly one hundred rupees of pocket money in your jar.
+You spent sixty last week, so he gives you sixty. Not a hundred! Just what you used, so you are full again.
+A business does this with small cash. In the exam, you write: the imprest system. The fixed amount is called the float.
+Every period starts with the same amount of money. Topping it up is called restoring the float.
+A voucher is simply the slip that shows what a small payment was for. All the slips together show how much has gone.
+Copy these into your notes. To restore the imprest means to put back what was spent.
+The petty cash is debited, which means written on the left. The bank is credited, which means written on the right.
+So in the main cash book, the top up shows on the credit side.
+The petty cashier is the person who looks after the small box. The chief cashier is the person who tops it up from the bank.
+Step one. Find what was spent. Add the slips, or take the money left away from the float.
+Step two. The amount to restore is exactly what was spent.
+Step three. If they ask for the entry, debit Petty cash and credit Bank, with the same figure.
+Check yourself at the end. Money left, plus the top up, must give you the float again. If it does not, look once more.
+Exam trap! The money left in the box is not what you need to add. That is the wrong letter in many questions.
+And the float itself is also wrong, because the box was not empty.
+The right answer is what has gone out.
+Also, never add the spending on top of the float. That would make the box hold far more than it started with.
+A real exam question, November twenty twenty-four, Paper one. Rita has a float of two hundred dollars. State the double entry for the transaction on the first of March.
+The box should hold two hundred. It holds one hundred and fifty-five. The gap is forty-five dollars.
+Money goes into petty cash, so debit Petty cash. It comes out of the bank, so credit Bank.
+Here is the mark scheme. One mark for each account, and one for each amount.
+Take a moment... and read the mark scheme.
+Both figures are the same, forty-five, because every debit has a matching credit.
+Your turn! November twenty twenty-one, Paper one. Barney wants his box back to sixty dollars. How much does he need?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. He has twenty-five left, and he wants sixty.
+Sixty take away twenty-five is thirty-five. That matches the slips, which also total thirty-five. So the answer is C.
+Remember. Restore only what was spent. Debit Petty cash, and credit Bank.
+Check it. Twenty-five that was left, plus thirty-five added, makes sixty. The box is full again. Well done!

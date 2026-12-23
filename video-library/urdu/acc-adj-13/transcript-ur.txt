@@ -1,11 +1,22 @@
-Idea۔ آپ آج gym کو اگلے مہینے کی fee دیتے ہیں۔ gym کے پاس اب آپ کے پیسے ہیں، مگر وہ آپ کو ایک مہینے کی training کا مقروض ہے۔ کون کس کا مقروض ہے؟ gym آپ کا۔ year end پر business کے پاس ایسی چار قسم کی amounts ہوتی ہیں۔ Expenses owing اور income received in advance، other payables ہیں، یعنی current liabilities۔ Expenses paid in advance اور income still owing to us، other receivables ہیں، یعنی current assets۔
-
-Method۔ پہلے دیکھیں کہ expense ہے یا income۔ پھر owing ہے یا in advance۔ پھر پوچھیں، کون کس کا مقروض ہے؟ business پر پیسے یا service واجب ہو تو other payable ہے۔ business کو ملنا ہو تو other receivable ہے۔ ledger balance سے بھی پہچان سکتے ہیں۔ debit balance brought down asset ہے، یعنی prepaid expense یا income owing۔ credit balance liability ہے، یعنی expense owing یا income received in advance۔ مثال کے طور پر، rent receivable account کا credit balance brought down سات سو پچاس dollars ہو، تو rent in advance ملا تھا۔ business، tenant کی مقروض ہے، اس لیے یہ liability ہے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا اصل question ہے۔ کون سی چیز liability ہے؟ ایک mark۔ A اور B، irrecoverable debts کے بارے میں ہیں۔ Debt recovered income ہے۔ Debt written off expense ہے۔ ان میں سے کوئی بھی ہم پر واجب نہیں۔ C میں، tenant نے آنے والے مہینوں کا rent دے دیا ہے، اس لیے business پر tenant کو property کے استعمال کی ذمہ داری ہے۔ یہ other payable ہے، یعنی liability۔ D اس کا الٹ ہے۔ business نے پہلے payment کی، اس لیے اسے ملنا ہے۔ یہ asset ہے۔ تو answer C ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی یہ ہے کہ income received in advance کو asset کہہ دیا جائے، کیونکہ cash bank میں ہے۔ مگر business پر ابھی service واجب ہے، اس لیے یہ liability ہے۔ ایک اور غلطی، timing کے بغیر definition لکھنا ہے۔ ہمیشہ لکھیں کہ یہ end of the financial year پر ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Leila کا year اکتیس مارچ دو ہزار چھبیس کو ختم ہوتا ہے۔ ہر item کو other receivable یا other payable میں classify کریں۔ رک کر فیصلہ کریں۔
-
-Answer۔ insurance prepaid ہے، اس لیے insurer، Leila کو cover دینے کا مقروض ہے: receivable۔ commission اسے ملنی ہے: receivable۔ اسے electricity کے پیسے دینے ہیں: payable۔ اور وہ tenant کو ایک مہینے کے استعمال کی مقروض ہے: payable۔ یاد رکھیں: expense یا income، owing یا in advance، پھر کون کس کا مقروض ہے۔ اب practice questions کریں۔
+tuck shop والے نے آپ کو samosa دیا، آپ نے pay نہیں کیا۔ You owe him۔ friend نے آپ سے ادھار لیا۔ friend owes you۔ پیسہ دو طرف owe ہو سکتا ہے، اور accounts انہیں الگ رکھتا ہے۔
+Exam میں، جو آپ نے دینا ہے وہ Other payable۔ جو آپ کو ملنا ہے وہ Other receivable۔
+Liability وہ ہے جو business نے دینا ہے۔ Asset وہ ہے جو business کے پاس ہے، یا اسے ملنا ہے۔ تو payable ہمیشہ liability، اور receivable ہمیشہ asset۔
+Current یعنی تقریباً one year کے اندر۔ Exam میں بالکل ایسے ہی لکھیں۔ Statement of financial position ایک دن پر business کی چیزوں اور قرض کی list ہے۔
+یہ notes میں لکھ لیں۔ Other payables وہ expenses ہیں جو use ہوئے مگر year end پر paid نہیں۔
+Other receivables وہ expenses ہیں جو early pay ہوئے۔ جیسے اگلے سال کا rent ابھی دے دیا۔ landlord نے ہمیں وہ مہینے دینے ہیں۔
+Income کا الٹا حساب ہے۔ early ملی income، other payable۔ جو income ابھی coming ہے، وہ other receivable۔
+Step one۔ پوچھیں: cost ہے یا income؟
+Step two۔ پوچھیں: ابھی owing ہے، یا early pay ہوا؟
+Step three۔ کس نے کس کو دینا ہے؟ business نے دینا ہے: payable، current liability۔
+Step four۔ business کو ملنا ہے: receivable، current asset۔
+Exam trap! early ملی income asset نہیں ہے۔ tenant نے آنے والے مہینوں کا pay کیا، تو ہم پر کمرہ دینا owe ہے۔
+اور early دی ہوئی cost ہم پر قرض نہیں ہے۔ وہ تو us کو ملنی ہے۔
+ایک real exam question، January twenty twenty-three، Paper one سے۔ How is income received in advance shown in the statement of financial position? One mark.
+یہ income ہے، اور early آ گئی۔ تو business پر ابھی کچھ owes ہے۔ Owing یعنی liability، اور payable۔ سوچیں، tenant آج اگلے مہینے کا rent دے دے۔ وہ month آپ پر قرض ہے۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper one R۔ Which one of these is an other receivable?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ C، rental income owing۔ کسی نے ہمیں rent دینا ہے۔ مہینہ گزر گیا، tenant نے کمرہ use کیا، مگر پیسہ نہیں آیا۔ تو business کو ملنا ہے۔
+ہر option پر پوچھیں، کس نے کس کو دینا ہے۔ A صرف rent ہے، cost۔ B وہ rent جو ہم پر owe ہے، تو payable۔ D ہمیں early ملا rent، تو وہ بھی payable۔
+یاد رکھیں۔ Owed to the business: other receivables۔ Owed by the business: other payables۔ شاباش!

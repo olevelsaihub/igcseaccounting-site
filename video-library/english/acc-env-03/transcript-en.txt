@@ -1,11 +1,21 @@
-Idea. Imagine every football referee used different rules. Nobody could compare one match with another. Accountants agree on shared rules too, so accounts can be trusted and compared. These rules are called accounting concepts. You need six, plus going concern: accruals, business entity, consistency, materiality, money measurement, and prudence.
-
-Method. Learn one key idea for each. Accruals: record income and expenses in the period they belong to. Business entity: the business is separate from its owner. Consistency: use the same method every year. Materiality: very small items, like a stapler, can simply be treated as an expense. Money measurement: record only what has a money value. Prudence: do not overstate profit or assets. Going concern: the business will keep trading. In a question, find the key idea in the statement, match it to one concept, and write the name exactly. If a description is asked, explain it in your own short sentence.
-
-Worked example. Here is a real question from June 2025. It gives three descriptions, and we must name the accounting concept for each. Three marks. Row one says low-value items do not need separate recording. The key idea is too small to matter. That is materiality. Row two says only items that can be measured in money are recorded. The key idea is a money value. That is money measurement. Row three says the business is completely separate from its owner. That is business entity. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is mixing up business entity and going concern. Business entity means the owner is kept separate. Going concern means the business keeps trading. Another is describing a concept with its own name, like consistency means being consistent. Say what it actually does.
-
-Your turn. Now you try. Read the three statements, and name the accounting concept for each. Pause here and work it out.
-
-Answer. One: the holiday is kept out of the shop's books, so the owner is separate. That is business entity. Two: the same method every year is consistency. Three: the cautious figure is prudence. Remember: find the key idea, match it to one concept, and write its exact name. Now try the practice questions.
+Cricket has rules, so every match is fair. Writing accounts has rules too! If everyone wrote money their own way, nobody could compare two shops.
+Each rule has a name. In the exam, you write: an accounting concept. Concept means a big idea, a rule we all agree on.
+Here is one. Uncle's shop money is not Uncle's home money. He keeps them apart. So when Uncle buys his son a bicycle, it is not a shop cost. In the exam, you write: Business entity.
+Copy these. Accruals: costs and income go in the time they belong to, not when cash moves. December's electricity belongs to December, even if you pay in January. Consistency: do it the same way every year.
+Materiality: a tiny thing, like one pencil, is not recorded separately. Money measurement: only what can be given a money value. A happy worker cannot be given a price, so we do not write him down.
+Prudence: be careful, do not make profits look bigger. If in doubt, choose the smaller profit. Going concern: the business will carry on. And Business entity: separate from the owner.
+Step one. Find the key words. Step two. Match them to one concept. One sentence, one concept.
+Step three. Write the name exactly.
+Step four. If asked for a description, explain it in your own words, not by repeating the name. Saying consistency means being consistent earns nothing.
+Exam trap! Confidentiality, keeping secrets, is not an accounting concept. It is a rule about behaving well, which is called ethics.
+And do not mix up business entity with going concern. One is about the owner. The other is about carrying on.
+A real exam question, June twenty twenty-five, Paper one. State which accounting concept is being described. Three marks. One mark for each name, so write the name and nothing extra. Read each row on its own, slowly.
+First: low value, too small to matter. Materiality.
+Second: measured in money. Money measurement.
+Third: separate from the owner. Business entity. All three are done.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-four, Paper one. Which concept says profits and assets are not overstated? Assets are things the business owns. Overstated means shown bigger than they are.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. D, prudence. Prudence means be careful, never boast. Do not show more profit than you truly have. A, business entity, is about the owner. B, consistency, is about the same method. C, going concern, is about carrying on.
+Remember. Spot the key words first. Then write one concept name, exactly. One clear name is worth more than a long guess.

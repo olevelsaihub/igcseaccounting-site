@@ -1,11 +1,20 @@
-Idea۔ تصور کریں کہ آپ ہر مہینے ہاتھ سے سو sales جمع کر رہے ہیں۔ یہ سست ہے، اور غلطی آسانی سے ہوتی ہے۔ Computer یہی حساب ایک second میں کر دیتا ہے۔ Accounting software ہر transaction ایک بار record کرتا ہے، double entry مکمل کرتا ہے، ledgers update کرتا ہے اور reports بناتا ہے۔ Spreadsheet formulae استعمال کرتی ہے، اس لیے کوئی figure بدلتے ہی totals update ہو جاتے ہیں۔ Benefits ہیں: speed، درست calculations، up-to-date information اور آسان reports۔ Drawbacks ہیں: hardware اور software کی cost، training، data کھونے یا hack ہونے کا خطرہ، اور غلط figures type ہونے پر errors۔
-
-Method۔ Advise یا evaluate کے لیے طریقہ یہ ہے۔ بالکل بتائیں کہ trader کیا plan کر رہا ہے۔ ایک advantage دیں اور اسے develop کریں۔ ایک disadvantage دیں اور اسے develop کریں۔ واضح decision اور اس کی وجہ پر ختم کریں۔ Point کو develop کرنے کا مطلب اس کا اثر شامل کرنا ہے، which means یا because جیسے الفاظ سے۔ مثلاً: software تیز ہے، which means مالک ہر مہینے وقت بچاتا ہے۔
-
-Worked Example۔ یہ جون دو ہزار پچیس کا اصل question ہے۔ Rio اپنی receivables اور payables manage کرنے کے لیے spreadsheets استعمال کرنے کا سوچ رہا ہے۔ ہمیں اسے advise کرنا ہے۔ پانچ marks۔ Advantage۔ Rio formulae سیٹ کر سکتا ہے تاکہ ہر customer اور supplier کا balance خود بخود نکل آئے۔ اس سے اس کا وقت بچتا ہے اور arithmetic کی غلطیاں کم ہوتی ہیں۔ Disadvantage۔ Rio کو شاید spreadsheets استعمال کرنا نہ آتا ہو، اس لیے اسے training چاہیے ہو سکتی ہے۔ اس میں وقت اور پیسے لگتے ہیں، جس سے اس کے expenses بڑھتے ہیں اور profit گھٹتا ہے۔ اب decide کریں۔ بچایا ہوا وقت برسوں تک ہر مہینے جاری رہتا ہے، مگر training ایک بار کی cost ہے۔ تو Rio کو advise کریں کہ spreadsheets شروع کرے۔ مخالف advice بھی ٹھیک ہے، اگر وجہ دیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی صرف advantages کی list بنانا ہے، بغیر اثر اور بغیر decision کے۔ اس سے mark کی حد لگ جاتی ہے۔ ایک اور غلطی یہ کہنا ہے کہ computer تمام errors ختم کر دیتا ہے۔ اگر غلط figure type ہو جائے، تو جواب پھر بھی غلط ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ Amara ایک چھوٹی bakery کی مالک ہے اور accounts ہاتھ سے رکھتی ہے۔ کیا اسے accounting software خریدنا چاہیے؟ یہاں رک کر حل کریں۔
-
-Answer۔ Advantage: software اس کے لیے double entry اور totals کر دیتا ہے، اس لیے اس سے کم غلطیاں ہوتی ہیں اور اس کے figures up to date رہتے ہیں۔ Disadvantage: ایک ہزار دو سو dollars ایک چھوٹی bakery کے لیے بڑا خرچ ہے، اور training course اس کے expenses بڑھاتا ہے، جس سے اس کا profit گھٹتا ہے۔ Decision: وہ ابھی بہت غلطیاں کرتی ہے، اور cost ایک بار دینی ہے۔ تو Amara کو advise کریں کہ software خریدے۔ یاد رکھیں: advantage اپنے اثر کے ساتھ، disadvantage اپنے اثر کے ساتھ، پھر وجہ کے ساتھ decision۔ اب practice questions کریں۔
+ایک tuck shop والے uncle ہر sale notebook میں لکھتے ہیں، پھر انگلی سے جمع کرتے ہیں۔ رات کو وہ tired... اور غلطیاں! کیا کوئی machine help کر سکتی ہے؟ پیسوں کے record کے لیے computer، یہ ہے technology in accounting۔
+اب انہیں ایک computer program ملتا ہے جو پیسوں کا record رکھتا ہے۔ خود جمع کرتا ہے، بہت تیز۔ Exam میں آپ لکھیں: Speed of processing، اور Improved accuracy۔ ایسے program کو accounting software کہتے ہیں۔
+یہ پیسوں کی صاف summaries بھی print کرتا ہے۔ Exam میں آپ لکھیں: Able to produce reports/statements۔ Report یعنی ایک صاف page جو shop کا حال بتائے، school report card جیسا۔
+مگر یہ free نہیں۔ انہیں pay کرنا ہے، اور use کرنا learn کرنا ہے۔ Exam میں آپ لکھیں: training will increase the costs۔ Training یعنی use سکھانے والے lessons۔
+اور virus، ایک نقصان دہ program، records خراب کر سکتا ہے۔ Exam میں آپ لکھیں: data may be lost or corrupted due to computer viruses۔
+یہ copy کریں۔ Good side: speed, accuracy, reports۔ Bad side: cost, training, lost data۔ اچھی باتوں کو benefits کہتے ہیں۔
+Five mark question کے لیے۔ Step one۔ ایک good point دیں، اور اس سے کیا ہوتا ہے۔
+Step two۔ ایک bad point دیں، اور اس سے کیا ہوتا ہے۔ یہ جڑا حصہ دوسرا mark دیتا ہے۔
+Step three۔ Trader کا name لکھیں، اور decide کریں۔ Yes یا no۔ Exam میں آپ لکھیں: I would advise۔
+Exam trap! صرف good points لکھنا۔ پھر marks جاتے ہیں، چاہے سب صحیح ہوں۔ both sides لکھیں۔ Evaluate یا advise کہے، تو two sides تولیں، seesaw کی طرح۔
+دوسرا trap۔ Decision بھول جانا۔ صرف آپ کی advice کا ایک mark ہے۔
+ایک real question، June twenty twenty-five، Paper one R۔ Rio credit پر بیچتا اور خریدتا ہے، یعنی بعد میں pay۔ Should he start using spreadsheets? Five marks.
+Spreadsheet ایک computer table ہے۔ Receivables، Rio کو ملنے والا پیسہ۔ Payables، Rio کو دینا ہے۔ Formulae، چھوٹے sum rules، حساب خود کرتے ہیں۔ تو وہی sum بار بار نہیں۔ یہ good side ہے۔
+Bad side: learning میں time اور پیسہ لگتا ہے۔ پھر decide: time ہمیشہ بچتا رہے گا، تو yes۔
+یہ رہا mark scheme کا sample answer۔ صاف reason دیں، تو no بھی score کر سکتا ہے۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ State two benefits to a business of using a computerised accounting package. یہ بس accounting software ہے۔
+اپنا جواب بولیں۔ Ready ہوں تو Continue to Answer دبائیں۔
+جواب۔ ان میں سے کوئی two۔ Speed of processing quicker۔ Improved accuracy۔ Able to produce reports or statements۔
+یاد رکھیں۔ Two marks، two الگ benefits۔ Five marks، both sides اور advice۔ شاباش!

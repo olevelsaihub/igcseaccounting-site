@@ -1,11 +1,31 @@
-Idea۔ credit پر بیچنے والی shop ایک دن میں درجنوں sales کر سکتی ہے۔ ہر بار ledger کھولنے کے بجائے، وہ انہیں day book میں list کرتی ہے، اور total ایک ہی بار post کرتی ہے۔ چار books ہیں: sales، purchases، sales returns، اور purchases returns۔ ان میں صرف credit پر خریدے یا بیچے گئے goods اور ان کی returns لکھی جاتی ہیں۔ cash sales اور cash purchases، cash book میں جاتی ہیں۔
-
-Method۔ Step ایک: ہر book کے لیے credit items چنیں۔ Step دو: list price میں سے trade discount minus کریں۔ صرف net amount لکھی جاتی ہے۔ return کے لیے اصل batch کا trade discount استعمال کریں۔ ہر line پر date، نام اور net amount لکھیں۔ مہینے کے آخر میں book کا total نکالیں، date کے ساتھ۔
-
-Worked Example۔ یہ جون دو ہزار چوبیس کا real question ہے۔ George تین suppliers سے goods خریدتا ہے اور کچھ White کو واپس کرتا ہے۔ ہمیں purchases day book اور purchases returns day book تیار کرنی ہیں۔ پانچ marks۔ data غور سے پڑھیں۔ White اور Green trade discount دیتے ہیں، مگر Black نہیں۔ اٹھائیس تاریخ کی return، White کے دس اپریل والے batch کی ہے۔ دس اپریل، White: ایک ہزار dollars minus بیس per cent۔ یعنی ایک ہزار minus دو سو، آٹھ سو dollars۔ سترہ اپریل، Black: سات سو پچاس، trade discount کے بغیر۔ بائیس اپریل، Green: تین ہزار minus دس per cent، دو ہزار سات سو۔ مہینے کا total: آٹھ سو plus سات سو پچاس plus دو ہزار سات سو، چار ہزار دو سو پچاس ہے۔ اٹھائیس تاریخ کی return دس اپریل کے batch سے آئی، اس لیے اس پر بھی بیس per cent discount ملتا ہے۔ دو سو minus چالیس، ایک سو ساٹھ، اور یہی total بھی ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ return کو list price پر لکھ دیں۔ اصل goods والا ہی trade discount minus کریں۔ ایک اور غلطی: cash sales یا cash purchases کو day book میں لکھنا۔ وہ cash book میں جاتی ہیں۔
-
-Your Turn۔ اب آپ کریں۔ مئی کے لیے Lola کی transactions پڑھیں، پھر sales day book اور sales returns day book تیار کریں۔ یہاں رک کر حل کریں۔
-
-Answer۔ cash sale باہر رہتی ہے۔ Pak: چھ سو minus پچیس per cent، چار سو پچاس۔ Rui: چار سو۔ total آٹھ سو پچاس ہے۔ Pak کی return پر بھی وہی پچیس per cent discount لگتا ہے۔ اسی minus بیس، ساٹھ، اور یہی total بھی ہے۔ یاد رکھیں: صرف credit items، trade discount کے بعد net، پھر date، نام، amount اور total۔ اب practice questions کریں۔
+ایک shopkeeper list بناتا ہے۔ جب بھی سامان خریدے اور later pay کرنا ہو، list میں ایک نئی line۔
+Exam میں آپ لکھیں: a day book۔ ادھار خریدا سامان Purchases Day Book میں جاتا ہے۔
+اگر وہ کچھ سامان back بھیجے، تو وہ الگ list میں جاتا ہے۔ Exam میں آپ لکھیں: the Purchases Returns Day Book۔
+ادھار بیچے، تو Sales Day Book۔ سامان اس کے پاس واپس آئے، تو Sales Returns Day Book۔
+Credit یعنی ابھی لو، بعد میں دو۔ Trade discount list price سے کم کیے پیسے ہیں، جو دوسرے trader کو ملتے ہیں۔ Day book میں یہ پیسے نکالنے کے بعد والی price لکھتے ہیں۔
+یہ اپنے notes میں لکھ لیں۔ ہر line میں ایک date، ایک name، اور amount۔
+Amount ہے list price minus trade discount۔ یہ discount trader کے طور پر خریدنے پر ملتا ہے۔
+نیچے پورے month کا total لکھیں۔
+Supplier وہ ہے جس سے ہم خریدتے ہیں۔ Customer وہ ہے جو ہم سے خریدتا ہے۔ Purchases میں supplier کا name، اور sales میں customer کا name۔
+Step one۔ صرف وہ credit lines چنیں جو اس book کی ہیں۔
+Step two۔ Trade discount نکالیں۔
+Step three۔ Return پر وہی discount لگتا ہے جو خریدتے وقت سامان پر تھا۔
+Step four۔ ہر book add کریں اور total اس کی date کے ساتھ لکھیں۔
+Twenty percent کے لیے، price کا one fifth نکالیں اور minus کریں۔ Ten percent کے لیے، one tenth نکالیں اور minus کریں۔
+Exam trap! Cash پر بیچا سامان Sales Day Book میں نہیں جاتا۔ Cash، cash book میں جاتا ہے۔
+اور discount ہو تو list price کبھی نہ لکھیں۔ One thousand غلط ہے۔ Eight hundred صحیح ہے۔
+اور day book میں کوئی cash discount نہ لیں۔ ابھی کچھ pay ہی نہیں ہوا، تو reward کس چیز کا۔
+ایک real exam question، June twenty twenty-four، Paper one R۔ George computer equipment بیچتا ہے۔ Prepare his purchases day book and returns day book.
+White: one thousand minus twenty percent، eight hundred۔ Black پر کوئی discount نہیں، تو seven hundred and fifty۔
+Green: three thousand minus ten percent، two thousand seven hundred۔ Total، four thousand two hundred and fifty۔
+Return پر White والا twenty percent لگے گا۔ Two hundred minus forty، one hundred and sixty۔
+یہ رہی mark scheme۔ ہر line میں date، name اور amount چاہیے۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+دیکھیں، return ہوا سامان April tenth والے batch سے تھا۔ تو اس پر بھی وہی twenty percent۔
+اب آپ کی باری! June twenty twenty-three، Paper one R۔ اب selling کی باری ہے۔ کیا آپ Mitch کی دونوں sales books مکمل کر سکتے ہیں؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ Sales Day Book میں، Jay five hundred and seventy، Mateta three hundred and sixteen۔
+Total four thousand and eighty۔ Cash sale باہر رہتی ہے۔
+Returns: twenty-eight، پھر Jay eighty-five، total one hundred and thirteen۔
+یاد رکھیں۔ صرف Credit، trade discount کے بعد۔ پھر ہر book کا total۔
+ہر line کا mark تبھی ملتا ہے جب date، name اور amount تینوں صحیح ہوں۔ تو ہر بار تینوں لکھیں۔

@@ -1,11 +1,21 @@
-Idea۔ ایک corner shop کا تصور کریں جو پرانے گاہکوں کو مہینے کے آخر میں payment کرنے دیتی ہے۔ مالک ایک notebook ان لوگوں کے لیے رکھتا ہے جن پر shop کا پیسہ ہے، ایک ان کے لیے جن کا shop پر پیسہ ہے، اور ایک باقی سب کے لیے۔ business کا ledger بھی ایسے ہی تقسیم ہوتا ہے۔ Receivables ledger، جسے sales ledger بھی کہتے ہیں، ہر credit customer کا account رکھتا ہے۔ Payables ledger، یا purchases ledger، ہر credit supplier کا account رکھتا ہے۔ Nominal، یا general، ledger باقی تمام accounts رکھتا ہے۔ Nominal ledger میں sales، purchases، returns، expenses، income، non-current assets، equity، loans اور drawings ہیں۔ تو sales account خود sales ledger میں نہیں، nominal ledger میں ہے۔
-
-Method۔ پہلے پوچھیں: یہ account کسی شخص کا ہے یا کسی چیز کا؟ جس customer یا supplier سے ہم credit پر لین دین کرتے ہیں، وہ شخص ہے۔ Sales، rent یا van چیز ہیں، اس لیے nominal۔ اگر شخص ہے، تو پوچھیں کس کا کس پر پیسہ ہے۔ Credit customer ہمارا مقروض ہے، اس لیے account receivables ledger میں ہے۔ ہم credit supplier کے مقروض ہیں، اس لیے وہ account payables ledger میں ہے۔ پھر جال والے options ختم کریں۔ Day books اور general journal، books of prime entry ہیں۔ وہ transactions پہلے list کرتی ہیں، مگر ان میں accounts نہیں رکھے جاتے۔ Transaction کے سوال میں دو چیزیں check کریں: کیا یہ credit پر ہے، اور کیا یہ goods ہیں؟ cash sale، یا پرانی van credit پر بیچنا، کبھی receivables ledger میں نہیں جاتا۔
-
-Worked Example۔ یہ نومبر دو ہزار چوبیس کا real question ہے۔ Credit customer کا account کہاں رکھا جاتا ہے؟ ایک mark۔ Credit customer ابھی خریدتا ہے اور بعد میں payment کرتا ہے، اس لیے وہ ہمارا مقروض ہے۔ ہمیں واجب الادا رقم trade receivable ہے۔ تو account receivables ledger میں رکھا جاتا ہے۔ اب باقی options ختم کریں۔ A، general journal، book of prime entry ہے۔ B، general ledger، nominal accounts رکھتا ہے۔ C، payables ledger، suppliers رکھتا ہے۔ جواب D ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ ledgers الٹ دیں۔ Supplier وہ ہے جسے ہم payment کرتے ہیں، اس لیے اس کا account payables ledger میں ہے۔ ایک اور غلطی: پرانے asset کی credit پر sale کو receivables ledger میں رکھنا۔ وہاں صرف goods کی credit sales جاتی ہیں۔
-
-Your Turn۔ اب آپ کریں۔ Lina bakery چلاتی ہے۔ طے کریں کہ اس کے چاروں accounts میں سے ہر ایک کون سے ledger میں ہے۔ رک کر طے کریں۔
-
-Answer۔ Millpro credit supplier ہے: Lina ان کی مقروض ہے، اس لیے payables ledger۔ Rent چیز ہے، اس لیے nominal ledger۔ Café Rio credit customer ہے، اس لیے receivables ledger۔ اور sales بھی چیز ہے، اس لیے nominal ledger، sales ledger نہیں۔ یاد رکھیں: شخص یا چیز، پھر کس کا کس پر پیسہ ہے، اور book of prime entry کبھی نہ چنیں۔ اب practice questions کریں۔
+آپ کے گھر کے پاس والا shopkeeper کاغذوں کا ایک ڈھیر نہیں رکھتا۔ وہ three الگ copies رکھتا ہے۔ تو کوئی بھی page جلدی مل جاتا ہے! Business بھی اپنے records کے ساتھ یہی کرتا ہے۔
+Exam میں آپ لکھیں: ledger۔ Ledger accounts سے بھری بڑی book ہے۔ Account ایک چیز کا ایک page ہے۔ Three copies یعنی three ledgers، سب کا اپنا کام۔
+Copy one ان people کی ہے جو ہم سے خریدتے ہیں اور بعد میں pay کرتے ہیں۔ ان پر ہمارے پیسے owe ہیں۔ Exam میں آپ لکھیں: Receivables ledger۔ Receive یعنی ملنا۔ ہم ان سے پیسے ملنے کا wait کر رہے ہیں۔
+Copy two ان shops کی ہے جن سے ہم خریدتے ہیں اور بعد میں pay کرتے ہیں۔ پیسے ہم نے دینے ہیں۔ Exam میں آپ لکھیں: Payables ledger۔ Pay یعنی دینا۔ ہم نے ابھی انہیں پیسے دینے ہیں۔
+Copy three میں everything جو کوئی person نہیں۔ بیچی چیزیں، خریدی چیزیں، بجلی، furniture۔ Exam میں آپ لکھیں: Nominal ledger۔ اسے general ledger بھی کہتے ہیں۔
+یہ لکھ لیں۔ Credit customer, receivables ledger۔ Credit supplier, payables ledger۔ یہاں credit کا مطلب بس: ابھی لو، بعد میں pay کرو۔
+Sales account اور purchases account، nominal ledger۔ پرانے papers میں customers کو debtors، اور suppliers کو creditors بھی کہتے ہیں۔
+Step one۔ پوچھیں: یہ account کوئی person ہے، یا چیز؟
+Step two۔ جس نے ہمیں دینے ہیں وہ receivables میں۔ جسے ہم نے دینے ہیں وہ payables میں۔ نام پر غور کریں۔ Receivable, we receive۔ Payable, we pay۔
+Step three۔ چیز nominal ledger میں جاتی ہے۔ اور transaction میں both sides check کریں۔
+Exam trap! Day book ledger نہیں ہے۔ یہ بس پہلی list ہے، جہاں ہم چیزیں note کرتے ہیں۔ Exam اسے book of original entry کہتا ہے۔ تو option میں day book یا journal ہو، تو cross کر دیں۔
+اور پرانی machine بیچنا receivables ledger میں نہیں جاتا۔ وہ ledger ان customers کا ہے جو ہمارا goods on credit خریدتے ہیں۔
+ایک real exam question، November twenty twenty-three، Paper one سے۔ Identify which transaction would be entered in both the payables ledger and the general ledger.
+Payables یعنی supplier جسے ہم نے دینے ہیں۔ تو cash اور cheque والی deals باہر۔ وہ فوراً pay ہوتی ہیں۔ اور customer؟ وہ payables میں نہیں ہوتا۔ Cheque سے equipment خریدنا بھی فوراً pay ہے۔ کوئی پیسوں کا wait نہیں کرتا۔
+تو جواب D ہے۔ ہم goods supplier کو واپس بھیجتے ہیں۔ اس کا account payables میں بدلتا ہے، اور returns general ledger میں۔ ایک account person ہے، دوسرا چیز۔ اس لیے two ledgers touch ہوتے ہیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ Credit customer کا account کہاں رکھا جاتا ہے؟
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ D, the receivables ledger۔ Credit customer پر ہمارے پیسے ہیں، تو وہ receivable ہے۔
+Journal صرف پہلی list ہے۔ General ledger میں چیزیں ہوتی ہیں، customers نہیں۔ اور payables میں suppliers۔ D چنا، تو آپ نے words غور سے پڑھے۔ one mark، pocket میں safe۔
+یاد رکھیں۔ وہ ہمیں دیں، receivables۔ ہم انہیں دیں، payables۔ Everything else, nominal۔ شاباش!

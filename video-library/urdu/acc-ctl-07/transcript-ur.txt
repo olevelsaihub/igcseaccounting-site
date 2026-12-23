@@ -1,11 +1,25 @@
-Idea۔ shopping receipt check کرتے وقت، ایک item غلط ہو تب بھی total صحیح ہو سکتا ہے۔ آپ نے apples خریدے، مگر till نے اسی قیمت پر pears لکھ دیے۔ Bookkeeping میں، trial balance ہر balance کی list بناتا ہے۔ اگر total debits، total credits کے برابر ہوں تو یہ agree کرتا ہے۔ مگر کچھ errors دونوں sides کو برابر رکھتی ہیں، اس لیے trial balance انہیں نہیں دکھا سکتا۔ Omission، commission، principle، original entry، complete reversal اور compensating errors سب چھپی رہتی ہیں۔ صرف ایک side post کرنا، یا کسی account کو غلط جمع کرنا جیسی errors سے totals مختلف ہو جاتے ہیں۔
-
-Method۔ سوالات ترتیب سے پوچھیں۔ پہلا: کیا transaction record ہوئی بھی؟ اگر نہ debit ہے نہ credit، تو یہ error of omission ہے۔ دوسرا: کیا day book میں غلط amount لکھی گئی؟ تب دونوں sides پر وہی غلط figure ہے۔ یہ error of original entry ہے۔ تیسرا: کیا صحیح accounts استعمال ہوئے، مگر debit اور credit الٹ گئے؟ یہ complete reversal ہے۔ چوتھا: کیا غلط account استعمال ہوا؟ اگر وہ اسی قسم کا account ہے تو commission ہے۔ اگر مختلف قسم کا ہے، جیسے asset کو expense میں record کرنا، تو principle ہے۔ آخری: اتنی ہی amount کی دو الگ غلطیاں جو ایک دوسرے کو ختم کر دیں، compensating errors ہیں۔
-
-Worked Example۔ یہ جون دو ہزار تئیس کا اصل question ہے۔ پانچ scenarios میں سے ہر ایک میں error کی type کا نام لیں۔ پانچ marks۔ ایک purchase invoice بالکل enter نہیں ہوئی: omission۔ ایک cash purchase cash میں debit اور purchases میں credit ہو گئی۔ accounts صحیح ہیں مگر الٹ گئے: complete reversal۔ Tessa کا مال Nessa کے account میں post ہو گیا۔ دونوں suppliers ہیں، ایک ہی قسم کے: commission۔ ایک motor vehicle، motor expenses میں enter ہو گئی۔ ایک asset کو expense سمجھا گیا: principle۔ ایک sales invoice کا total day book میں غلط enter ہوا، تو غلط amount دونوں sides پر گئی: original entry۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی motor expenses میں لکھی گئی vehicle کو error of commission کہنا ہے۔ ایک asset، expense بن گئی، یعنی مختلف class، اس لیے یہ principle ہے۔ ایک اور غلطی یہ سمجھنا ہے کہ trial balance omission دکھاتا ہے۔ کسی بھی side پر کچھ record نہیں ہوا، اس لیے totals پھر بھی agree کرتے ہیں۔
-
-Your Turn۔ اب آپ کوشش کریں۔ ہر case میں error کا نام لیں، اور بتائیں کہ trial balance پھر بھی agree کرتا ہے یا نہیں۔ رک کر فیصلہ کریں۔
-
-Answer۔ Repairs ایک expense ہے، مگر asset account میں چلی گئی: principle۔ Ali اور Ahmed دونوں customers ہیں: commission۔ صحیح accounts، الٹی sides: complete reversal۔ ان میں سے کوئی بھی totals نہیں بگاڑتی، اس لیے trial balance پھر بھی agree کرتا ہے۔ یاد رکھیں: record ہوئی بھی، شروع سے غلط figure، sides الٹ گئیں، پھر account اسی قسم کا یا مختلف۔ اب practice questions کریں۔
+ایک shopkeeper ہر sale اپنی notebook میں لکھتا ہے۔ مگر وہ بھی انسان ہے۔ کبھی بھول جاتا ہے، کبھی غلط جگہ لکھ دیتا ہے۔
+آخر میں وہ ساری left sides، یعنی debit، اور ساری right sides، یعنی credit، جمع کرتا ہے۔ دونوں totals match ہونے چاہئیں۔ Exam میں آپ لکھیں: trial balance۔
+اب surprise۔ کیا totals match ہو کر بھی غلط ہو سکتے ہیں؟ جی ہاں! دونوں sides ایک جیسی غلط ہوں، تو totals پھر بھی agree کرتے ہیں۔ جیسے two بچوں کا same غلط جواب۔ match کرتا ہے، مگر دونوں غلط۔
+Exam میں آپ لکھیں: these errors do not affect the balancing of the trial balance۔
+Six names یاد کرنے ہیں۔ Omission: لکھنا ہی بھول گئے۔ Commission: account کی قسم صحیح، نام غلط، جیسے Ahmed کی جگہ Ali کا page۔
+Principle: account کی قسم ہی غلط۔ Original entry: number شروع سے ہی غلط۔
+Complete reversal: left اور right الٹے۔ Compensating: two غلطیاں جو ایک دوسرے کو cancel کر دیں۔
+ایک اور word جو scheme مانتی ہے۔ Transposition یعنی digits آگے پیچھے، جیسے fifty four کو forty five لکھ دینا، دونوں sides پر۔
+Step one۔ لکھا بھی گیا تھا؟ اگر نہیں، تو omission۔
+Step two۔ number شروع سے غلط ہے؟ Original entry۔
+Step three۔ left اور right الٹے ہیں؟ Complete reversal۔
+Step four۔ account غلط؟ Same قسم ہو تو commission۔ Different قسم ہو تو principle۔
+Exam trap! جو motorbike آپ رکھتے ہیں وہ آپ کی چیز ہے۔ Petrol running cost ہے۔ یہ الگ قسمیں ہیں، تو ان کو mixing کرنا principle ہے، commission نہیں۔
+اور بھولی ہوئی، forgotten entry پکڑی نہیں جاتی۔ کسی side پر کچھ لکھا ہی نہیں، تو totals agree کرتے ہیں۔
+ایک real exam question، November twenty twenty-one، Paper one۔ Identify the type of error in each scenario. Three marks.
+پہلا۔ General expenses کو drawings میں ڈال دیا۔ Drawings وہ پیسہ ہے جو owner گھر لے جائے۔ الگ قسم کا account، تو principle۔
+دوسرا۔ Stationery کو rent میں ڈال دیا۔ دونوں shop کی costs ہیں، same قسم۔ تو commission۔
+تیسرا۔ Three hundred and twenty کو two hundred and thirty لکھا، day book میں، جہاں سب سے پہلے لکھتے ہیں۔ تو original entry۔ Original یعنی پہلا۔ پہلی لکھائی غلط تھی، تو ہر copy بھی غلط۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-three، Paper one۔ Which error would be disclosed, which means shown up, by the trial balance?
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ B۔ Discount allowed left پر آتا ہے، مگر right پر ڈال دیا۔ صرف one side غلط ہے، تو totals match نہیں کرتے۔
+A دونوں sides پر غلط ہے، C خود cancel ہو جاتا ہے، اور D لکھا ہی نہیں گیا۔ تینوں پھر بھی balance کرتے ہیں۔ تو trial balance انہیں نہیں پکڑتا، آپ کو ان کے names آنے چاہئیں۔
+یاد رکھیں۔ one side غلط ہو، تو trial balance دکھا دیتا ہے۔ Both sides ایک ساتھ غلط ہوں، تو چھپا رہتا ہے۔

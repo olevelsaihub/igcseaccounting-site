@@ -1,11 +1,28 @@
-Idea۔ بہت سی businesses چھوٹی payments کے لیے، جیسے stamps یا taxi کا کرایہ، ایک box میں تھوڑی cash رکھتی ہیں۔ ہر payment کا voucher ہوتا ہے اور وہ petty cash book میں لکھی جاتی ہے۔ petty cash book کا balance، box میں گنی گئی cash کے برابر ہونا چاہیے۔ یہاں book میں چھیالیس dollars ہیں، مگر box میں صرف چالیس۔ چھ dollars غائب ہیں۔ کیوں؟
-
-Method۔ پہلے recording error سوچیں۔ کوئی voucher غلط amount سے لکھا گیا، یا لکھا ہی نہیں گیا۔ یا voucher گم ہو گیا، اس لیے payment record نہیں ہوئی۔ دوسرے، loss یا theft سوچیں۔ cash گر گئی ہو، گم ہو گئی ہو، یا box سے نکال لی گئی ہو۔ تیسرے، timing سوچیں۔ main cashier کی طرف سے top-up book میں ہو مگر ابھی box میں نہ پہنچا ہو۔ یا voucher لکھنے سے پہلے cash دے دی گئی ہو۔ ہر وجہ کو الگ واضح جملے میں لکھیں۔
-
-Worked Example۔ یہ جنوری دو ہزار تئیس، Paper ایک کا real question ہے۔ State کریں کہ petty cash book کا balance، petty cash box کی رقم سے مختلف کیوں ہو سکتا ہے، دو وجوہات۔ دو marks۔ وجہ ایک، recording کا مسئلہ۔ ایک petty cash voucher گم ہو گیا ہے، اس لیے ایک payment book میں لکھی ہی نہیں گئی۔ وجہ دو، loss۔ petty cash box سے cash چوری ہو گئی ہے۔ check کریں: ایک recording کی وجہ اور ایک loss کی وجہ، یعنی دو الگ ideas۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ ایک ہی وجہ کے دو versions دے دیں۔ book میں error، اور book میں غلط entry، ایک ہی idea ہے۔ ایک اور غلطی: petty cash book رکھنے کا فائدہ بتانا، یا صرف mistake لکھ دینا۔ وجہ بتائیں، اور یہ بھی کہ وہ کہاں ہوئی۔
-
-Your Turn۔ اب آپ کریں۔ Zara کی petty cash book میں پینسٹھ dollars ہیں، مگر box میں باون۔ فرق نکالیں اور تین الگ وجوہات دیں۔ یہاں رک کر حل کریں۔
-
-Answer۔ پینسٹھ minus باون، تیرہ۔ یعنی box سے تیرہ dollars غائب ہیں۔ اب ہر group سے ایک وجہ۔ تیرہ dollars کا taxi voucher کبھی لکھا ہی نہیں گیا۔ cash گم یا چوری ہو گئی۔ یا voucher لکھنے سے پہلے cash دے دی گئی۔ یاد رکھیں: جب book اور box میں فرق ہو تو recording، loss اور timing سوچیں، اور ہر وجہ الگ جملے میں لکھیں۔ اب practice questions کریں۔
+آپ کے پاس pocket money کا box ہے۔ اپنی copy میں آپ ہر آنے والا اور خرچ ہونے والا rupee لکھتے ہیں۔
+ایک دن copy کہتی ہے seventy ہونے چاہییں۔ مگر count کرو تو صرف sixty-five۔ کہاں گئے؟
+Business کا بھی یہی مسئلہ ہے۔ Notebook ہے petty cash book۔ پیسوں والا box ہے petty cash box۔
+Book اور box برابر ہونے چاہییں۔ چھوٹی cash payment ایک slip پر لکھتے ہیں، جسے voucher کہتے ہیں، پھر book میں copy کرتے ہیں۔
+Balance یعنی جو باقی ہونا چاہیے۔ Book بتاتی ہے کیا ہونا چاہیے۔ Box بتاتا ہے اصل میں کیا ہے۔
+اپنے notes میں لکھیں۔ There may be an error in the petty cash book۔ There may be a missing voucher۔
+Some cash may have been stolen۔ The cash due from the main cashier has not been received۔
+Main cashier بڑے پیسے سنبھالتا ہے۔ وہ box کو چھوٹے پیسے دیتا ہے۔ کبھی book میں لکھ دیتے ہیں، مگر پیسہ ابھی پہنچا نہیں ہوتا۔
+Step one۔ لکھنے کی غلطی سوچیں۔ شاید book میں غلط amount چلی گئی۔
+Step two۔ گم slip سوچیں۔ پیسہ گیا، مگر کچھ لکھا نہیں۔
+Step three۔ چور سوچیں۔ یا top-up پیسہ جو ابھی آیا نہیں۔
+Step four۔ ہر mark کے لیے ایک چھوٹا sentence، اور ہر cause الگ۔
+اب آپ کے ذہن میں چھوٹی سی list ہے۔ غلط لکھائی، گم paper، missing پیسہ۔ Three آسان ideas، اور چاہییں صرف two۔
+Exam trap! صرف، a mistake، لکھنا بہت vague ہے۔ بتائیں غلطی کہاں ہے۔
+اور book keeping کے reasons نہ دیں۔ Question پوچھتا ہے پیسہ match کیوں نہیں کرتا۔
+اور same cause two بار نہ لکھیں۔ Book میں mistake، اور book میں غلط entry، ایک ہی cause ہے، تو صرف ایک mark۔
+ایک real exam question، January twenty twenty-three، Paper one۔ State two reasons why the balance in the book may be different to the amount in the box.
+Two marks، تو two causes۔ First، گم slip: پیسہ box سے گیا، مگر book کو پتا ہی نہیں۔
+Second، بالکل الگ قسم کا cause: کسی نے کچھ پیسے لے لیے۔
+Mark scheme یہ sample answers دیتی ہے۔ کوئی بھی two الگ والے۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+دیکھیں یہ two کیوں اچھے ہیں۔ ایک paper کا ہے، ایک پیسے کا۔ انہیں ایک idea نہیں سمجھا جا سکتا۔
+اب آپ کی باری! November twenty twenty، Paper one۔ Juliet کی ایک petty cash book ہے۔ State one reason why the balance of the petty cash book may be different to the cash held.
+اپنا جواب بولیں۔ Ready ہوں تو Continue to Answer دبائیں۔
+جواب۔ آپ لکھ سکتے ہیں، stolen money۔
+یا یہ کہ voucher enter نہیں ہوا، یا گم ہو گیا۔ ایک mark کے لیے بس ایک کافی ہے۔ شاباش!
+یاد رکھیں۔ Error، missing voucher، یا stolen cash۔ ہر mark کو different cause چاہیے۔
+Voucher not entered یعنی slip ہے، مگر کسی نے book میں copy نہیں کی۔ تو box میں book سے کم پیسے ہیں۔

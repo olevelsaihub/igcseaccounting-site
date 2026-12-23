@@ -1,11 +1,23 @@
-Idea. A trader buys goods ready to sell, so its cost of sales uses purchases. A manufacturer makes its own goods, so it uses production cost from the manufacturing account instead. Only finished goods inventories go in the income statement. Raw materials and work in progress stay in the manufacturing account. Shared costs, such as rent, are split. Say rent is ten thousand, eighty per cent factory. Eight thousand goes to the manufacturing account, and the office share, two thousand, goes to the income statement.
-
-Method. Write the heading and the revenue. Then build cost of sales: opening finished goods, plus production cost, plus any finished goods bought in, less closing finished goods. Revenue minus cost of sales is gross profit. Next, the expenses. Adjust each shared expense for any amount owing or prepaid first. Then take only the office share. Do the same for depreciation. Finally, total the administrative and selling expenses and subtract them from gross profit to reach profit for the year.
-
-Worked example. Here is a real question from June 2025, Paper 2. Prepare Josh's income statement for the year ended thirty-first March 2025. Thirteen marks. Here is the table of Josh's balances, part one. And part two. From the data, use only the finished goods inventories: twenty thousand five hundred at the start and thirty-one thousand one hundred and ten at the end. Josh also bought finished goods for fourteen thousand. Cost of sales: twenty thousand five hundred, plus production cost of three hundred and forty-nine thousand eight hundred and eighty-two, plus fourteen thousand, less thirty-one thousand one hundred and ten. That is three hundred and fifty-three thousand two hundred and seventy-two. Revenue is five hundred and two thousand five hundred. Take away cost of sales: gross profit is one hundred and forty-nine thousand two hundred and twenty-eight. Now the shared costs, twenty per cent to the office. Electricity has one thousand four hundred owing, so add it first. Rent has eight thousand nine hundred prepaid, so take it off first. Depreciation is fifteen per cent reducing balance on the carrying value. Add administrative expenses, carriage outwards and administrative wages. The expenses total sixty-nine thousand two hundred and seventy-eight, so profit for the year is seventy-nine thousand nine hundred and fifty. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is using raw materials or work in progress inventories in cost of sales. Only finished goods inventories belong here. Another is taking twenty per cent of the rent before taking off the prepayment. Adjust first, then apportion.
-
-Your turn. Now you try. Tomas makes bicycles. Prepare his income statement to profit for the year. Pause here and work it out.
-
-Answer. Cost of sales is fifteen thousand, plus one hundred and twenty thousand, plus six thousand, less eleven thousand: one hundred and thirty thousand. Gross profit is seventy thousand. Rent for the year is twenty thousand, and the office share is five thousand. Add office wages: expenses are thirty-five thousand. Profit for the year is thirty-five thousand. Remember: finished goods and production cost give cost of sales, then gross profit, then the office share of each adjusted expense. Now try the practice questions.
+One uncle buys bats and sells them. Another uncle makes bats from wood, in his own small factory. In the exam, you write: a manufacturer. That means a maker.
+He makes a money page too, the Income statement. It shows what he earned in a year. It is almost the same as a shopkeeper's page. So if you know the shopkeeper's page, you already know most of this one.
+Only one thing changes. A shopkeeper writes Purchases, the goods he bought. A maker writes Production cost, what it cost to make the goods.
+And the stock, the goods on the shelf, is only the finished goods. Those are bats that are ready to sell. Not the wood, and not the half made bats. Opening means at the start of the year. Closing means at the end.
+Copy this. Opening inventory of finished goods, plus Production cost, less Closing inventory, equals Cost of sales. Revenue less Cost of sales is Gross profit.
+Step one. Revenue, and take away any returns, the goods sent back. Step two. Build cost of sales.
+Step three. Gross profit. Step four. Office and selling expenses. A bill still owed, add it. A bill paid early, take it off.
+Step five. Profit for the year.
+Exam trap! Using the wood stock, called raw materials, here. That belongs in the factory's own page, not in this one. The half made bats are called work in progress.
+Second trap. The depreciation here is only this year's. Depreciation means value lost as a thing gets old. Take the new total, minus the old total.
+A real question, November twenty twenty-one, Paper two. Thomas is a manufacturer. Prepare the income statement. Eleven marks.
+Cost of sales. Twenty-seven thousand five hundred, plus three hundred thousand, less thirty thousand. That is two hundred and ninety-seven thousand, five hundred.
+So gross profit is one hundred and twenty-seven thousand, five hundred.
+Now the expenses. Office costs paid early, take five thousand off: forty thousand. Office rent still owed, add three thousand: twenty-seven thousand.
+Depreciation, three thousand two hundred. The provision, money kept aside for people who may not pay, grew by five hundred.
+Total, seventy-three thousand, four hundred and forty-five. Profit for the year, fifty-four thousand and fifty-five.
+Here is the mark scheme. The letters o f mean your own figure still earns the mark.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-one, Paper two. Only the trading section, which stops at gross profit. Leo's production cost came from part A. Trading means buying, making and selling.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Revenue less returns is six hundred and eighteen thousand.
+One hundred and eight thousand, plus the production cost, less one hundred and twelve thousand. Cost of sales, five hundred and eight thousand, three hundred.
+Gross profit, one hundred and nine thousand, seven hundred. Remember. Production cost, and finished goods only. Well done!
